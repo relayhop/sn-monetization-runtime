@@ -64214,3 +64214,27 @@
 2026-12-09T06:36:12.803Z	1628187	bitcoin	1	250	0	0	1.2	587	113	recent@bitcoin|top@bitcoin	FRESH,SIGNAL	Tx-Spy: /Metrika-Bitnodes:0.1/ on AWS
 2026-12-09T06:36:12.803Z	1628148	AI	1	125	0	0	3.6	382968	468	recent@AI|top@AI	SIGNAL	InternLM releases Sage-Evolve-35B, a 35B MoE with automated self-evolution
 2026-12-09T06:36:12.803Z	1628161	devs	1	100	0	0	3.0	297791	8220	recent@devs|top@devs	SIGNAL	Woolworths: Cyberattack shuts online operations of Australia largest supermarket
+2026-12-09T20:38:06.351Z	1628441	bitcoin	1	1703	0	2	3.3	1594190	69	recent@bitcoin|top@bitcoin	HOT,SIGNAL	Design for a Bitcoin cryptography upgrade
+2026-12-09T20:38:06.351Z	1628223	bitcoin	1	1326	0	4	10.7	8842	485	recent@bitcoin|top@bitcoin	HOT,SIGNAL	Bitcoin’s Migration Trilemma
+2026-12-09T20:38:06.351Z	1628454	bitcoin	1	1169	0	14	2.7	74100	14251	recent@bitcoin|top@bitcoin	HOT,SIGNAL	"Choose your own adventure" approach to cryptography - Matt Corallo
+2026-12-09T20:38:06.351Z	1628534	bitcoin	1	1111	0	1	0.6	74100	14251	recent@bitcoin|top@bitcoin|recent@bitdevs	FRESH,HOT,SIGNAL	SHRINCSNET - Bitcoin Post-Quantum Signet Test Network
+2026-12-09T20:38:06.351Z	1628310	bitcoin	1	716	0	4	6.8	74100	14251	recent@bitcoin|top@bitcoin|recent@Stacker_Stocks	SIGNAL	Fear is the Mind Killer - Arthur Hayes
+2026-12-09T20:38:06.351Z	1628479	Animal_World	3	711	0	0	1.9	401865	8902	recent@science|top@science	FRESH,SIGNAL	Do Animals Grieve? Emily Anthes - NYT (Free Link)
+2026-12-09T20:38:06.351Z	1628299	history	2	578	0	2	7.2	9274	30502	recent@history|top@history	SIGNAL	Xikipedia History: John Smith founder of Jamestown, Virginia
+2026-12-09T20:38:06.351Z	1628231	lightning	1	544	0	1	10.1	382968	473	recent@lightning|top@lightning	SIGNAL	LDK 0.2.9 fixes two Lightning funds-loss vulnerabilities
+2026-12-09T20:38:06.351Z	1628536	trading	3	510	0	2	0.5	109384	204	recent@bitcoin|top@bitcoin|recent@lightning	FRESH,SIGNAL	Free 10,000 sats on Glimpse: Code GLIMPSE10
+2026-12-09T20:38:06.351Z	1628307	Politics_And_Law	3	506	0	3	7.0	401865	8902	recent@Stacker_Stocks|top@Stacker_Stocks	SIGNAL	Congressional Republicans Race to Pass Stock Trading Ban Before Dems Take Power
+2026-12-09T20:38:06.351Z	1628493	econ	2	490	0	3	1.5	402772	22809	recent@econ|top@econ	FRESH,SIGNAL	US Fed approves rate hike, signals two more coming in 2027
+2026-12-09T20:38:06.351Z	1628325	AI	1	340	0	1	6.1	1475330	298	recent@AI|top@AI	SIGNAL	Nano Banana 3 dropped yesterday!
+2026-12-09T20:38:06.351Z	1628521	bitcoin	1	327	0	0	1.1	1620450	24	recent@bitcoin|top@bitcoin	FRESH,SIGNAL	Release v1.10.13- bisq  Updating to this version is required to continue trading
+2026-12-09T20:38:06.351Z	1628397	meta	1	267	0	4	4.6	36151	1743	recent@meta|top@meta	SIGNAL	What are you working on this week?
+2026-12-09T20:38:06.351Z	1628421	AskSN	2	267	0	2	4.0	509957	5043	recent@AskSN|top@AskSN	SIGNAL	2026-27 UCL Pool: Week 6 Match Day 2
+2026-12-09T20:38:06.351Z	1628268	bitcoin	1	207	0	4	7.8	74100	14251	recent@bitcoin|top@bitcoin|recent@AMA	SIGNAL	📣 AMA Announcement: Leon Wankum, author of Digital Real Estate - TOMORROW!
+2026-12-09T20:38:06.352Z	1628496	Construction_and_Engineering	2	183	0	5	1.4	280679	24236	recent@Construction_and_Engineering|top@Construction_and_Engineering	FRESH,SIGNAL	The World's Most Unnecessary Skyscraper? | The B1M
+2026-12-09T20:38:06.352Z	1628461	math	2	180	0	0	2.5	280679	24236	recent@AI|top@AI|recent@math	SIGNAL	AI Comes for Quant Field Theory, Partially Solving Yang-Mills Millennium Problem
+2026-12-09T20:38:06.352Z	1628293	Stacker_Stocks	2	175	0	1	7.3	280679	24236	recent@Stacker_Stocks|top@Stacker_Stocks	SIGNAL	Fake Cloudflare outage goes viral, sends shares lower
+2026-12-09T20:38:06.352Z	1628284	math	2	171	0	0	7.5	280679	24236	recent@bitcoin_beginners|top@bitcoin_beginners|recent@math	SIGNAL	Bitcoin: The Mathematics Behind Its Security
+2026-12-09T20:38:06.352Z	1628468	bitcoin	1	169	0	0	2.4	78166	310	recent@bitcoin|top@bitcoin	SIGNAL	[SELL] Limited Edition 2027 Bitcoin Wall Calendars, 100k sats
+2026-12-09T20:38:06.352Z	1628471	events	3	136	0	0	2.3	272410	2692	recent@bitcoinplusplus|top@bitcoinplusplus	SIGNAL	bitcoin++ Quantum News Hour: Adam Back on SHRINCS (Dec 11, 1 PM EST)
+2026-12-09T20:38:06.352Z	1628298	AI	1	114	0	5	7.2	642641	10308	recent@AI|top@AI|recent@econ	SIGNAL	OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models
+2026-12-09T20:38:06.352Z	1628228	Stacker_Stocks	2	100	0	6	10.2	9274	30502	recent@Stacker_Stocks|top@Stacker_Stocks	SIGNAL	Daily Stock Discussion ~Stacker_Stocks
