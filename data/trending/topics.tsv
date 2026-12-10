@@ -1,42 +1,42 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2026-12-09T06:28:33.824Z; n=40
-claude	hn,sn:AI	5.6	yes	
-frank miller	hn,sn:BooksAndArticles	5.24	no	RISING
-hashpool	sn:AMA	4.06	no	RISING
-last	sn:Stacker_Sports	3.43	no	RISING
-block	sn:bitcoin	3.39	yes	
-bitkey	sn:bitcoin	3.39	yes	
-rearden	sn:bitcoin	3.34	yes	
-l-henri	sn:bitcoin	3.34	yes	
-abubakar	sn:bitcoin	3.34	yes	
-kamilla	sn:bitcoin	3.34	yes	
-bitcoin optech newsletter	sn:bitcoin	3.34	yes	
-podcast	sn:bitcoin	3.34	yes	
-legally avoiding taxes	sn:Politics_And_Law	3.25	no	RISING
-tax murder	sn:Politics_And_Law	3.25	no	RISING
-jensen style	sn:Politics_And_Law	3.25	no	RISING
-jesse drucker	sn:Politics_And_Law	3.25	no	RISING
-john carvalho	sn:bitcoin	3.19	yes	
-spark	sn:bitcoin	3.19	yes	
-formally	sn:lol	3.17	no	RISING
-wages	sn:econ	3.17	no	RISING
-not payroll	sn:econ	3.17	no	RISING
-stagnation everywhere	sn:econ	3.17	no	RISING
-robert armstrong	sn:econ	3.17	no	RISING
-fork	sn:bitcoin	3.16	yes	
-freezing	sn:bitcoin	3.16	yes	
-satoshi	sn:bitcoin	3.16	yes	
-coin	sn:bitcoin	3.16	yes	
-unenforceable	sn:bitcoin	3.16	yes	
-futile	sn:bitcoin	3.16	yes	
-will	sn:bitcoin	3.16	yes	
-hold	sn:bitcoin	3.16	yes	
-nano banana	hn	2.99	no	RISING
-ocasio-cortez	sn:news	2.98	no	RISING
-schumer	sn:news	2.98	no	RISING
-senate	sn:news	2.98	no	RISING
-post	sn:bitcoin	2.97	yes	
-self-custody	sn:bitcoin	2.95	yes	
-android bitcoin	sn:bitcoin	2.95	yes	
-cassis	sn:bitcoin	2.94	yes	
-arkade	sn:bitcoin	2.94	yes	
+# generated 2026-12-10T00:37:23.104Z; n=40
+tx-spy	sn:bitcoin	7.37	yes	
+bitcoin	sn:bitcoin	6.38	yes	
+free	hn,sn:trading	4.95	yes	
+claude	hn,sn:AI	3.91	yes	
+metrika-bitnodes	sn:bitcoin	3.82	yes	
+brno university	sn:bitcoin	3.55	yes	
+technology	sn:bitcoin	3.55	yes	
+coin	sn:bitcoin	3.55	yes	
+design	sn:bitcoin	3.26	yes	
+data center construction starts hit	sn:AI	3.23	yes	
+record	sn:AI	3.23	yes	
+october	sn:AI	3.23	yes	
+shrincsnet	sn:bitcoin	3.2	yes	
+bitcoin post-quantum signet test network	sn:bitcoin	3.2	yes	
+post	sn:bitcoin	3.15	yes	
+choose	sn:bitcoin	3.13	yes	
+matt corallo	sn:bitcoin	3.13	yes	
+migration trilemma	sn:bitcoin	3.12	yes	
+valet	sn:lightning	3.06	no	RISING
+hits	sn:lightning	3.06	no	RISING
+downloads	sn:lightning	3.06	no	RISING
+beyond abliteration	sn:AI	3.05	yes	
+surgical uncensoring	sn:AI	3.05	yes	
+reasoning models	sn:AI	3.05	yes	
+spellbreaker	sn:AI	3.05	yes	
+navy reports	sn:news	3.04	no	RISING
+suicides	sn:news	3.04	no	RISING
+attempts across	sn:news	3.04	no	RISING
+carrier strike groups	sn:news	3.04	no	RISING
+the importance	sn:Animal_World	3.04	no	RISING
+neutering pets	sn:Animal_World	3.04	no	RISING
+daily discussion thread	sn:Music	2.93	no	RISING
+music saloon	sn:Music	2.93	no	RISING
+fear	sn:bitcoin	2.9	yes	
+mind killer	sn:bitcoin	2.9	yes	
+arthur hayes	sn:bitcoin	2.9	yes	
+do animals grieve	sn:Animal_World	2.85	no	RISING
+emily anthes	sn:Animal_World	2.85	no	RISING
+free link	sn:Animal_World	2.85	no	RISING
+told	sn:AI	2.79	yes	
