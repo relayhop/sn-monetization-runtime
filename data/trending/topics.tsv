@@ -1,42 +1,42 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2026-12-10T00:37:23.104Z; n=40
-tx-spy	sn:bitcoin	7.37	yes	
-bitcoin	sn:bitcoin	6.38	yes	
-free	hn,sn:trading	4.95	yes	
-claude	hn,sn:AI	3.91	yes	
-metrika-bitnodes	sn:bitcoin	3.82	yes	
-brno university	sn:bitcoin	3.55	yes	
-technology	sn:bitcoin	3.55	yes	
-coin	sn:bitcoin	3.55	yes	
-design	sn:bitcoin	3.26	yes	
+# generated 2026-12-10T19:16:44.554Z; n=40
+bitcoin	sn:gaming,sn:BooksAndArticles,sn:events	9.79	yes	
+cloudflare	hn,sn:tech	5.95	yes	
+belgium	hn,sn:tech	5.95	yes	
+claude	hn,sn:AI	5.54	yes	
+linux	hn	5.23	yes	
+leon wankum	sn:bitcoin	4.22	yes	
+digital real estate	sn:bitcoin	4.22	yes	
+in-depth econ	sn:math	4	no	RISING
+growth	sn:math	4	no	RISING
+savings	sn:math	4	no	RISING
+saving enough	sn:math	4	no	RISING
+machines	sn:math	4	no	RISING
+more than just	sn:events	3.65	yes	
+conference	sn:events	3.65	yes	
+doom	sn:gaming	3.64	yes	
+christopher soghoian	sn:math	3.46	no	RISING
+sponsors	hn	3.41	yes	
+what	sn:meta	3.4	yes	
+final grades	sn:the_stacker_muse	3.4	yes	
+increasingly unhinged	sn:the_stacker_muse	3.4	yes	
+comments	sn:the_stacker_muse	3.4	yes	
+american lit senior seminar	sn:the_stacker_muse	3.4	yes	
+told	sn:AI	3.29	yes	
+planet	sn:AI	3.29	yes	
 data center construction starts hit	sn:AI	3.23	yes	
 record	sn:AI	3.23	yes	
 october	sn:AI	3.23	yes	
-shrincsnet	sn:bitcoin	3.2	yes	
-bitcoin post-quantum signet test network	sn:bitcoin	3.2	yes	
-post	sn:bitcoin	3.15	yes	
-choose	sn:bitcoin	3.13	yes	
-matt corallo	sn:bitcoin	3.13	yes	
-migration trilemma	sn:bitcoin	3.12	yes	
-valet	sn:lightning	3.06	no	RISING
-hits	sn:lightning	3.06	no	RISING
-downloads	sn:lightning	3.06	no	RISING
-beyond abliteration	sn:AI	3.05	yes	
-surgical uncensoring	sn:AI	3.05	yes	
-reasoning models	sn:AI	3.05	yes	
-spellbreaker	sn:AI	3.05	yes	
-navy reports	sn:news	3.04	no	RISING
-suicides	sn:news	3.04	no	RISING
-attempts across	sn:news	3.04	no	RISING
-carrier strike groups	sn:news	3.04	no	RISING
-the importance	sn:Animal_World	3.04	no	RISING
-neutering pets	sn:Animal_World	3.04	no	RISING
-daily discussion thread	sn:Music	2.93	no	RISING
-music saloon	sn:Music	2.93	no	RISING
-fear	sn:bitcoin	2.9	yes	
-mind killer	sn:bitcoin	2.9	yes	
-arthur hayes	sn:bitcoin	2.9	yes	
-do animals grieve	sn:Animal_World	2.85	no	RISING
-emily anthes	sn:Animal_World	2.85	no	RISING
-free link	sn:Animal_World	2.85	no	RISING
-told	sn:AI	2.79	yes	
+shrincsnet	sn:bitcoin	3.23	yes	
+bitcoin post-quantum signet test network	sn:bitcoin	3.23	yes	
+book release	sn:BooksAndArticles	3.16	no	RISING
+the grid resource	sn:BooksAndArticles	3.16	no	RISING
+vit ficl	sn:BooksAndArticles	3.16	no	RISING
+iran	sn:bitcoin	3.15	yes	
+how espresso	sn:bitcoin	3.15	yes	
+post-quantum bitcoin transaction	sn:bitcoin	3.15	yes	
+anne carson	sn:the_stacker_muse	3.14	no	RISING
+nobel prize	sn:the_stacker_muse	3.14	no	RISING
+stockholm	sn:the_stacker_muse	3.14	no	RISING
+announcement	sn:bitcoin	3.12	yes	
+bugle christmas album	sn:bitcoin	3.12	yes	
