@@ -64424,3 +64424,35 @@
 2026-12-11T19:38:37.645Z	1629270	devs	1	362	0	8	9.7	1010485	31	recent@devs|top@devs	SIGNAL	Linux on phones is the Future
 2026-12-11T19:38:37.645Z	1629504	AI	1	171	0	0	1.4	1575305	147	recent@AI|top@AI	FRESH,SIGNAL	Voyager 1 is talking again after engineers fixed it using notes from 1981
 2026-12-11T19:38:37.645Z	1629430	bitcoin	1	157	0	0	3.3	457256	763	recent@devs|top@devs	SIGNAL	SHRINCS, P-521, and Tripwire (design for bitcoin cryptography upgrade)
+2026-12-11T20:42:58.424Z	1629330	bitcoin	1	4058	0	0	8.1	1014665	263	recent@bitcoin|top@bitcoin|recent@lightning	HOT,SIGNAL	Bitcoin cryptography upgrade, BIP drafts, Q&A - Bitcoin Optech Newsletter #435
+2026-12-11T20:42:58.424Z	1629269	art	3	3786	0	1	10.9	988069	357	recent@tech|top@tech|recent@BooksAndArticles	HOT,SIGNAL	It's alive... IT'S ALIVE! My sunrise lamp is here!
+2026-12-11T20:42:58.424Z	1629530	econ	2	2081	0	13	1.2	48657	17396	recent@econ|top@econ	FRESH,HOT,SIGNAL,SELF_POST_OPP	[Econ Puzzle] *What* did you say is optimal?
+2026-12-11T20:42:58.424Z	1629344	science	2	1714	0	7	7.3	382968	488	recent@science|top@science	HOT,SIGNAL,SELF_POST_OPP	Hundreds of papers report randomly generated numbers as data
+2026-12-11T20:42:58.424Z	1629285	bitcoin	1	1576	0	3	10.1	1278026	981	recent@bitcoin|top@bitcoin|recent@bitcoin_beginners	HOT,SIGNAL	A history of Bitcoin battle scars - I didn't write but I'd like to see 👀
+2026-12-11T20:42:58.424Z	1629460	privacy	1	1240	0	0	3.8	553	3574	recent@privacy|top@privacy	HOT,SIGNAL	God Mode at the Border: Compromising Passport, Visa, and Immigration Systems
+2026-12-11T20:42:58.424Z	1629336	bitcoin	1	1051	0	1	7.6	3823	151	recent@bitcoin|top@bitcoin	HOT,SIGNAL	Brekken and Karpelès: quantum won't break Bitcoin, people might
+2026-12-11T20:42:58.424Z	1629373	Construction_and_Engineering	2	948	0	1	6.2	1628841	13	recent@Construction_and_Engineering|top@Construction_and_Engineering	SIGNAL	HVAC apprentice here: can a Bitcoin miner replace your heater? I ran the numbers
+2026-12-11T20:42:58.424Z	1629462	bitcoin	1	804	0	0	3.8	14476	342	recent@bitcoin|top@bitcoin	SIGNAL	The Core 9 Proposal situation.
+2026-12-11T20:42:58.424Z	1629375	tutorials	2	675	0	8	6.1	2795	1471	recent@bitcoin|top@bitcoin|recent@bitcoin_beginners	SIGNAL,SELF_POST_OPP	Bitcoin Quest - mobile/browser educational game where you can earn sats
+2026-12-11T20:42:58.424Z	1629333	bitcoin_beginners	1	576	0	0	7.8	30782	26342	recent@bitcoin_beginners|top@bitcoin_beginners	SIGNAL	Bitcoin Beginners Newsletter #128
+2026-12-11T20:42:58.424Z	1629365	news	2	496	0	0	6.4	272410	2720	recent@news|top@news	SIGNAL	The Pentagon Has Been Hacked
+2026-12-11T20:42:58.424Z	1629388	DIY	3	483	0	1	5.8	280679	24273	recent@bitcoin|top@bitcoin|recent@lightning	SIGNAL	The best cheap kit I found for setting up a Bitcoin/LN node
+2026-12-11T20:42:58.424Z	1629483	Stacker_Stocks	2	444	0	1	3.2	1628841	13	recent@Stacker_Stocks|top@Stacker_Stocks	SIGNAL	Bitcoin treasury companies are turning into sellers. Is the playbook broken?
+2026-12-11T20:42:58.424Z	1629369	Stacker_Stocks	2	436	0	1	6.4	1321152	97	recent@Stacker_Stocks|top@Stacker_Stocks	SIGNAL	US Dollar Surges to Its Highest Level Since March 2025
+2026-12-11T20:42:58.424Z	1629513	bitcoin	1	433	0	0	1.7	328486	5580	recent@bitcoin|top@bitcoin	FRESH,SIGNAL	Draft BIP: SegWit v3 512-bit Curve Upgrade — “The Big Beautiful Curve”
+2026-12-11T20:42:58.424Z	1629448	Politics_And_Law	3	427	0	0	4.0	401865	8903	recent@Stacker_Stocks|top@Stacker_Stocks	SIGNAL	College Station ISD Approves TSMC Tax Agreement For $22.6 Billion Chip Factory
+2026-12-11T20:42:58.424Z	1629293	AskSN	2	406	0	1	9.8	1532836	2068	recent@bitcoin|top@bitcoin|recent@Stacker_Stocks	SIGNAL	You need to know these 5 laws that control your life.🤔🤫🫶🫶✍️✍️🙏🙏👇👇
+2026-12-11T20:42:58.424Z	1629468	bitcoin	1	384	0	1	3.7	1552562	241	recent@bitcoin|top@bitcoin	SIGNAL	Reports of Bitcoin's death have always been greatly exaggerated
+2026-12-11T20:42:58.424Z	1629268	tech	1	379	0	0	11.1	382968	488	recent@tech|top@tech	SIGNAL	Update on the May 2026 GitHub security incident
+2026-12-11T20:42:58.424Z	1629357	Stacker_Stocks	2	379	0	0	6.9	1321152	97	recent@Stacker_Stocks|top@Stacker_Stocks	SIGNAL	AWS CEO Says CUDA Is No Longer a Strong Moat for NVIDIA
+2026-12-11T20:42:58.424Z	1629270	devs	1	362	0	8	10.8	1010485	31	recent@devs|top@devs	SIGNAL	Linux on phones is the Future
+2026-12-11T20:42:58.424Z	1629378	Politics_And_Law	3	356	0	0	6.0	280679	24273	recent@econ|top@econ|recent@history	SIGNAL	The Revolution’s Impact on Slavery
+2026-12-11T20:42:58.424Z	1629294	science	2	337	0	0	9.8	382968	488	recent@science|top@science	SIGNAL	NASA’s Voyager 1 Sending Data to Earth Again
+2026-12-11T20:42:58.424Z	1629392	econ	2	320	0	0	5.5	280679	24273	recent@econ|top@econ	SIGNAL	Chipping Away at Dollar Dominance
+2026-12-11T20:42:58.424Z	1629567	Stacker_Stocks	2	267	0	1	0.5	1628841	13	recent@Stacker_Stocks|top@Stacker_Stocks	FRESH,SIGNAL	Metaplanet-Update
+2026-12-11T20:42:58.424Z	1629339	news	2	255	0	0	7.5	297791	8226	recent@news|top@news	SIGNAL	Passport details of Harry and Meghan, Sam Altman & other leading figures leaked
+2026-12-11T20:42:58.424Z	1629504	AI	1	171	0	0	2.5	1575305	147	recent@AI|top@AI|recent@ideasfromtheedge	SIGNAL	Voyager 1 is talking again after engineers fixed it using notes from 1981
+2026-12-11T20:42:58.424Z	1629430	bitcoin	1	157	0	0	4.4	457256	763	recent@devs|top@devs	SIGNAL	SHRINCS, P-521, and Tripwire (design for bitcoin cryptography upgrade)
+2026-12-11T20:42:58.424Z	1629345	Construction_and_Engineering	2	137	0	0	7.2	9274	30578	recent@Construction_and_Engineering|top@Construction_and_Engineering|recent@history	SIGNAL	Xikipedia History: Lake Powell of Arizona and Utah
+2026-12-11T20:42:58.424Z	1629280	Stacker_Stocks	2	121	0	6	10.3	9274	30578	recent@Stacker_Stocks|top@Stacker_Stocks	SIGNAL	Daily Stock Discussion ~Stacker_Stocks
+2026-12-11T20:42:58.424Z	1629518	tech	1	106	0	0	1.6	12309	3795	recent@privacy|top@privacy|recent@devs	FRESH,SIGNAL	How to turn an Apple TV into a home VPN with Tailscale
