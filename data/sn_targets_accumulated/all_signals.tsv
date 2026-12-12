@@ -64511,3 +64511,35 @@
 2026-12-12T10:58:40.721Z	1629713	bitcoin	1	199	0	1	6.0	1513887	101	recent@bitcoin|top@bitcoin	SIGNAL	The power of Bitcoiners - Bitcoiners vs. CloudFlare
 2026-12-12T10:58:40.721Z	1629699	news	2	110	0	0	7.2	458256	5199	recent@news|top@news	SIGNAL	Netflix Secures Exclusive U.S. Rights to Men's World Cups 2030 and 2034
 2026-12-12T10:58:40.721Z	1629710	devs	1	102	0	0	6.2	297791	8230	recent@devs|top@devs	SIGNAL	Hackers Exploit Critical Vite Flaw 2 Deploy Havoc Shellcode Hidden in Battery
+2026-12-12T21:58:14.851Z	1629822	math	2	6793	0	28	7.8	74100	14328	recent@bitcoin|top@bitcoin|recent@bitdevs	HOT,SIGNAL	Why Bitcoin needs to move off secp256k1 quickly
+2026-12-12T21:58:14.851Z	1629816	BooksAndArticles	2	3686	0	8	8.1	724606	14802	recent@econ|top@econ|recent@BooksAndArticles	HOT,SIGNAL,SELF_POST_OPP	The American Way of Welfare, Book Review (WSJ, Leslie Lenkowsky)
+2026-12-12T21:58:14.851Z	1629938	bitcoin	1	3452	0	1	3.2	934367	1156	recent@bitcoin|top@bitcoin|recent@lightning	HOT,SIGNAL	Licash updates
+2026-12-12T21:58:14.851Z	1629969	meta	1	1285	0	6	1.7	48657	17422	recent@meta|top@meta	FRESH,HOT,SIGNAL	Stacker News Monthly: November 2026
+2026-12-12T21:58:14.851Z	1629798	BooksAndArticles	2	1100	0	1	9.4	30782	26344	recent@BooksAndArticles|top@BooksAndArticles	HOT,SIGNAL	Books & Articles Weekly, #139
+2026-12-12T21:58:14.851Z	1629914	the_stacker_muse	3	1049	0	6	4.1	48657	17422	recent@AskSN|top@AskSN|recent@the_stacker_muse	HOT,SIGNAL,SELF_POST_OPP	Your "been briefed" stories?
+2026-12-12T21:58:14.851Z	1629802	gaming	3	1008	0	3	9.1	272410	2731	recent@history|top@history|recent@gaming	HOT,SIGNAL	This was the chess video game we 90s kids loved: Battle Chess
+2026-12-12T21:58:14.851Z	1629767	tech	1	645	0	0	11.7	1629767	1	recent@privacy|top@privacy|recent@tech	SIGNAL	i built a accountless restic backup storage paid over lightning
+2026-12-12T21:58:14.851Z	1629773	gaming	3	627	0	11	11.0	9274	30601	top@gaming|top@Stacker_Sports	SIGNAL,SELF_POST_OPP	The SN Daily Putt #214: Play, Putt, Score, ZAP!⚡️⛳️
+2026-12-12T21:58:14.851Z	1629825	bitcoin	1	572	0	1	7.6	996769	69	recent@bitcoin|top@bitcoin|recent@bitdevs	SIGNAL	🎙 NEW EPISODE: The Internet Is on Fire: Private Messaging & Chat Control
+2026-12-12T21:58:14.851Z	1629849	AI	1	501	0	2	6.8	12309	3796	recent@AI|top@AI|recent@movies	SIGNAL	AI agent cracks HDMI video encryption with private keys from monitor firmwares
+2026-12-12T21:58:14.851Z	1629892	Stacker_Sports	3	490	0	1	4.8	38951	2551	recent@Stacker_Sports|top@Stacker_Sports	SIGNAL	Arizona Cardinal ad
+2026-12-12T21:58:14.851Z	1629896	AI	1	477	0	2	4.8	30782	26344	recent@AI|top@AI|recent@Politics_And_Law	SIGNAL	Sacks Unloads: Anthropic Has "Fully Captured Washington" And The Mask Is Off
+2026-12-12T21:58:14.851Z	1629867	Politics_And_Law	3	472	0	1	6.0	1628841	41	recent@Stacker_Stocks|top@Stacker_Stocks	SIGNAL	Trump insider trading allegations, Part 3: Congress (Pelosi, Greene, Burr)
+2026-12-12T21:58:14.851Z	1629821	charts_and_maps	2	423	0	2	7.8	458256	5201	recent@econ|top@econ|recent@charts_and_maps	SIGNAL	Roughly 1% of U.S. Fathers Living With a Partner Are Stay-at-Home Dads
+2026-12-12T21:58:14.851Z	1629784	math	2	395	0	0	10.7	328182	4167	recent@bitcoin|top@bitcoin|recent@bitdevs	SIGNAL	A Statement from Cryptography Researchers
+2026-12-12T21:58:14.851Z	1629925	charts_and_maps	2	360	0	1	3.6	328182	4167	recent@charts_and_maps|top@charts_and_maps	SIGNAL	World's deepest underground research facilities
+2026-12-12T21:58:14.851Z	1629953	bitcoin	1	349	0	0	2.6	328182	4167	recent@bitcoin|top@bitcoin	SIGNAL	Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive”
+2026-12-12T21:58:14.851Z	1629910	the_stacker_muse	3	326	0	0	4.4	900202	3008	recent@BooksAndArticles|top@BooksAndArticles|recent@the_stacker_muse	SIGNAL	Unpublished John le Carré Smiley novel discovered in Oxford
+2026-12-12T21:58:14.851Z	1629804	ideasfromtheedge	2	312	0	0	8.8	88718	50921	recent@science|top@science|recent@ideasfromtheedge	SIGNAL	Where Did Homo Sapiens Come From? In Search of the Ancestral Human Homeland
+2026-12-12T21:58:14.851Z	1629839	bitcoin	1	280	0	0	7.1	296825	6013	recent@bitcoin|top@bitcoin|recent@bitcoin_beginners	SIGNAL	What's all about the Ledger Taproot news?
+2026-12-12T21:58:14.851Z	1629907	bitcoin	1	266	0	0	4.4	296825	6013	recent@bitcoin|top@bitcoin|recent@bitcoin_beginners	SIGNAL	The Dark Reality of Bitcoin in the UK
+2026-12-12T21:58:14.851Z	1629830	HealthAndFitness	3	260	0	8	7.3	88718	50921	recent@HealthAndFitness|top@HealthAndFitness	SIGNAL,SELF_POST_OPP	Daily Accountability Thread
+2026-12-12T21:58:14.851Z	1629983	meta	1	244	0	1	1.2	1	28110	recent@meta|top@meta	FRESH,SIGNAL	SN Saturday Newsletter 12/12/26
+2026-12-12T21:58:14.851Z	1629788	bitcoin	1	231	0	0	10.4	272410	2731	recent@bitdevs|top@bitdevs	SIGNAL	Hologram: ZK-based rescue for Casascius coins | Blockstream Research
+2026-12-12T21:58:14.851Z	1629964	Stacker_Sports	3	210	0	1	1.9	9274	30601	recent@Stacker_Sports|top@Stacker_Sports	FRESH,SIGNAL	SN BETS: Sabres vs Ducks. No Ryan No Problem ? Game #32 of 84!
+2026-12-12T21:58:14.851Z	1629936	AskSN	2	179	0	1	3.3	296825	6013	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitcoinplusplus	SIGNAL	Still wondering who he is?
+2026-12-12T21:58:14.851Z	1629785	Stacker_Stocks	2	160	0	0	10.6	9274	30601	recent@Stacker_Stocks|top@Stacker_Stocks	SIGNAL	Daily Stock Discussion ~Stacker_Stocks
+2026-12-12T21:58:14.851Z	1629999	econ	2	142	0	0	0.8	1293586	2783	recent@econ|top@econ	FRESH,SIGNAL	Costco CEO says panic buying amid tech outages boosted sales
+2026-12-12T21:58:14.851Z	1629774	meta	1	139	0	0	11.0	36151	1746	recent@meta|top@meta	SIGNAL	This Day on SN: December 12
+2026-12-12T21:58:14.851Z	1629850	Animal_World	3	115	0	1	6.8	272410	2731	recent@Stacker_Stocks|top@Stacker_Stocks|recent@Animal_World	SIGNAL	Dario Amodei consults a horse for Anthropic decisions
+2026-12-12T21:58:14.851Z	1629807	news	2	100	0	0	8.6	272410	2731	recent@news|top@news	SIGNAL	Seven killed, about 1,000 injured as blasts rock Serbia explosives factory
