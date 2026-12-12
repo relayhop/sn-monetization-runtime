@@ -1,0 +1,46 @@
+# id	sub	tier	score	bounty	ncom	ageH	op_since	op_nitems	hits	tags	title
+1629624	bitcoin	1	2480	0	6	10.9	74100	14315	recent@bitcoin|top@bitcoin|recent@bitdevs	HOT,SIGNAL	What the heck is a tripwire?
+1629709	bitcoin	1	2430	0	6	5.7	127838	1238	recent@bitcoin|top@bitcoin|recent@bitdevs	HOT,SIGNAL	What’s a NUMS point?
+1629614	DIY	3	1852	0	1	11.6	144357	4830	recent@bitcoin|top@bitcoin	HOT,SIGNAL	Live From San Antonio, Texas | SNL #254
+1629713	bitcoin	1	199	0	1	5.3	1513887	101	recent@bitcoin|top@bitcoin	SIGNAL	The power of Bitcoiners - Bitcoiners vs. CloudFlare
+1629710	devs	1	102	0	0	5.6	297791	8230	recent@devs|top@devs	SIGNAL	Hackers Exploit Critical Vite Flaw 2 Deploy Havoc Shellcode Hidden in Battery
+1629136	bitcoin	1	6148	0	16	35.0	74100	14315	recent@bitcoin	HOT	Something may be wrong with some Ledger generated taproot addresses
+1629513	bitcoin	1	5512	0	14	15.3	328486	5585	recent@bitcoin|top@bitcoin	HOT	Draft BIP: SegWit v3 512-bit Curve Upgrade — “The Big Beautiful Curve”
+1629330	bitcoin	1	4058	0	0	21.7	1014665	263	recent@bitcoin|top@bitcoin|recent@lightning	HOT	Bitcoin cryptography upgrade, BIP drafts, Q&A - Bitcoin Optech Newsletter #435
+1629269	art	3	3810	0	1	24.5	988069	357	recent@tech	HOT	It's alive... IT'S ALIVE! My sunrise lamp is here!
+1629285	bitcoin	1	1576	0	3	23.7	1278026	982	recent@bitcoin|top@bitcoin|recent@bitcoin_beginners	HOT	A history of Bitcoin battle scars - I didn't write but I'd like to see 👀
+1629598	DIY	3	1410	0	2	12.5	144357	4830	recent@bitcoin|top@bitcoin	HOT	PlebLab San Antonio Launches with Bull Bitcoin as Launch Partner
+1629460	privacy	1	1384	0	1	17.4	553	3574	recent@privacy|top@privacy	HOT	God Mode at the Border: Compromising Passport, Visa, and Immigration Systems
+1629579	bitcoin	1	1113	0	0	13.6	74100	14315	recent@bitcoin|top@bitcoin|recent@bitdevs	HOT	Hashcover: just put the opcodes in the bag - James O'Beirne
+1629336	bitcoin	1	1051	0	1	21.2	3823	151	recent@bitcoin|top@bitcoin	HOT	Brekken and Karpelès: quantum won't break Bitcoin, people might
+1629231	bitcoin	1	961	0	0	30.2	74100	14315	recent@bitcoin|recent@bitdevs		A two phases approach to the potential cryptography upgrade - pythcoiner
+1629462	bitcoin	1	904	0	1	17.3	14476	342	recent@bitcoin|top@bitcoin		The Core 9 Proposal situation.
+1629375	tutorials	2	675	0	8	19.7	2795	1471	recent@bitcoin|top@bitcoin|recent@bitcoin_beginners	SELF_POST_OPP	Bitcoin Quest - mobile/browser educational game where you can earn sats
+1629582	AI	1	645	0	1	13.1	297791	8230	recent@AI|top@AI		OpenAI officially launches its newest & most powerful AI model GPT-6.3 Astra
+1629333	bitcoin_beginners	1	602	0	0	21.3	30782	26342	recent@bitcoin_beginners|top@bitcoin_beginners		Bitcoin Beginners Newsletter #128
+1629388	DIY	3	563	0	1	19.4	280679	24273	recent@bitcoin|top@bitcoin|recent@lightning		The best cheap kit I found for setting up a Bitcoin/LN node
+1629293	AskSN	2	406	0	2	23.4	1532836	2075	recent@bitcoin|top@bitcoin		You need to know these 5 laws that control your life.🤔🤫🫶🫶✍️✍️🙏🙏👇👇
+1629468	bitcoin	1	384	0	1	17.3	1552562	244	recent@bitcoin|top@bitcoin		Reports of Bitcoin's death have always been greatly exaggerated
+1629268	tech	1	379	0	0	24.7	382968	492	recent@tech		Update on the May 2026 GitHub security incident
+1629270	devs	1	362	0	8	24.3	1010485	31	recent@devs		Linux on phones is the Future
+1629260	lightning	1	231	0	1	27.2	382968	492	recent@lightning		Alby Hub v1.24.10 Julian Assange released
+1629504	AI	1	171	0	0	16.1	1575305	148	recent@AI|top@AI		Voyager 1 is talking again after engineers fixed it using notes from 1981
+1629430	bitcoin	1	157	0	0	18.0	457256	763	recent@devs|top@devs		SHRINCS, P-521, and Tripwire (design for bitcoin cryptography upgrade)
+1629518	tech	1	156	0	0	15.2	12309	3795	recent@privacy|top@privacy|recent@devs		How to turn an Apple TV into a home VPN with Tailscale
+1629492	bitcoin	1	67	0	0	16.4	272410	2721	recent@bitcoin_beginners|top@bitcoin_beginners		Two bitcoiners, two opposing views: Will Bitcoin be money?
+1629319	AI	1	66	0	2	22.1	642641	10322	recent@AI|top@AI		China won the trade war- Looks like AI Gamble will not save Petrodollar empire.
+1629515	bitcoin	1	36	0	0	15.3	296825	6007	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitdevs		FUD manufacturers say, Bitcoin's security is at risk.
+1629384	bitcoin	1	36	0	0	19.6	296825	6007	recent@bitcoin_beginners|top@bitcoin_beginners		Ledger security update: Bitcoin Taproot
+1629415	bitcoin	1	36	0	0	18.5	238412	498	recent@bitcoin_beginners|top@bitcoin_beginners		The "Bitcoin Is Broken" Panic Was Created On Purpose
+1629653	devs	1	36	0	0	8.6	297791	8230	recent@devs|top@devs		Ominous global warnings as AI shakes security foundations of the internet
+1629228	math	2	35	0	0	30.3	1248037	2127	recent@devs|recent@AI		Beyond the Theorem Economy | Hacker News
+1629374	meta	1	33	0	1	19.8	2795	1471	recent@meta|top@meta		top territory list
+1629733	AI	1	21	0	1	3.4	382968	492	recent@AI|top@AI		OpenAI sets up first mainland China subsidiary
+1629613	bitcoin	1	21	0	0	11.8	238412	498	recent@AI|top@AI		Bitcoin's immediate threat
+1629139	AI	1	21	0	0	34.8	1604245	18	recent@AI		Broadcom (AVGO) Is Down 34% Despite Record AI Growth
+1629148	AI	1	19	0	0	34.2	1575305	148	recent@AI		AI revived a stalled 1980s proof and built the field that glues protons together
+1629429	bitcoin	1	0	0	0	18.1	1599631	6	recent@bitcoin|top@bitcoin		Your Bitcoin block has a seal
+1629760	bitcoin	1	0	0	0	1.2	1628841	20	recent@bitdevs|top@bitdevs	FRESH	What's a hash-based signature, and why is everyone suddenly talking about them?
+1629767	tech	1	0	0	0	0.0	1629767	1	recent@privacy|top@privacy|recent@tech	FRESH	i built a accountless restic backup storage paid over lightning
+1629766	AI	1	0	0	0	0.5	272410	2721	recent@devs|top@devs|recent@AI	FRESH	benthecarman | BitTorrent plugin to download AI models in MeshLLM via P2P
+1629527	devs	1	0	0	0	14.9	297791	8230	recent@devs|top@devs		Two New Linux TCP/IP Bugs Give Low-Privilege Account Root Without User Namespace
