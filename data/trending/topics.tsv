@@ -1,42 +1,42 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2026-12-11T11:24:02.140Z; n=40
-bitcoin	sn:gaming,sn:BooksAndArticles,sn:events	9.94	yes	
-open-weight	hn	5.29	yes	
-leon wankum	sn:bitcoin	4.22	yes	
-digital real estate	sn:bitcoin	4.22	yes	
-in-depth econ	sn:math	4	no	RISING
-growth	sn:math	4	yes	
-savings	sn:math	4	no	RISING
-saving enough	sn:math	4	no	RISING
-machines	sn:math	4	no	RISING
-doom	sn:gaming	3.72	yes	
-something	sn:bitcoin	3.68	yes	
-ledger	sn:bitcoin	3.68	yes	
-back	hn,sn:bitcoin	3.67	yes	
-parallels	sn:family	3.51	no	RISING
-parenting	sn:family	3.51	no	RISING
-investing	sn:family	3.51	no	RISING
-rumors	sn:bitcoin	3.51	yes	
-what	sn:meta	3.45	yes	
-final grades	sn:the_stacker_muse	3.4	yes	
-increasingly unhinged	sn:the_stacker_muse	3.4	yes	
-comments	sn:the_stacker_muse	3.4	yes	
-american lit senior seminar	sn:the_stacker_muse	3.4	yes	
-how espresso	sn:bitcoin	3.17	yes	
-post-quantum bitcoin transaction	sn:bitcoin	3.17	yes	
-book release	sn:BooksAndArticles	3.16	no	RISING
-the grid resource	sn:BooksAndArticles	3.16	no	RISING
-vit ficl	sn:BooksAndArticles	3.16	no	RISING
-iran	sn:bitcoin	3.16	yes	
-anne carson	sn:the_stacker_muse	3.14	no	RISING
-nobel prize	sn:the_stacker_muse	3.14	no	RISING
-stockholm	sn:the_stacker_muse	3.14	no	RISING
-announcement	sn:bitcoin	3.12	yes	
-bugle christmas album	sn:bitcoin	3.12	yes	
-bitcoin-stealing	sn:bitcoin	3.1	yes	
-government pays investment banks	sn:Politics_And_Law	3.08	no	RISING
-toby nangle	sn:Politics_And_Law	3.08	no	RISING
-live	sn:events	3.05	yes	
-cloudflare	sn:tech	3.01	yes	
-belgium	sn:tech	3.01	yes	
-new danish	hn	2.98	no	RISING
+# generated 2026-12-12T08:01:54.948Z; n=40
+bitcoin	sn:bitcoin,sn:DIY	12.58	yes	
+what	sn:econ,sn:bitcoin	10.51	yes	
+astra	hn,sn:AI	8.53	yes	
+trace	hn	5.1	no	RISING
+show	hn	4.86	no	RISING
+econ puzzle	sn:econ	3.75	no	RISING
+draft	sn:bitcoin	3.74	yes	
+curve upgrade	sn:bitcoin	3.74	yes	
+the big beautiful curve	sn:bitcoin	3.74	yes	
+bitcoin optech newsletter	sn:bitcoin	3.61	yes	
+alive	sn:art	3.58	yes	
+parallels	sn:family	3.55	no	RISING
+parenting	sn:family	3.55	no	RISING
+investing	sn:family	3.55	no	RISING
+puzzle	sn:math	3.38	no	RISING
+ramanujan	sn:math	3.38	no	RISING
+nums	sn:bitcoin	3.36	yes	
+dario amodei	hn	3.29	yes	
+live from san antonio	sn:DIY	3.26	yes	
+texas	sn:DIY	3.26	yes	
+hundreds	sn:science	3.25	no	RISING
+god mode	sn:privacy	3.14	no	RISING
+border	sn:privacy	3.14	no	RISING
+compromising passport	sn:privacy	3.14	no	RISING
+visa	sn:privacy	3.14	no	RISING
+immigration systems	sn:privacy	3.14	no	RISING
+san antonio launches	sn:DIY	3.14	yes	
+bull bitcoin	sn:DIY	3.14	yes	
+launch partner	sn:DIY	3.14	yes	
+hashcover	sn:bitcoin	3.05	yes	
+james	sn:bitcoin	3.05	yes	
+beirne	sn:bitcoin	3.05	yes	
+brekken	sn:bitcoin	3.02	yes	
+karpel	sn:bitcoin	3.02	yes	
+sunday leaders bounty	sn:Stacker_Sports	2.96	no	RISING
+the core	sn:bitcoin	2.96	yes	
+proposal	sn:bitcoin	2.96	yes	
+becomes most awarded game	sn:Music	2.91	no	RISING
+the game awards history with	sn:Music	2.91	no	RISING
+trophies	sn:Music	2.91	no	RISING
