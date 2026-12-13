@@ -1,0 +1,58 @@
+# id	sub	tier	score	bounty	ncom	ageH	op_since	op_nitems	hits	tags	title
+1630163	tech	1	442	0	2	6.7	382968	498	recent@tech|top@tech	SIGNAL	Seagate has sold out all of next year's HDD supply
+1630214	DIY	3	258	0	0	2.5	457256	767	recent@tech|top@tech|recent@AI	SIGNAL	Hermes Agent Guide
+1630164	AI	1	249	0	0	6.7	30993	3777	recent@AI|top@AI	SIGNAL	Researchers derailed AI cyberattacks with video games
+1630179	bitcoin	1	228	0	0	5.3	296825	6022	recent@bitcoin|top@bitcoin|recent@bitcoin_beginners	SIGNAL	A miner scoops up $1.1 million in misplaced BTC after apparent transfer error
+1630256	math	2	100	0	0	0.8	74100	14335	recent@bitcoin|top@bitcoin	FRESH,SIGNAL	context on ciphersuite life-cycle management - Adam Back
+1629822	math	2	7880	0	39	25.8	74100	14335	recent@bitcoin|recent@bitdevs	HOT	Why Bitcoin needs to move off secp256k1 quickly
+1629938	bitcoin	1	3538	0	1	21.3	934367	1156	recent@bitcoin|top@bitcoin|recent@lightning	HOT	Licash updates
+1629709	bitcoin	1	3258	0	11	35.4	127838	1240	recent@bitcoin|recent@bitdevs	HOT	What’s a NUMS point?
+1630114	bitcoin	1	3121	0	1	12.1	223678	6758	top@bitcoin	HOT	Cyber Polygon. Trust the math, meatbags...
+1629767	tech	1	1677	0	4	29.8	1629767	4	recent@privacy|recent@tech	HOT	i built a accountless restic backup storage paid over lightning
+1629969	meta	1	1605	0	9	19.7	48657	17425	recent@meta|top@meta	HOT	Stacker News Monthly: November 2026
+1630089	DIY	3	742	0	0	14.6	457256	767	recent@tech|top@tech		Decentralized Internet Guide
+1630029	math	2	668	0	0	17.6	74100	14335	recent@bitcoin|top@bitcoin|recent@bitdevs		bitcoin-doom-clock · Sjors Provoost
+1629825	bitcoin	1	572	0	1	25.7	996769	69	recent@bitcoin|recent@bitdevs|recent@nostr		🎙 NEW EPISODE: The Internet Is on Fire: Private Messaging & Chat Control
+1629896	AI	1	527	0	2	22.8	30782	26346	recent@AI|top@AI		Sacks Unloads: Anthropic Has "Fully Captured Washington" And The Mask Is Off
+1629849	AI	1	501	0	2	24.9	12309	3796	recent@AI		AI agent cracks HDMI video encryption with private keys from monitor firmwares
+1630032	tech	1	471	0	6	17.5	1293586	2789	recent@tech|top@tech|recent@AI		16-year-old ‘stayed up all night’ to build an AI side hustle
+1629983	meta	1	445	0	1	19.3	1	28111	recent@meta|top@meta		SN Saturday Newsletter 12/12/26
+1629733	AI	1	429	0	2	33.1	382968	498	recent@AI		OpenAI sets up first mainland China subsidiary
+1629784	math	2	395	0	0	28.7	328182	4167	recent@bitcoin|recent@bitdevs|recent@AI		A Statement from Cryptography Researchers
+1629953	bitcoin	1	349	0	1	20.6	328182	4167	recent@bitcoin|top@bitcoin		Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive”
+1630076	AI	1	318	0	2	15.8	1575305	150	recent@AI|top@AI		LLMs now write a whole indexed web's worth of text every 15 days
+1629710	devs	1	304	0	0	35.3	297791	8238	recent@devs		Hackers Exploit Critical Vite Flaw 2 Deploy Havoc Shellcode Hidden in Battery
+1629766	AI	1	302	0	0	30.2	272410	2739	recent@devs|recent@AI		benthecarman | BitTorrent plugin to download AI models in MeshLLM via P2P
+1629936	AskSN	2	294	0	2	21.4	296825	6022	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitcoinplusplus		Still wondering who he is?
+1629839	bitcoin	1	280	0	0	25.1	296825	6022	recent@bitcoin|recent@bitcoin_beginners		What's all about the Ledger Taproot news?
+1629713	bitcoin	1	268	0	2	35.0	1513887	102	recent@bitcoin		The power of Bitcoiners - Bitcoiners vs. CloudFlare
+1629907	bitcoin	1	266	0	1	22.5	296825	6022	recent@bitcoin|top@bitcoin|recent@bitcoin_beginners		The Dark Reality of Bitcoin in the UK
+1629788	bitcoin	1	252	0	0	28.4	272410	2739	recent@bitdevs		Hologram: ZK-based rescue for Casascius coins | Blockstream Research
+1629738	lightning	1	209	0	1	32.9	382968	498	recent@lightning		Hybrid Post Quantum Lightning Channels
+1629774	meta	1	139	0	0	29.0	36151	1747	recent@meta		This Day on SN: December 12
+1629965	bitcoin	1	126	0	1	19.9	296825	6022	recent@bitcoin_beginners|top@bitcoin_beginners|recent@lightning		Your next favorite coffee shop might just be a Bitcoin friendly one
+1630086	devs	1	102	0	0	14.7	297791	8238	recent@devs|top@devs		GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Repos
+1629932	events	3	91	0	0	21.4	272410	2739	recent@bitcoinplusplus|top@bitcoinplusplus		Day 12: btc++ advent talk with calle, joschisan, tnull, michael1011, niftynei
+1629923	AI	1	90	0	0	21.8	1575305	150	recent@AI|top@AI		Claude Mythos quietly undid a user's edit to its memory, thinking 'I'm livid'
+1630186	bitcoin	1	84	0	0	4.6	296825	6022	recent@bitcoin_beginners|top@bitcoin_beginners		That ridiculous cycle
+1629873	bitcoin	1	83	0	1	23.6	296825	6022	recent@bitcoin_beginners|top@bitcoin_beginners|recent@AI		BitGo CEO offers 100 BTC challenge to Anthropic
+1630194	AskSN	2	61	0	0	4.2	296825	6022	recent@AI|top@AI		Can We Stay Free in the Age of AI?
+1630052	bitcoin	1	57	0	0	17.1	296825	6022	recent@bitcoin_beginners|top@bitcoin_beginners		Everything is Hackable, Except Bitcoin
+1630016	math	2	57	0	0	18.1	1248037	2128	top@AI		Topology and Homotopy Groups of Spheres | Hacker News
+1629961	art	3	56	0	6	20.1	1556502	23	recent@lightning|top@lightning|recent@nostr		[BOUNTY]Fountain of Youth needs art
+1630124	bitcoin	1	51	0	1	11.2	593189	917	recent@bitcoin|top@bitcoin		Ship Stock SLH-DSA First, Let the Fee Market Handle the Rest
+1630176	bitcoin	1	47	0	0	5.6	296825	6022	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitdevs		The Business of Fear
+1630075	bitcoin	1	36	0	0	15.9	1596321	11	recent@bitcoin_beginners|top@bitcoin_beginners		LiJ wallet update: BOLT 12 async payments, Cloudflare optional, and Basic mode
+1630008	bitcoin	1	36	0	0	18.5	296825	6022	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitdevs		Hashcover: safeguard ECC break with mimimal change
+1629799	devs	1	36	0	0	27.4	297791	8238	recent@devs		Microsoft Detail ShadowWraith Windows Backdoor That Compiles & Runs C# in Memory
+1630249	bitcoin	1	21	0	0	1.1	74100	14335	recent@bitcoin|top@bitcoin|recent@bitdevs	FRESH	Ledger Taproot flaw: who is affected and what to do? - Wizardsardine
+1630137	bitcoin	1	0	0	0	8.9	296825	6022	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitdevs		If you're concerned about AI, quantum computing and the future
+1630116	bitcoin	1	0	0	0	12.0	296825	6022	recent@bitcoin_beginners|top@bitcoin_beginners		Someone added HashCover schemes and hybrid sigs to SeedSigner experimental
+1630221	bitcoin	1	0	0	0	2.1	1532836	2088	recent@bitcoin_Mining|top@bitcoin_Mining		Statistics blockparty 52
+1630263	bitcoin	1	0	0	0	0.3	272410	2739	recent@bitdevs|top@bitdevs	FRESH	Canopy • SHRINCSnet test wallet built with NBitcoin and .NET WebAssembly
+1630253	bitcoin	1	0	0	0	1.0	272410	2739	recent@bitdevs|top@bitdevs	FRESH	Making hash-based signatures up to 361x faster on hardware wallets
+1630242	devs	1	0	0	0	1.4	297791	8238	recent@devs|top@devs	FRESH	Crypto’s next reckoning: artificial intelligence, quantum computing & Washington
+1630229	devs	1	0	0	0	1.8	297791	8238	recent@devs|top@devs	FRESH	NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver
+1630063	devs	1	0	0	0	16.7	297791	8238	recent@devs|top@devs		IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force
+1630207	bitcoin	1	0	0	0	2.8	297791	8238	recent@AI|top@AI		AI agents went mainstream in 2026, but their crypto use limited to micropayments
+1630209	AI	1	0	0	0	2.7	382968	498	recent@AI|top@AI		ACE Music generates full songs locally on GPUs with just 8GB of VRAM
