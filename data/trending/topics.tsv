@@ -1,42 +1,42 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2026-12-13T01:49:45.984Z; n=40
-show	hn	6.19	no	RISING
-what	hn,sn:bitcoin	5.88	yes	
-world	hn,sn:charts_and_maps	5.62	no	RISING
-building	hn	3.9	no	RISING
-why bitcoin	sn:math	3.84	yes	
-the american way	sn:BooksAndArticles	3.57	no	RISING
-welfare	sn:BooksAndArticles	3.57	no	RISING
-book review	sn:BooksAndArticles	3.57	no	RISING
-leslie lenkowsky	sn:BooksAndArticles	3.57	no	RISING
-licash	sn:bitcoin	3.55	yes	
-nums	sn:bitcoin	3.51	yes	
-lodging	sn:BooksAndArticles	3.34	no	RISING
-wayfaring men book club	sn:BooksAndArticles	3.34	no	RISING
-reality	sn:BooksAndArticles	3.34	no	RISING
-difficult	sn:BooksAndArticles	3.34	no	RISING
-prester john	sn:BooksAndArticles	3.34	no	RISING
+# generated 2026-12-13T18:51:39.341Z; n=40
+cyber polygon	sn:bitcoin	3.58	yes	
+trust	sn:bitcoin	3.58	yes	
+lodging	sn:BooksAndArticles	3.41	no	RISING
+wayfaring men book club	sn:BooksAndArticles	3.41	no	RISING
+reality	sn:BooksAndArticles	3.41	no	RISING
+difficult	sn:BooksAndArticles	3.41	no	RISING
+prester john	sn:BooksAndArticles	3.41	no	RISING
+history	sn:history	3.3	no	RISING
+original	sn:history	3.3	no	RISING
 stacker news monthly	sn:meta	3.21	yes	
 november	sn:meta	3.21	yes	
-battle chess	sn:gaming	3.09	no	RISING
-books	sn:BooksAndArticles	3.05	no	RISING
-articles weekly	sn:BooksAndArticles	3.05	no	RISING
-your	sn:the_stacker_muse	3.02	no	RISING
-stop	hn	2.96	no	RISING
-csam	hn	2.96	no	RISING
-battle	sn:Stacker_Sports	2.88	no	RISING
-stacker sports fantasy league playoffs	sn:Stacker_Sports	2.88	no	RISING
-how diplomats see	hn	2.82	no	RISING
-roughly	sn:charts_and_maps	2.81	no	RISING
-fathers living with	sn:charts_and_maps	2.81	no	RISING
-partner are stay	sn:charts_and_maps	2.81	no	RISING
-home dads	sn:charts_and_maps	2.81	no	RISING
-episode	sn:bitcoin	2.76	yes	
-the internet is	sn:bitcoin	2.76	yes	
-fire	sn:bitcoin	2.76	yes	
-private messaging	sn:bitcoin	2.76	yes	
-chat control	sn:bitcoin	2.76	yes	
-sacks unloads	sn:AI	2.72	yes	
-anthropic has	sn:AI	2.72	yes	
-fully captured washington	sn:AI	2.72	yes	
-and the mask is off	sn:AI	2.72	yes	
+animal farm	sn:the_stacker_muse	3.09	no	RISING
+nineteen eighty-four	sn:the_stacker_muse	3.09	no	RISING
+english	sn:the_stacker_muse	3.09	no	RISING
+sindarov	sn:the_stacker_muse	2.95	no	RISING
+magnus carlsen	sn:the_stacker_muse	2.95	no	RISING
+do we need	sn:the_stacker_muse	2.95	no	RISING
+generational showdown	sn:the_stacker_muse	2.95	no	RISING
+how diplomats see	hn	2.93	no	RISING
+world	hn	2.93	no	RISING
+battle	sn:Stacker_Sports	2.89	no	RISING
+stacker sports fantasy league playoffs	sn:Stacker_Sports	2.89	no	RISING
+bitcoin-doom	sn:math	2.83	yes	
+sjors provoost	sn:math	2.83	yes	
+oklahoma bitcoin	sn:bitcoin	2.83	yes	
+re-used	hn	2.82	no	RISING
+alzheimer	hn	2.82	no	RISING
+smartbird	sn:AI	2.81	yes	
+supermicro china	sn:AI	2.81	yes	
+john harbaugh	sn:Stacker_Sports	2.75	no	RISING
+boomer joke shields kayvon thibodeaux	sn:Stacker_Sports	2.75	no	RISING
+jeremiah smith	sn:Stacker_Sports	2.74	no	RISING
+heisman trophy	sn:Stacker_Sports	2.74	no	RISING
+ledger taproot	sn:bitcoin	2.7	yes	
+wizardsardine	sn:bitcoin	2.7	yes	
+what	hn	2.69	yes	
+saturday newsletter	sn:meta	2.68	yes	
+year-old	sn:tech	2.67	yes	
+seagate	sn:tech	2.67	yes	
+riemann	hn	2.66	no	RISING
