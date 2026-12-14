@@ -1,42 +1,42 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2026-12-13T18:51:39.341Z; n=40
-cyber polygon	sn:bitcoin	3.58	yes	
-trust	sn:bitcoin	3.58	yes	
-lodging	sn:BooksAndArticles	3.41	no	RISING
-wayfaring men book club	sn:BooksAndArticles	3.41	no	RISING
-reality	sn:BooksAndArticles	3.41	no	RISING
-difficult	sn:BooksAndArticles	3.41	no	RISING
-prester john	sn:BooksAndArticles	3.41	no	RISING
+# generated 2026-12-14T09:51:03.925Z; n=40
+sindarov	sn:the_stacker_muse,sn:chess	5.99	no	RISING
+hashcover	sn:bitcoin	5.3	yes	
+what	hn,sn:bitcoin	5.16	yes	
+december	hn,sn:meta	4.76	yes	
+cryptography	hn,sn:bitcoin	4.05	yes	
+linux	hn	3.91	yes	
+when	sn:bitcoin	3.62	yes	
 history	sn:history	3.3	no	RISING
 original	sn:history	3.3	no	RISING
-stacker news monthly	sn:meta	3.21	yes	
-november	sn:meta	3.21	yes	
-animal farm	sn:the_stacker_muse	3.09	no	RISING
-nineteen eighty-four	sn:the_stacker_muse	3.09	no	RISING
-english	sn:the_stacker_muse	3.09	no	RISING
-sindarov	sn:the_stacker_muse	2.95	no	RISING
-magnus carlsen	sn:the_stacker_muse	2.95	no	RISING
-do we need	sn:the_stacker_muse	2.95	no	RISING
-generational showdown	sn:the_stacker_muse	2.95	no	RISING
-how diplomats see	hn	2.93	no	RISING
-world	hn	2.93	no	RISING
-battle	sn:Stacker_Sports	2.89	no	RISING
-stacker sports fantasy league playoffs	sn:Stacker_Sports	2.89	no	RISING
-bitcoin-doom	sn:math	2.83	yes	
-sjors provoost	sn:math	2.83	yes	
-oklahoma bitcoin	sn:bitcoin	2.83	yes	
-re-used	hn	2.82	no	RISING
-alzheimer	hn	2.82	no	RISING
-smartbird	sn:AI	2.81	yes	
-supermicro china	sn:AI	2.81	yes	
-john harbaugh	sn:Stacker_Sports	2.75	no	RISING
-boomer joke shields kayvon thibodeaux	sn:Stacker_Sports	2.75	no	RISING
-jeremiah smith	sn:Stacker_Sports	2.74	no	RISING
-heisman trophy	sn:Stacker_Sports	2.74	no	RISING
-ledger taproot	sn:bitcoin	2.7	yes	
-wizardsardine	sn:bitcoin	2.7	yes	
-what	hn	2.69	yes	
-saturday newsletter	sn:meta	2.68	yes	
-year-old	sn:tech	2.67	yes	
-seagate	sn:tech	2.67	yes	
-riemann	hn	2.66	no	RISING
+wishes	sn:family	3.29	no	RISING
+animal farm	sn:the_stacker_muse	3.23	no	RISING
+nineteen eighty-four	sn:the_stacker_muse	3.23	no	RISING
+english	sn:the_stacker_muse	3.23	no	RISING
+babe	sn:bitcoin	3.2	yes	
+american	sn:econ	3.16	no	RISING
+magnus carlsen	sn:the_stacker_muse	3.15	no	RISING
+do we need	sn:the_stacker_muse	3.15	no	RISING
+generational showdown	sn:the_stacker_muse	3.15	no	RISING
+ocean	sn:bitcoin_Mining	3.14	no	RISING
+joins	sn:bitcoin_Mining	3.14	no	RISING
+stratum	sn:bitcoin_Mining	3.14	no	RISING
+working group	sn:bitcoin_Mining	3.14	no	RISING
+brings	sn:bitcoin_Mining	3.14	no	RISING
+support	sn:bitcoin_Mining	3.14	no	RISING
+datum	sn:bitcoin_Mining	3.14	no	RISING
+gateway	sn:bitcoin_Mining	3.14	no	RISING
+show	hn	3.11	no	RISING
+economic	sn:charts_and_maps	3.02	no	RISING
+united states	sn:charts_and_maps	3.02	no	RISING
+sunday discussion thread	sn:Stacker_Sports	2.94	no	RISING
+oklahoma bitcoin	sn:bitcoin	2.89	yes	
+ledger taproot	sn:bitcoin	2.88	yes	
+wizardsardine	sn:bitcoin	2.88	yes	
+new king	sn:chess	2.84	no	RISING
+chess	sn:chess	2.84	no	RISING
+the athletic	sn:chess	2.84	no	RISING
+tim spiers	sn:chess	2.84	no	RISING
+life-cycle	sn:math	2.83	yes	
+adam back	sn:math	2.83	yes	
+smartbird	sn:AI	2.82	yes	
