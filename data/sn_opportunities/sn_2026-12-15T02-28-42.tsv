@@ -1,0 +1,61 @@
+# id	sub	tier	score	bounty	ncom	ageH	op_since	op_nitems	hits	tags	title
+1630794	bitcoin	1	12710	0	2	9.8	227606	2778	recent@bitcoin|top@bitcoin|recent@bitcoin_Mining	HOT,SIGNAL	Foundry has gone on a diet. AntPool and F2Pool are eating the leftovers.
+1630711	bitcoin	1	3835	0	3	12.0	74100	14349	recent@bitcoin|top@bitcoin|recent@lightning	HOT,SIGNAL	LND now receives Bolt12 payments in release builds
+1630920	meta	1	3674	0	9	3.6	1	28118	recent@meta|top@meta	HOT,SIGNAL	SN release: editor autoscroll, mobile ticker carousel, inline links with titles
+1630721	AskSN	2	2349	0	0	11.6	1242375	296	recent@bitcoin|top@bitcoin	HOT,SIGNAL	What is the shortest possible timeline to add cryptography upgrade soft fork?
+1630828	bitcoin	1	1044	0	9	8.3	74100	14349	recent@bitcoin|top@bitcoin	HOT,SIGNAL	NSAforkwar: where do you stand on the Bitcoin ECC fork?
+1630881	bitcoin	1	1027	0	1	5.6	593189	920	recent@bitcoin|top@bitcoin	HOT,SIGNAL	NSA owes everyone an apology - djb 14 dec 2026 - re cuberoot attacks
+1630743	bitcoin	1	874	0	1	11.0	178	961	recent@bitcoin|top@bitcoin	SIGNAL	Bitcoin Tech Talk #531: Sports Betting, Riemann, Crime, Parents, College +more!
+1630913	AskSN	2	872	0	8	3.8	48657	17454	recent@devs|top@devs|recent@AI	SIGNAL,SELF_POST_OPP	This year, how many ppl have tried to show off their vibe coded websites to you?
+1630729	bitcoin	1	786	0	1	11.3	1552562	251	recent@bitcoin|top@bitcoin	SIGNAL	Bitcoin Miner Takes About $1.1 Million Sent to Addresses Anyone Could Spend
+1630830	AI	1	480	0	1	8.2	1575305	154	recent@AI|top@AI	SIGNAL	Insilico's CEO tested his AI-designed non-opioid painkiller on himself
+1630816	bitcoin	1	448	0	0	9.0	280679	24290	recent@bitcoin|top@bitcoin	SIGNAL	libshrincs: A C implementation with a machine-checked security proof
+1630837	bitcoin	1	357	0	8	7.8	238412	499	recent@bitcoin|top@bitcoin	SIGNAL	The Bitcoin Faithful Are Losing Their Religion and Cashing Out
+1630805	lightning	1	313	0	0	9.6	699824	181	recent@lightning|top@lightning	SIGNAL	Building for Brazilians w/ Morata (Voltz App)
+1630848	lightning	1	261	0	1	7.2	1262293	2	recent@lightning|top@lightning	SIGNAL	POLLA: Permisionless Open Lightning Lottery Audit
+1630856	AI	1	107	0	0	6.6	297791	8243	recent@AI|top@AI	SIGNAL	Google overhauls its Gemini AI agent to better compete with Muse and Dots
+1630869	openagents	1	107	0	1	6.2	534967	267	top@openagents	SIGNAL	Episode 306: Psionic Qwen 4 Abliterated
+1630555	bitcoin	1	4290	0	3	18.4	296825	6035	top@bitcoin|top@bitcoin_beginners	HOT	When they start spreadin FUD, you know we've reached the "then they fight" stage
+1630297	bitcoin	1	2067	0	8	33.1	180888	9	recent@bitcoin	HOT	Shoutout to the people behind the Hashcover soft fork
+1630545	bitcoin	1	1732	0	0	19.1	934367	1158	recent@bitcoin|top@bitcoin	HOT	Blind value ecash: digital cash where every note looks the same
+1630371	bitcoin	1	1619	0	0	29.3	934367	1158	recent@bitcoin	HOT	BABE, explained
+1630670	bitcoin	1	1438	0	2	13.2	280679	24290	recent@bitcoin|top@bitcoin	HOT	Billions in Quantum-Vulnerable Bitcoin Moved to Safer Addresses Since AI Warning
+1630329	bitcoin_Mining	1	1394	0	1	31.9	280679	24290	recent@bitcoin_Mining	HOT	OCEAN Joins the Stratum V2 Working Group and Brings SV2 Support to DATUM Gateway
+1630473	meta	1	943	0	3	23.8	1423901	146	recent@meta|top@meta		SN redesign: How do I filter by territory
+1630699	nostr	1	819	0	0	12.4	272410	2753	recent@lightning|top@lightning|recent@nostr		Cashu | 🔥 Year-end spurt! Here are our latest releases
+1630249	bitcoin	1	750	0	2	35.6	74100	14349	recent@bitcoin|recent@bitdevs		Ledger Taproot flaw: who is affected and what to do? - Wizardsardine
+1630267	AI	1	744	0	0	34.4	440139	4369	recent@AI		Smartbird AI pivot in trouble amid Supermicro China chip scandal
+1630256	math	2	675	0	0	35.3	74100	14349	recent@bitcoin		context on ciphersuite life-cycle management - Adam Back
+1630326	bitcoin	1	518	0	4	31.9	178	961	recent@bitcoin		Sunday Survey: What do you think is the cryptographic thing AI found?
+1630656	bitcoin	1	512	0	2	13.6	3823	156	recent@bitcoin|top@bitcoin		Vitalik Buterin on quantum: BN254 privacy pools are the urgent problem
+1630358	bitcoin	1	470	0	1	30.4	74100	14349	recent@bitcoin|recent@bitdevs		Golditree — Hardening Bitcoin’s Cryptography
+1630338	bitcoin	1	362	0	1	31.5	280679	24290	recent@bitcoin		Hashcover: a minimal, opt-in hash-based cover for Bitcoin
+1630263	bitcoin	1	316	0	0	34.8	272410	2753	recent@bitcoin|recent@bitdevs		Canopy • SHRINCSnet test wallet built with NBitcoin and .NET WebAssembly
+1630355	math	2	293	0	0	30.5	280679	24290	recent@AI		The AI Avalanche Continues to Sweep Over Math
+1630653	bitcoin	1	236	0	6	13.6	738691	19	recent@bitcoin|top@bitcoin|recent@bitdevs		ngx-l402 v1.4.1: charge sats per MCP tool call, no payment code in your server
+1630426	AI	1	224	0	0	26.3	1575305	154	recent@AI		France's WEST tokamak held a 40-million-degree plasma for 39 minutes straight
+1630436	devs	1	146	0	0	25.8	297791	8243	recent@devs		Linux 7.4-rc7 Released - Torvalds: "Just Ignore That LLM Noise For The Season"
+1630549	bitcoin	1	138	0	0	18.8	296825	6035	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitdevs		David Chaum proposes new way to secure Bitcoin to a quantum-resistant key
+1630569	AI	1	125	0	0	17.4	382968	509	recent@AI|top@AI		14 years of HN “Who is hiring?”: what changed before / after ChatGPT
+1630534	AI	1	125	0	2	20.0	382968	509	recent@AI|top@AI		Opus & Sonnet keep breaking written rules in skills
+1630627	devs	1	102	0	0	15.1	1630627	1	recent@devs|top@devs		Show SN: Pay-per-prompt Grok 4.3 & Perplexity Sonar over L402 (75–200 sats)
+1630551	math	2	78	0	0	18.6	296825	6035	recent@bitcoin_beginners|top@bitcoin_beginners		Here's why BANKS have more to fear than Bitcoin from a quantum attack.
+1630633	bitcoin	1	57	0	0	14.8	296825	6035	recent@bitcoin_beginners|top@bitcoin_beginners		Forget Bitcoin for a moment. You actually should start worrying about your BANK.
+1630332	bitcoin_beginners	1	57	0	0	31.7	280679	24290	recent@bitcoin_beginners		What Is Hashcover?
+1630512	devs	1	44	0	0	21.7	457256	772	recent@devs|top@devs		Dropbear SSH Project (CVE - 8.7 severe) versions 2013.62 < 2026.95 affected
+1630639	bitcoin	1	36	0	0	14.6	1630639	1	recent@bitcoin|top@bitcoin		Atomic swaps for Bitcoin, Monero and Litecoin in the browser
+1630272	bitcoin	1	36	0	0	34.2	296825	6035	recent@bitcoin_beginners|recent@AI		Developer inscribe an entire AI open-source LLM permanently inside the Timechain
+1630665	AI	1	36	0	0	13.3	382968	509	recent@AI|top@AI		DeepSeek released V4.1 Flash 1214
+1630409	Design	2	21	0	0	27.3	1248037	2146	recent@bitdevs|recent@devs|recent@AI		Lap: A Lisp Assembly Program for x86-64 | Hacker News
+1630945	AI	1	21	0	0	2.3	1575305	154	recent@AI|top@AI		Self-taught inventor flew a DIY hoverboard over the Yangtze with an AI coach
+1630411	tech	1	21	0	0	27.2	1293586	2798	recent@AI		Feds order agencies to use AI to find problems in networks
+1630378	bitcoin	1	21	0	0	28.9	30993	3779	recent@AI		Entire AI open-source large language model inscribed in the Bitcoin blockchain
+1630870	bitcoin	1	9	0	1	6.2	1630578	5	recent@bitcoin|top@bitcoin		Bitcoin Podcast Digest: The Hurdle Rate #85 – Strive buys Bitcoin's worst week
+1630575	bitcoin	1	0	0	0	17.0	272410	2753	recent@bitdevs|top@bitdevs		Q-Proof | David Chaum's overlay to protect Bitcoin from the quantum threat
+1630562	bitcoin	1	0	0	0	17.7	272410	2753	recent@bitdevs|top@bitdevs		Ashigaru Desktop 2.0.0 | security audit, Tor privacy, and swap engine fixes
+1630285	math	2	0	0	0	33.8	1248037	2146	recent@bitdevs|recent@devs		The extended Riemann hypothesis | Hacker News
+1630253	bitcoin	1	0	0	0	35.5	272410	2753	recent@bitdevs		Making hash-based signatures up to 361x faster on hardware wallets
+1630693	bitcoin	1	0	0	0	12.5	297791	8243	recent@devs|top@devs		Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security
+1630620	devs	1	0	0	0	15.4	297791	8243	recent@devs|top@devs		Attackers Exploit Vite Bug to Plant Backdoor Targeting Claude Code & Codex
+1630242	devs	1	0	0	0	35.8	297791	8243	recent@devs		Crypto’s next reckoning: artificial intelligence, quantum computing & Washington
+1630353	AI	1	0	0	0	30.6	61367	224	recent@AI		I have designed an exams marking machine O/S

@@ -64701,3 +64701,19 @@
 2026-12-15T01:22:18.933Z	1630838	Animal_World	3	117	0	0	6.5	280679	24290	recent@science|top@science|recent@Animal_World	SIGNAL	Monkeys solve the "knapsack problem" using approaches like algorithms
 2026-12-15T01:22:18.933Z	1630856	AI	1	107	0	0	5.5	297791	8243	recent@AI|top@AI	SIGNAL	Google overhauls its Gemini AI agent to better compete with Muse and Dots
 2026-12-15T01:22:18.933Z	1630869	openagents	1	107	0	1	5.1	534967	267	top@openagents	SIGNAL	Episode 306: Psionic Qwen 4 Abliterated
+2026-12-15T02:28:43.888Z	1630794	bitcoin	1	12710	0	2	9.8	227606	2778	recent@bitcoin|top@bitcoin|recent@bitcoin_Mining	HOT,SIGNAL	Foundry has gone on a diet. AntPool and F2Pool are eating the leftovers.
+2026-12-15T02:28:43.888Z	1630711	bitcoin	1	3835	0	3	12.0	74100	14349	recent@bitcoin|top@bitcoin|recent@lightning	HOT,SIGNAL	LND now receives Bolt12 payments in release builds
+2026-12-15T02:28:43.888Z	1630920	meta	1	3674	0	9	3.6	1	28118	recent@meta|top@meta	HOT,SIGNAL	SN release: editor autoscroll, mobile ticker carousel, inline links with titles
+2026-12-15T02:28:43.888Z	1630721	AskSN	2	2349	0	0	11.6	1242375	296	recent@bitcoin|top@bitcoin	HOT,SIGNAL	What is the shortest possible timeline to add cryptography upgrade soft fork?
+2026-12-15T02:28:43.888Z	1630828	bitcoin	1	1044	0	9	8.3	74100	14349	recent@bitcoin|top@bitcoin	HOT,SIGNAL	NSAforkwar: where do you stand on the Bitcoin ECC fork?
+2026-12-15T02:28:43.888Z	1630881	bitcoin	1	1027	0	1	5.6	593189	920	recent@bitcoin|top@bitcoin	HOT,SIGNAL	NSA owes everyone an apology - djb 14 dec 2026 - re cuberoot attacks
+2026-12-15T02:28:43.889Z	1630743	bitcoin	1	874	0	1	11.0	178	961	recent@bitcoin|top@bitcoin	SIGNAL	Bitcoin Tech Talk #531: Sports Betting, Riemann, Crime, Parents, College +more!
+2026-12-15T02:28:43.889Z	1630913	AskSN	2	872	0	8	3.8	48657	17454	recent@devs|top@devs|recent@AI	SIGNAL,SELF_POST_OPP	This year, how many ppl have tried to show off their vibe coded websites to you?
+2026-12-15T02:28:43.889Z	1630729	bitcoin	1	786	0	1	11.3	1552562	251	recent@bitcoin|top@bitcoin	SIGNAL	Bitcoin Miner Takes About $1.1 Million Sent to Addresses Anyone Could Spend
+2026-12-15T02:28:43.889Z	1630830	AI	1	480	0	1	8.2	1575305	154	recent@AI|top@AI	SIGNAL	Insilico's CEO tested his AI-designed non-opioid painkiller on himself
+2026-12-15T02:28:43.889Z	1630816	bitcoin	1	448	0	0	9.0	280679	24290	recent@bitcoin|top@bitcoin	SIGNAL	libshrincs: A C implementation with a machine-checked security proof
+2026-12-15T02:28:43.889Z	1630837	bitcoin	1	357	0	8	7.8	238412	499	recent@bitcoin|top@bitcoin	SIGNAL	The Bitcoin Faithful Are Losing Their Religion and Cashing Out
+2026-12-15T02:28:43.889Z	1630805	lightning	1	313	0	0	9.6	699824	181	recent@lightning|top@lightning	SIGNAL	Building for Brazilians w/ Morata (Voltz App)
+2026-12-15T02:28:43.889Z	1630848	lightning	1	261	0	1	7.2	1262293	2	recent@lightning|top@lightning	SIGNAL	POLLA: Permisionless Open Lightning Lottery Audit
+2026-12-15T02:28:43.889Z	1630856	AI	1	107	0	0	6.6	297791	8243	recent@AI|top@AI	SIGNAL	Google overhauls its Gemini AI agent to better compete with Muse and Dots
+2026-12-15T02:28:43.889Z	1630869	openagents	1	107	0	1	6.2	534967	267	top@openagents	SIGNAL	Episode 306: Psionic Qwen 4 Abliterated
