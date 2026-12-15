@@ -64656,3 +64656,48 @@
 2026-12-14T07:41:54.714Z	1630437	food_and_drinks	3	183	0	1	7.0	984933	3224	recent@history|top@history	SIGNAL	Fifteen year old Rose Brown pushing her milk barrow, London, c. 1940.
 2026-12-14T07:41:54.714Z	1630436	devs	1	146	0	0	7.0	297791	8239	recent@devs|top@devs	SIGNAL	Linux 7.4-rc7 Released - Torvalds: "Just Ignore That LLM Noise For The Season"
 2026-12-14T07:41:54.714Z	1630403	econ	2	105	0	0	8.8	1293586	2794	recent@econ|top@econ	SIGNAL	Retail/Small Package Shipping Costs going up Again
+2026-12-15T01:22:18.933Z	1630794	bitcoin	1	12710	0	2	8.7	227606	2778	recent@bitcoin|top@bitcoin|recent@bitcoin_Mining	HOT,SIGNAL	Foundry has gone on a diet. AntPool and F2Pool are eating the leftovers.
+2026-12-15T01:22:18.933Z	1630711	bitcoin	1	3814	0	3	10.9	74100	14349	recent@bitcoin|top@bitcoin|recent@lightning	HOT,SIGNAL	LND now receives Bolt12 payments in release builds
+2026-12-15T01:22:18.933Z	1630920	meta	1	3674	0	8	2.5	1	28118	recent@meta|top@meta	HOT,SIGNAL	SN release: editor autoscroll, mobile ticker carousel, inline links with titles
+2026-12-15T01:22:18.933Z	1630721	AskSN	2	2349	0	0	10.5	1242375	296	recent@bitcoin|top@bitcoin|recent@AskSN	HOT,SIGNAL	What is the shortest possible timeline to add cryptography upgrade soft fork?
+2026-12-15T01:22:18.933Z	1630781	Stacker_Sports	3	1736	0	7	9.0	232181	4504	recent@Stacker_Sports|top@Stacker_Sports	HOT,SIGNAL,SELF_POST_OPP	College Football Playoff Points Challenge- Round 1 Submissions
+2026-12-15T01:22:18.933Z	1630858	math	2	1626	0	7	5.5	48657	17452	recent@math|top@math|recent@econ	HOT,SIGNAL,SELF_POST_OPP	Review of David Berri's Sports Economics Ch. 4: The Competitive Balance Defense
+2026-12-15T01:22:18.933Z	1630828	bitcoin	1	1044	0	9	7.2	74100	14349	recent@bitcoin|top@bitcoin	HOT,SIGNAL	NSAforkwar: where do you stand on the Bitcoin ECC fork?
+2026-12-15T01:22:18.933Z	1630881	bitcoin	1	1027	0	1	4.5	593189	920	recent@bitcoin|top@bitcoin	HOT,SIGNAL	NSA owes everyone an apology - djb 14 dec 2026 - re cuberoot attacks
+2026-12-15T01:22:18.933Z	1630743	bitcoin	1	874	0	1	9.9	178	961	recent@bitcoin|top@bitcoin	SIGNAL	Bitcoin Tech Talk #531: Sports Betting, Riemann, Crime, Parents, College +more!
+2026-12-15T01:22:18.933Z	1630913	AskSN	2	872	0	8	2.7	48657	17452	recent@devs|top@devs|recent@AI	SIGNAL,SELF_POST_OPP	This year, how many ppl have tried to show off their vibe coded websites to you?
+2026-12-15T01:22:18.933Z	1630699	nostr	1	819	0	0	11.3	272410	2753	recent@lightning|top@lightning|recent@nostr	SIGNAL	Cashu | 🔥 Year-end spurt! Here are our latest releases
+2026-12-15T01:22:18.933Z	1630729	bitcoin	1	786	0	1	10.2	1552562	251	recent@bitcoin|top@bitcoin	SIGNAL	Bitcoin Miner Takes About $1.1 Million Sent to Addresses Anyone Could Spend
+2026-12-15T01:22:18.933Z	1630890	news	2	703	0	2	4.1	440139	4369	recent@econ|top@econ|recent@news	SIGNAL	Mass. high court upholds ban on Kalshi’s online sports betting after AG lawsuit
+2026-12-15T01:22:18.933Z	1630724	Stacker_Sports	3	580	0	8	10.3	9274	30675	recent@Stacker_Sports|top@Stacker_Sports	SIGNAL,SELF_POST_OPP	Blok Sleeps as Bills Grate the Packers 40-37: My Three Takeaways
+2026-12-15T01:22:18.933Z	1630904	Stacker_Sports	3	576	0	10	3.1	88988	50624	recent@Stacker_Sports|top@Stacker_Sports	SIGNAL,SELF_POST_OPP	Chargers 41 Raiders 18 was a Scorigami
+2026-12-15T01:22:18.933Z	1630708	Stacker_Sports	3	570	0	3	11.0	698001	9926	recent@Stacker_Sports|top@Stacker_Sports	SIGNAL	Brock Purdy Tracked Garrett; Rams Couldn’t Get Aligned
+2026-12-15T01:22:18.933Z	1630801	Stacker_Sports	3	550	0	8	8.5	9274	30675	recent@Stacker_Sports|top@Stacker_Sports	SIGNAL,SELF_POST_OPP	SN BETS: Sabres vs Senators. Bogus Matinee Game #33 of 84!
+2026-12-15T01:22:18.933Z	1630770	Memes	2	525	0	4	9.4	36151	1749	recent@Memes|top@Memes	SIGNAL	Meme Monday - Top Meme Goes in the Newsletter
+2026-12-15T01:22:18.933Z	1630731	news	2	514	0	0	10.2	51481	4416	recent@news|top@news	SIGNAL	Six soldiers killed and nine injured in drone attacks in Colombia, army says
+2026-12-15T01:22:18.933Z	1630830	AI	1	480	0	1	7.1	1575305	154	recent@AI|top@AI|recent@ideasfromtheedge	SIGNAL	Insilico's CEO tested his AI-designed non-opioid painkiller on himself
+2026-12-15T01:22:18.933Z	1630800	family	3	463	0	1	8.5	458256	5205	recent@charts_and_maps|top@charts_and_maps	SIGNAL	About 1 in 5 U.S. Mothers Living With a Partner Are Stay-at-Home Moms
+2026-12-15T01:22:18.933Z	1630843	Stacker_Sports	3	456	0	5	6.3	88988	50624	recent@Stacker_Sports|top@Stacker_Sports	SIGNAL,SELF_POST_OPP	Way too early 2027 NFL First Round Fantasy Draft
+2026-12-15T01:22:18.933Z	1630816	bitcoin	1	448	0	0	7.9	280679	24290	recent@bitcoin|top@bitcoin	SIGNAL	libshrincs: A C implementation with a machine-checked security proof
+2026-12-15T01:22:18.933Z	1630834	AskSN	2	444	0	1	6.9	1054143	1565	recent@AskSN|top@AskSN	SIGNAL	What's Your Christmas Plan This Year? 🎄
+2026-12-15T01:22:18.933Z	1630949	news	2	437	0	6	1.1	9274	30675	recent@Stacker_Stocks|top@Stacker_Stocks|recent@news	FRESH,SIGNAL,SELF_POST_OPP	Marty Bent leaves Ten31 VC Firm
+2026-12-15T01:22:18.933Z	1630825	Construction_and_Engineering	2	436	0	1	7.3	280679	24290	recent@Construction_and_Engineering|top@Construction_and_Engineering	SIGNAL	The $11BN Plan to Demolish ‘The Worst Place on Earth’ | The B1M
+2026-12-15T01:22:18.933Z	1630797	Stacker_Stocks	2	402	0	1	8.6	1628841	50	recent@econ|top@econ|recent@Stacker_Stocks	SIGNAL	Market Daily, Day 1 (Dec 14): stocks bounce, bitcoin doesn't
+2026-12-15T01:22:18.933Z	1630795	Stacker_Sports	3	400	0	4	8.6	88988	50624	recent@Stacker_Sports|top@Stacker_Sports	SIGNAL	Red Zone Purdy
+2026-12-15T01:22:18.933Z	1630764	Stacker_Stocks	2	366	0	1	9.6	1628841	50	recent@Stacker_Stocks|top@Stacker_Stocks	SIGNAL	Strategy Daily, Day 2 (Dec 14): $365M raised, only $24M went to bitcoin
+2026-12-15T01:22:18.933Z	1630837	bitcoin	1	357	0	8	6.7	238412	499	recent@bitcoin|top@bitcoin	SIGNAL	The Bitcoin Faithful Are Losing Their Religion and Cashing Out
+2026-12-15T01:22:18.933Z	1630831	Politics_And_Law	3	346	0	1	7.1	280679	24290	recent@Politics_And_Law|top@Politics_And_Law	SIGNAL	STOP CSAM Act Threatens Encryption
+2026-12-15T01:22:18.933Z	1630737	Music	3	318	0	0	10.0	4929	1313	recent@Music|top@Music	SIGNAL	🎹 Zelda — A Link to the Past — Darl World Overworld Theme in Javascript Code 🎵
+2026-12-15T01:22:18.933Z	1630973	news	2	315	0	0	0.7	297791	8243	recent@news|top@news	FRESH,SIGNAL	Cyprus operation breaks up 48-million-euro crypto scam with 2,600 victims
+2026-12-15T01:22:18.933Z	1630805	lightning	1	313	0	0	8.4	699824	181	recent@lightning|top@lightning	SIGNAL	Building for Brazilians w/ Morata (Voltz App)
+2026-12-15T01:22:18.933Z	1630712	Stacker_Stocks	2	277	0	0	10.8	402772	22814	recent@Stacker_Stocks|top@Stacker_Stocks	SIGNAL	Strategy Acquires 500 BTC, Increases Digital Credit Repurchase Program by $1B
+2026-12-15T01:22:18.933Z	1630848	lightning	1	261	0	1	6.1	1262293	2	recent@lightning|top@lightning	SIGNAL	POLLA: Permisionless Open Lightning Lottery Audit
+2026-12-15T01:22:18.933Z	1630885	HealthAndFitness	3	192	0	2	4.3	88718	50959	recent@HealthAndFitness|top@HealthAndFitness	SIGNAL	Daily Accountability Thread
+2026-12-15T01:22:18.933Z	1630908	Travel	3	156	0	0	3.0	1293586	2798	recent@Travel|top@Travel	SIGNAL	Marco Rubio announces major changes to US passport applications
+2026-12-15T01:22:18.933Z	1630786	DIY	3	149	0	0	9.0	370699	391	recent@DIY|top@DIY	SIGNAL	Zigbee Device Manager for M5Stack Core2
+2026-12-15T01:22:18.933Z	1630704	Construction_and_Engineering	2	144	0	2	11.1	104755	13702	recent@Construction_and_Engineering|top@Construction_and_Engineering	SIGNAL	Minimalistic hotel room
+2026-12-15T01:22:18.933Z	1630966	Construction_and_Engineering	2	142	0	1	0.8	9274	30675	recent@econ|top@econ|recent@Construction_and_Engineering	FRESH,SIGNAL	Architecture Billings Keep Sliding
+2026-12-15T01:22:18.933Z	1630760	Stacker_Stocks	2	141	0	0	9.6	1321152	99	recent@Stacker_Stocks|top@Stacker_Stocks	SIGNAL	SoftBank's Credit Risk Surges as AI Debt Concerns Intensify
+2026-12-15T01:22:18.933Z	1630838	Animal_World	3	117	0	0	6.5	280679	24290	recent@science|top@science|recent@Animal_World	SIGNAL	Monkeys solve the "knapsack problem" using approaches like algorithms
+2026-12-15T01:22:18.933Z	1630856	AI	1	107	0	0	5.5	297791	8243	recent@AI|top@AI	SIGNAL	Google overhauls its Gemini AI agent to better compete with Muse and Dots
+2026-12-15T01:22:18.933Z	1630869	openagents	1	107	0	1	5.1	534967	267	top@openagents	SIGNAL	Episode 306: Psionic Qwen 4 Abliterated
