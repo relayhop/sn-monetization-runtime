@@ -64717,3 +64717,25 @@
 2026-12-15T02:28:43.889Z	1630848	lightning	1	261	0	1	7.2	1262293	2	recent@lightning|top@lightning	SIGNAL	POLLA: Permisionless Open Lightning Lottery Audit
 2026-12-15T02:28:43.889Z	1630856	AI	1	107	0	0	6.6	297791	8243	recent@AI|top@AI	SIGNAL	Google overhauls its Gemini AI agent to better compete with Muse and Dots
 2026-12-15T02:28:43.889Z	1630869	openagents	1	107	0	1	6.2	534967	267	top@openagents	SIGNAL	Episode 306: Psionic Qwen 4 Abliterated
+2026-12-15T04:56:43.923Z	1630920	meta	1	3682	0	9	6.0	1	28118	recent@meta|top@meta	HOT,SIGNAL	SN release: editor autoscroll, mobile ticker carousel, inline links with titles
+2026-12-15T04:56:43.923Z	1630858	math	2	3626	0	7	9.1	48657	17455	recent@math|top@math|recent@econ	HOT,SIGNAL,SELF_POST_OPP	Review of David Berri's Sports Economics Ch. 4: The Competitive Balance Defense
+2026-12-15T04:56:43.923Z	1630881	bitcoin	1	1445	0	1	8.0	593189	923	recent@bitcoin|top@bitcoin	HOT,SIGNAL	NSA owes everyone an apology - djb 14 dec 2026 - re cuberoot attacks
+2026-12-15T04:56:43.923Z	1631039	bitcoin	1	1175	0	0	0.8	74100	14352	recent@bitcoin|top@bitcoin	FRESH,HOT,SIGNAL	Bitcoin and the Cryptography Transition - Jan3 (Mow, Szabo, Bragin)
+2026-12-15T04:56:43.923Z	1630828	bitcoin	1	1044	0	10	10.8	74100	14352	recent@bitcoin|top@bitcoin	HOT,SIGNAL	NSAforkwar: where do you stand on the Bitcoin ECC fork?
+2026-12-15T04:56:43.923Z	1630913	AskSN	2	872	0	8	6.2	48657	17455	recent@devs|top@devs|recent@AI	SIGNAL,SELF_POST_OPP	This year, how many ppl have tried to show off their vibe coded websites to you?
+2026-12-15T04:56:43.923Z	1630890	news	2	863	0	2	7.7	440139	4369	recent@econ|top@econ|recent@news	SIGNAL	Mass. high court upholds ban on Kalshi’s online sports betting after AG lawsuit
+2026-12-15T04:56:43.923Z	1631030	events	3	596	0	0	1.7	74100	14352	recent@bitcoin|top@bitcoin|recent@bitdevs	FRESH,SIGNAL	Austin Bitdevs Christmas Edition - Thursday 7PM at Pleblab!
+2026-12-15T04:56:43.923Z	1630837	bitcoin	1	489	0	8	10.2	238412	499	recent@bitcoin|top@bitcoin	SIGNAL	The Bitcoin Faithful Are Losing Their Religion and Cashing Out
+2026-12-15T04:56:43.923Z	1630830	AI	1	480	0	1	10.7	1575305	154	recent@AI|top@AI|recent@ideasfromtheedge	SIGNAL	Insilico's CEO tested his AI-designed non-opioid painkiller on himself
+2026-12-15T04:56:43.923Z	1630816	bitcoin	1	448	0	0	11.5	280679	24290	recent@bitcoin|top@bitcoin	SIGNAL	libshrincs: A C implementation with a machine-checked security proof
+2026-12-15T04:56:43.923Z	1630834	AskSN	2	444	0	1	10.5	1054143	1565	recent@AskSN|top@AskSN	SIGNAL	What's Your Christmas Plan This Year? 🎄
+2026-12-15T04:56:43.923Z	1630949	news	2	437	0	6	4.7	9274	30680	recent@Stacker_Stocks|top@Stacker_Stocks|recent@news	SIGNAL,SELF_POST_OPP	Marty Bent leaves Ten31 VC Firm
+2026-12-15T04:56:43.923Z	1630825	Construction_and_Engineering	2	436	0	1	10.9	280679	24290	recent@Construction_and_Engineering|top@Construction_and_Engineering	SIGNAL	The $11BN Plan to Demolish ‘The Worst Place on Earth’ | The B1M
+2026-12-15T04:56:43.923Z	1630973	news	2	410	0	0	4.3	297791	8243	recent@news|top@news	SIGNAL	Cyprus operation breaks up 48-million-euro crypto scam with 2,600 victims
+2026-12-15T04:56:43.923Z	1631029	bitcoin	1	306	0	0	1.7	593189	923	recent@bitcoin|top@bitcoin	FRESH,SIGNAL	post quantum softfork potential timelines - llm dive
+2026-12-15T04:56:43.923Z	1630848	lightning	1	282	0	2	9.6	1262293	2	recent@lightning|top@lightning	SIGNAL	POLLA: Permisionless Open Lightning Lottery Audit
+2026-12-15T04:56:43.923Z	1630990	family	3	145	0	3	3.7	984933	3231	recent@history|top@history	SIGNAL	Sitting on the porch in the rural American South, 1950s
+2026-12-15T04:56:43.923Z	1630966	Construction_and_Engineering	2	142	0	1	4.3	9274	30680	recent@econ|top@econ|recent@Construction_and_Engineering	SIGNAL	Architecture Billings Keep Sliding
+2026-12-15T04:56:43.923Z	1630838	Animal_World	3	117	0	0	10.1	280679	24290	recent@science|top@science	SIGNAL	Monkeys solve the "knapsack problem" using approaches like algorithms
+2026-12-15T04:56:43.923Z	1630856	AI	1	107	0	0	9.1	297791	8243	recent@AI|top@AI	SIGNAL	Google overhauls its Gemini AI agent to better compete with Muse and Dots
+2026-12-15T04:56:43.923Z	1630869	openagents	1	107	0	1	8.7	534967	267	top@openagents	SIGNAL	Episode 306: Psionic Qwen 4 Abliterated
