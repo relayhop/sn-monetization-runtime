@@ -1,0 +1,76 @@
+# id	sub	tier	score	bounty	ncom	ageH	op_since	op_nitems	hits	tags	title
+1631796	tech	1	1164	0	0	5.6	440139	4370	recent@tech|top@tech	HOT,SIGNAL	UnWall | Read Full Articles Without Paywalls (aka what I use instead of Archive)
+1631976	meta	1	977	0	4	1.3	280679	24324	recent@meta|top@meta	FRESH,SIGNAL	UI improvement idea for Stacker News
+1631742	bitcoin	1	581	0	0	8.1	272410	2773	recent@bitcoin|top@bitcoin|recent@nostr	SIGNAL	nutgraph | The Cashu ecosystem, drawn by who depends on whom
+1631937	bitcoin	1	440	0	3	2.3	1552562	254	recent@bitcoin|top@bitcoin	SIGNAL	Bitcoin Mining Heat Is Helping a Family Greenhouse Grow Tulips for Christmas
+1631881	meta	1	273	0	9	3.7	36151	1752	recent@meta|top@meta	SIGNAL	What are you working on this week?
+1631966	lightning	1	213	0	0	1.5	126503	891	recent@lightning|top@lightning	FRESH,SIGNAL	Core Lightning v26.12.1 is out
+1631908	AI	1	157	0	0	3.3	402772	22816	recent@AI|top@AI	SIGNAL	4 US states sue Anthropic, OpenAI, Meta, SpaceX, Alphabet over safety concerns
+1631979	bitcoin	1	135	0	1	1.3	462245	331	recent@bitcoinplusplus|top@bitcoinplusplus	FRESH,SIGNAL	10 Things You Should Know about Quantum Compute and Bitcoin
+1631211	bitcoin	1	7536	0	13	29.6	21800	503	recent@bitcoin	HOT	Goldfish — $20 bitcoin signer that stores nothing
+1631188	AI	1	3817	0	7	30.4	724606	14875	recent@AI	HOT	Nvidia’s Unwind, and the Central Bank of AI (Net Interest, Marc Rubinstein)
+1631393	AskSN	2	2953	0	14	24.7	48657	17500	recent@bitcoin	HOT,SELF_POST_OPP	How important is price as a measure of bitcoin success / failure?
+1631413	bitcoin	1	2886	0	11	24.0	74100	14376	recent@bitcoin|top@bitcoin	HOT	The fire alarm is ringing: what should Bitcoin do? - Peter Zafonte
+1631218	podcasts	2	2854	0	6	29.5	9274	30723	recent@devs	HOT,SELF_POST_OPP	🚨NWC compromised in Fountain podcast App 🚨
+1631455	bitcoin	1	2494	0	0	22.8	1014665	264	recent@bitcoin|top@bitcoin|recent@lightning	HOT	Craig Raw, mutatrum, and Jarol  - Bitcoin Optech Newsletter #435 Recap Podcast
+1631410	bitcoin	1	2098	0	12	24.1	761903	133	recent@bitcoin	HOT	Bitcoin accepted! ~ coffeehouse ☕ in the trees 🎄
+1631523	bitcoin	1	1948	0	15	20.9	30782	26363	recent@bitcoin|top@bitcoin	HOT	What If Satoshi's Coins Move?
+1631602	lightning	1	1628	0	5	18.4	1297604	49	recent@lightning|top@lightning	HOT	LNScope: Lightning Network insights from public gossip (public beta)
+1631310	AI	1	1274	0	15	26.3	48657	17500	recent@AI	HOT	AI’s ‘Three Mile Island’ Is Coming in 2027 | Peggy Noonan, WSJ
+1631526	bitcoin	1	1220	0	1	20.8	74100	14376	recent@bitcoin|top@bitcoin	HOT	Santa Baby - Arthur Hayes
+1631646	math	2	1178	0	10	15.8	74100	14376	recent@bitcoin|top@bitcoin	HOT,SELF_POST_OPP	New lean proof claims first publicly-known sub-exponential attack against ECDLP
+1631383	math	2	1121	0	5	24.9	934367	1161	recent@bitcoin	HOT,SELF_POST_OPP	The moral character of cryptographic work - YouTube
+1631268	AI	1	826	0	3	27.5	401865	8906	recent@AI		Microsoft issues 60-day warning to US: 'We're living on borrowed time'
+1631183	bitcoin	1	817	0	5	30.7	3823	158	recent@bitcoin		Should Bitcoin have a default spokesperson, and should it still be Adam Back?
+1631442	bitcoin	1	703	0	5	23.1	74100	14376	recent@bitcoin|top@bitcoin		PQ Bitcoin Directory - optout21
+1631222	bitcoin	1	657	0	1	29.3	74100	14376	recent@bitcoin|recent@bitcoin_Mining		Superheat 50 gallon Bitcoin miner hot water heater
+1631628	bitcoin	1	551	0	1	17.1	1552562	254	recent@bitcoin|top@bitcoin		Caribbean leader alleges ‘hysteria’ over bitcoin investor’s libertarian enclave
+1631339	bitcoin_Mining	1	458	0	11	25.8	30782	26363	recent@bitcoin_Mining		Ocean LN Payout Delay?
+1631552	AI	1	418	0	2	20.2	30782	26363	recent@AI|top@AI		Even The Washington Post Is Defending Open-Source AI | ZeroHedge
+1631659	tech	1	350	0	0	15.0	382968	522	recent@tech|top@tech		iOS sandbox escape for iOS 15.0–27.3 released as a 0-day
+1631542	tech	1	318	0	3	20.4	6274	2315	recent@privacy|top@privacy|recent@tech		GPT-6.3 Astra Rebuilds Four Cross-Cut Shredded Documents From Overhead Scans
+1631280	lightning	1	315	0	1	27.2	382968	522	recent@lightning		Core Lightning v26.12 Released
+1631435	AI	1	311	0	2	23.4	280679	24324	recent@AI|top@AI		Patchwork AGI: a safety framework
+1631658	bitcoin	1	286	0	0	15.0	422191	67	recent@bitcoin|top@bitcoin|recent@bitcoin_beginners		US Debt, Money Printing & Bitcoin Charts · End The Fed... WTF
+1631671	meta	1	275	0	3	14.7	12582	1688	recent@meta|top@meta		i love running into SN fam
+1631296	bitcoin	1	266	0	0	26.6	462245	331	recent@bitcoinplusplus		The First Proposals Are Here — Last Week in Bitcoin (Dec 07 - 13)
+1631259	AI	1	239	0	2	27.9	238412	501	recent@AI		I found dozens of re-used images in Alzheimer's papers
+1631513	AI	1	213	0	1	21.5	1594596	50	recent@AI|top@AI		What academy research has on "Governing by/through emergency" principle?
+1631482	nostr	1	172	0	1	22.4	280679	24324	recent@bitcoinplusplus|top@bitcoinplusplus|recent@lightning		bitcoin++ Advent 2026: Getting Started with CLN and Lightning -- Kody Low
+1631411	AskSN	2	155	0	1	24.1	296825	6046	recent@bitcoin|recent@bitcoin_beginners		[Seriously AskSN] What are the tradeoffs for the Quantum proof transactions?
+1631544	AI	1	146	0	3	20.4	1581213	17	recent@devs|top@devs|recent@AI		Why is software built with AI doomed to blow up?
+1631517	AI	1	146	0	3	21.2	280679	24324	recent@AI|top@AI		Evidence from scaling agents at Anthropic
+1631215	AskSN	2	128	0	0	29.5	296825	6046	recent@bitcoin_beginners		Did you know that? Banks still have to deal with the computers of yesterday.
+1631589	bitcoin	1	118	0	0	18.8	125984	1764	recent@bitcoin|top@bitcoin		Temporal Attack Resistance | BIP by Richard Greaser (Bonus Episode)
+1631166	bitcoin_beginners	1	107	0	1	31.8	1631166	1	recent@bitcoin_beginners		Bitcoin inheritance in 13 countries: what changes at the border and what doesn't
+1631760	tech	1	99	0	1	7.2	934367	1161	recent@privacy|top@privacy|recent@tech		Every Way Meta Tracks You - YouTube
+1631735	meta	1	99	0	0	8.7	36151	1752	recent@meta|top@meta		This Day on SN: December 16
+1631436	AI	1	97	0	4	23.3	272410	2773	recent@AI|top@AI		Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates
+1631989	bitcoin	1	84	0	1	0.8	296825	6046	recent@bitcoin_beginners|top@bitcoin_beginners	FRESH	Paying the cost of overprinting
+1631133	AskSN	2	69	0	5	33.1	1054143	1570	recent@bitcoin_beginners		Can Bitcoin Hit $100K by March 2027?
+1631334	bitcoin_beginners	1	64	0	0	26.0	280679	24324	recent@bitcoin_beginners		What Is Q-Proof?
+1631282	bitcoin	1	59	0	0	27.2	1604245	19	recent@bitcoin_beginners		Bitcoin Fear Index at 5 for 10 days - Whales are selling, LTH are buying
+1631120	bitcoin	1	57	0	0	33.5	296825	6046	recent@bitcoin_beginners		A Smaller First Step for Bitcoin's Signature Upgrade
+1631343	bitcoin	1	56	0	0	25.7	296825	6046	recent@bitcoin_beginners		Trezor Expands Skladon Data Breach Disclosure
+1631416	bitcoin	1	52	0	0	23.8	272410	2773	recent@bitdevs|top@bitdevs		SHRINCS Explained: interactive visual guide to post-quantum signatures
+1631776	bitcoin	1	41	0	1	6.6	280679	24324	recent@AI|top@AI		Agent-based tools for thinking about Bitcoin and AI
+1632003	bitcoin	1	36	0	0	0.3	296825	6046	recent@bitcoin_beginners|top@bitcoin_beginners	FRESH	Electrum Bitcoin Wallet: Latest release: Electrum-4.9.0
+1631992	bitcoin	1	36	0	1	0.7	296825	6046	recent@bitcoin_beginners|top@bitcoin_beginners	FRESH	So, they have been hacked, while Bitcoin still remains safe
+1631360	bitcoin	1	36	0	0	25.5	296825	6046	recent@bitcoin_beginners|recent@bitdevs		Rob tested David Chaum's Q-Proof with real bitcoin.
+1631230	bitcoin	1	36	0	0	28.9	296825	6046	recent@bitcoin_beginners		If quantum or AI breaks today's encryption, who is better placed?
+1631111	bitcoin	1	36	0	0	33.8	296825	6046	recent@bitcoin_beginners		FPGA-based SHRINCS wallet live on SCHRINCSnet
+1631977	bitcoinplusplus	1	36	0	0	1.3	280679	24324	recent@bitcoinplusplus|top@bitcoinplusplus	FRESH	bitcoin++ Advent 2026: Default Fee Rates and Wallet Privacy -- Randy Naar
+1631748	bitcoin	1	36	0	1	7.7	272410	2773	recent@bitdevs|top@bitdevs		CALLA | A line of research making confidential assets quantum-resistant
+1631990	devs	1	36	0	0	0.8	297791	8250	recent@devs|top@devs	FRESH	Police recover an estimated $200M in stolen Nvidia chips
+1631985	AI	1	36	0	0	1.1	280679	24324	recent@AI|top@AI	FRESH	OpenAI floats a technique that makes exploits become more effective as they run
+1631570	AI	1	36	0	0	19.5	1575305	157	recent@AI|top@AI		AI hacking agents got stuck grinding a rigged NetHack level for a fake AWS key
+1631126	events	3	33	0	0	33.3	1312850	19	recent@bitcoin_Mining|recent@bitcoinplusplus		Became Santa Claus for one of the children at Cité des Anges orphanage?
+1631969	AI	1	21	0	0	1.5	1575305	157	recent@AI|top@AI	FRESH	Sleuths caught hundreds of papers whose data was just NumPy's seed 42
+1631654	Design	2	0	0	0	15.3	163128	4055	recent@bitcoin_beginners|top@bitcoin_beginners		20$ LNbits Hardware Wallet - now with stainless steel case design
+1631709	bitdevs	1	0	0	0	10.7	272410	2773	recent@bitdevs|top@bitdevs		Lightning Loop v0.36.2-beta: btcd v2 migration and autoloop fixes
+1631269	bitcoin	1	0	0	1	27.5	1631269	1	recent@bitdevs|recent@devs		Self-hosted bitcoin donation PHP widget, supporting xpubs and multisigs
+1631959	devs	1	0	0	0	1.6	297791	8250	recent@devs|top@devs	FRESH	AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in 6h Attack
+1631182	bitcoin	1	0	0	0	30.7	1631182	1	recent@devs		aBitP2P: an open-source, non-custodial P2P BTC Telegram bot with 2-of-3 escrow
+1631851	art	3	0	0	0	4.2	1248037	2147	recent@AI|top@AI		Myths of Maths: The Golden Ratio | Hacker News
+1631673	AI	1	0	0	0	14.6	406462	106	recent@AI|top@AI		Nano Banana 3 is launched now.
+1631359	AI	1	0	0	0	25.5	1575305	157	recent@AI		OpenAI's math repo claims a proof of Beal's conjecture, the $1M prize problem
