@@ -1,25 +1,27 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2026-12-16T19:47:42.438Z; n=40
-archive	hn,sn:tech	5.61	yes	
-capitalism book club	sn:the_stacker_muse	4	no	RISING
-chapter	sn:the_stacker_muse	4	no	RISING
-intense industry	sn:the_stacker_muse	4	no	RISING
-chocolate theory	sn:the_stacker_muse	4	no	RISING
+# generated 2026-12-17T02:03:47.422Z; n=40
+archive	hn,sn:tech	6.44	yes	
+claude	hn	5.09	no	RISING
+what	hn,sn:meta	4.49	yes	
+canada	hn	4.07	no	RISING
+bill	hn	4.07	no	RISING
+bark shield	sn:Ark	3.73	no	RISING
+to-end	sn:Ark	3.73	no	RISING
 affluent cash maxxers chase savings-account rates instead	sn:Stacker_Stocks	3.64	no	RISING
 stocks	sn:Stacker_Stocks	3.64	no	RISING
 bloomberg	sn:Stacker_Stocks	3.64	no	RISING
-dead persons walking	sn:Education	3.6	no	RISING
-the age	sn:Education	3.6	no	RISING
-tenured professor is ending	sn:Education	3.6	no	RISING
-craig raw	sn:bitcoin	3.4	yes	
-jarol	sn:bitcoin	3.4	yes	
-bitcoin optech newsletter	sn:bitcoin	3.4	yes	
-recap podcast	sn:bitcoin	3.4	yes	
-what if satoshi	sn:bitcoin	3.29	yes	
-coins move	sn:bitcoin	3.29	yes	
-lightning network	sn:lightning	3.21	no	RISING
-santa baby	sn:bitcoin	3.09	yes	
-arthur hayes	sn:bitcoin	3.09	yes	
+dead persons walking	sn:Education	3.61	no	RISING
+the age	sn:Education	3.61	no	RISING
+tenured professor is ending	sn:Education	3.61	no	RISING
+internet friends	sn:the_stacker_muse	3.43	no	RISING
+anna	hn	3.37	no	RISING
+what should my children do	sn:AskSN	3.33	no	RISING
+musings	sn:AskSN	3.33	no	RISING
+book review	sn:AskSN	3.33	no	RISING
+sam arbesman	sn:AskSN	3.33	no	RISING
+some progress	sn:math	3.11	yes	
+discrete logarithm problem	sn:math	3.11	yes	
+kaiyi zhang	sn:math	3.11	yes	
 publicly-known	sn:math	3.07	yes	
 sub-exponential	sn:math	3.07	yes	
 ecdlp	sn:math	3.07	yes	
@@ -27,16 +29,14 @@ read full articles without paywalls	sn:tech	3.07	yes
 coleman hughes	sn:BooksAndArticles	3.03	no	RISING
 what it would take	sn:BooksAndArticles	3.03	no	RISING
 believe	sn:BooksAndArticles	3.03	no	RISING
+licash	sn:bitcoin	3.02	yes	
+bitcoin	sn:bitcoin	3.02	yes	
+delving bitcoin	sn:bitcoin	3.02	yes	
 stacker news	sn:meta	2.99	yes	
-anybody	sn:AskSN	2.96	no	RISING
-bitcoiner	sn:AskSN	2.96	no	RISING
-scruplex	sn:Scruple	2.86	no	RISING
-daily discussion thread	sn:Music	2.86	no	RISING
-music saloon	sn:Music	2.86	no	RISING
-bitcoin directory	sn:bitcoin	2.85	yes	
-view	sn:Construction_and_Engineering	2.79	no	RISING
-montreux	sn:Construction_and_Engineering	2.79	no	RISING
-lake geneva	sn:Construction_and_Engineering	2.79	no	RISING
-tornado cash	sn:Politics_And_Law	2.77	no	RISING
-roman storm	sn:Politics_And_Law	2.77	no	RISING
-the cashu	sn:bitcoin	2.76	yes	
+tornado cash	sn:Politics_And_Law	2.98	no	RISING
+roman storm	sn:Politics_And_Law	2.98	no	RISING
+the rising sun	sn:Stacker_Sports	2.96	no	RISING
+season	sn:Stacker_Sports	2.96	no	RISING
+episode	sn:Stacker_Sports	2.96	yes	
+vegas	sn:Stacker_Sports	2.93	no	RISING
+seattle	sn:Stacker_Sports	2.93	no	RISING
