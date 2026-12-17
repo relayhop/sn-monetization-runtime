@@ -1,42 +1,42 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2026-12-17T02:03:47.422Z; n=40
-archive	hn,sn:tech	6.44	yes	
-claude	hn	5.09	no	RISING
-what	hn,sn:meta	4.49	yes	
-canada	hn	4.07	no	RISING
-bill	hn	4.07	no	RISING
-bark shield	sn:Ark	3.73	no	RISING
-to-end	sn:Ark	3.73	no	RISING
-affluent cash maxxers chase savings-account rates instead	sn:Stacker_Stocks	3.64	no	RISING
-stocks	sn:Stacker_Stocks	3.64	no	RISING
-bloomberg	sn:Stacker_Stocks	3.64	no	RISING
+# generated 2026-12-17T10:47:39.687Z; n=40
+what	hn,sn:Stacker_Sports,sn:meta	7.56	yes	
+archive	hn,sn:tech	6.58	yes	
+christmas	hn,sn:bitcoin	3.85	yes	
+bark shield	sn:Ark	3.74	no	RISING
+to-end	sn:Ark	3.74	no	RISING
+affluent cash maxxers chase savings-account rates instead	sn:Stacker_Stocks	3.65	no	RISING
+stocks	sn:Stacker_Stocks	3.65	no	RISING
+bloomberg	sn:Stacker_Stocks	3.65	no	RISING
 dead persons walking	sn:Education	3.61	no	RISING
 the age	sn:Education	3.61	no	RISING
 tenured professor is ending	sn:Education	3.61	no	RISING
-internet friends	sn:the_stacker_muse	3.43	no	RISING
-anna	hn	3.37	no	RISING
+anna	hn	3.52	no	RISING
+internet friends	sn:the_stacker_muse	3.44	no	RISING
 what should my children do	sn:AskSN	3.33	no	RISING
 musings	sn:AskSN	3.33	no	RISING
 book review	sn:AskSN	3.33	no	RISING
 sam arbesman	sn:AskSN	3.33	no	RISING
+tell	hn	3.21	no	RISING
+canada	hn	3.21	no	RISING
+privacy-destroying	hn	3.21	no	RISING
+bill	hn	3.21	no	RISING
+own your phone	hn	3.11	no	RISING
 some progress	sn:math	3.11	yes	
 discrete logarithm problem	sn:math	3.11	yes	
 kaiyi zhang	sn:math	3.11	yes	
-publicly-known	sn:math	3.07	yes	
-sub-exponential	sn:math	3.07	yes	
-ecdlp	sn:math	3.07	yes	
 read full articles without paywalls	sn:tech	3.07	yes	
+licash	sn:bitcoin	3.05	yes	
+bitcoin	sn:bitcoin	3.05	yes	
+delving bitcoin	sn:bitcoin	3.05	yes	
 coleman hughes	sn:BooksAndArticles	3.03	no	RISING
 what it would take	sn:BooksAndArticles	3.03	no	RISING
 believe	sn:BooksAndArticles	3.03	no	RISING
-licash	sn:bitcoin	3.02	yes	
-bitcoin	sn:bitcoin	3.02	yes	
-delving bitcoin	sn:bitcoin	3.02	yes	
-stacker news	sn:meta	2.99	yes	
+vegas	sn:Stacker_Sports	3.03	no	RISING
+seattle	sn:Stacker_Sports	3.03	no	RISING
+stacker news	sn:meta	3	yes	
 tornado cash	sn:Politics_And_Law	2.98	no	RISING
 roman storm	sn:Politics_And_Law	2.98	no	RISING
-the rising sun	sn:Stacker_Sports	2.96	no	RISING
-season	sn:Stacker_Sports	2.96	no	RISING
-episode	sn:Stacker_Sports	2.96	yes	
-vegas	sn:Stacker_Sports	2.93	no	RISING
-seattle	sn:Stacker_Sports	2.93	no	RISING
+the rising sun	sn:Stacker_Sports	2.97	no	RISING
+season	sn:Stacker_Sports	2.97	no	RISING
+episode	sn:Stacker_Sports	2.97	yes	
