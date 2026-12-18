@@ -1,0 +1,64 @@
+# id	sub	tier	score	bounty	ncom	ageH	op_since	op_nitems	hits	tags	title
+1632681	bitcoin	1	7729	0	0	1.9	127838	1242	recent@bitcoin|top@bitcoin|recent@bitdevs	FRESH,HOT,SIGNAL	Waystone: Bitcoin cryptography upgrade proposal
+1632522	bitcoin	1	6135	0	0	7.2	24585	383	recent@bitcoin|top@bitcoin|recent@lightning	HOT,SIGNAL	Latest Strikes Comeback - #43 to #50 - October to December
+1632690	meta	1	1378	0	7	1.3	1	28153	recent@meta|top@meta	FRESH,HOT,SIGNAL	SN release: refine sidebar, new font, better grays, dropdowns, drawers on mobile
+1632648	bitcoin	1	1347	0	6	3.2	74100	14408	recent@bitcoin|top@bitcoin	HOT,SIGNAL	Cash App Operator Block Charged With Violating The Bank Secrecy Act
+1632511	bitcoin	1	1172	0	13	7.6	55445	995	recent@bitcoin|top@bitcoin	HOT,SIGNAL	Tokenization - ELI5
+1632383	bitcoin_beginners	1	845	0	3	11.3	102558	1150	recent@bitcoin_beginners|top@bitcoin_beginners	SIGNAL	How to setup a Multi sig wallet from different places?
+1632693	tech	1	796	0	0	1.0	440139	4376	recent@tech|top@tech	FRESH,SIGNAL	Made in Russia, used by the KGB: how Mobile Criminalist copies phones
+1632447	lightning	1	721	0	1	9.5	382968	528	recent@lightning|top@lightning	SIGNAL	PeerSwap reaches end of life on April 30, 2027
+1632582	devs	1	618	0	0	5.7	223678	6785	recent@devs|top@devs	SIGNAL	Node.js — Node.js 26.15.1 fixes a critical vulnerability in JSON.parse
+1632501	tech	1	439	0	1	7.8	280679	24338	recent@tech|top@tech|recent@AI	SIGNAL	What 8,000+ Expert Predictions Reveal About 2027
+1632523	bitcoin	1	420	0	0	7.2	280679	24338	recent@bitcoin|top@bitcoin	SIGNAL	How much bitcoin won’t migrate after a cryptography upgrade?
+1632476	bitcoin	1	269	0	0	8.6	238412	503	recent@bitcoin|top@bitcoin|recent@AI	SIGNAL	They Took Down Anna's Archive After Training On It
+1632390	AI	1	142	0	2	11.2	9274	30774	recent@AI|top@AI	SIGNAL	Nscale Pauses 1,520,714 BTC West Virginia Data Center
+1632542	bitcoinplusplus	1	131	0	0	7.0	280679	24338	recent@bitcoinplusplus|top@bitcoinplusplus	SIGNAL	bitcoin++ Advent 2026: Why Payjoin Matters for Sovereignty -- Dan Gould
+1632683	AI	1	117	0	0	1.8	1575305	160	recent@AI|top@AI	FRESH,SIGNAL	Claude agents found tens of thousands of biology leads, $100M to test them
+1632579	openagents	1	112	0	1	5.8	534967	268	recent@openagents|top@openagents	SIGNAL	Model release: Psionic Qwen 4 Abliterated 1217 (#1 SOTA)
+1632127	Ark	3	7584	0	0	26.2	553	3577	recent@lightning	HOT	Bark Shield: End-to-end private payments on top of Ark (bark)
+1632202	the_stacker_muse	3	3673	0	24	22.2	74100	14408	recent@AI|top@AI	HOT	Is the problem with slop that it makes some kinds of art too easy?
+1632015	bitcoin	1	1578	0	11	30.2	74100	14408	recent@bitcoin|recent@AI	HOT	Is bitcoin threatened by the age of AI? - unchained report
+1631795	bitcoin	1	1439	0	0	35.9	934367	1161	recent@bitcoin	HOT	Licash: ecash with a unilateral exit to Bitcoin - Delving Bitcoin
+1632054	math	2	1414	0	1	29.1	74100	14408	recent@bitcoin	HOT	Some Progress on the Discrete Logarithm Problem · Kaiyi Zhang
+1631796	tech	1	1169	0	1	35.9	440139	4376	recent@tech	HOT	UnWall | Read Full Articles Without Paywalls (aka what I use instead of Archive)
+1631976	meta	1	999	0	4	31.6	280679	24338	recent@meta		UI improvement idea for Stacker News
+1632181	tech	1	583	0	0	23.8	220094	3142	recent@tech|top@tech		Annas-archive - it looks like they're down for good...
+1632147	tech	1	573	0	0	25.8	6263	10525	recent@tech|recent@AI		The Coming Technological Singularity: How to Survive in the Post-Human Era: 1993
+1631937	bitcoin	1	545	0	5	32.6	1552562	259	recent@bitcoin		Bitcoin Mining Heat Is Helping a Family Greenhouse Grow Tulips for Christmas
+1631985	AI	1	480	0	0	31.4	280679	24338	recent@AI		OpenAI floats a technique that makes exploits become more effective as they run
+1632332	tech	1	456	0	1	13.3	440139	4376	recent@tech|top@tech|recent@AI		"No One Can Hack Microfilm:" Kodak Revives Analog Archival Format Amid AI Threat
+1632116	tech	1	430	0	0	26.5	900202	3021	recent@tech		Alberta gov't hit by cyberattack, personal data accessed
+1631966	lightning	1	388	0	1	31.8	126503	892	recent@lightning		Core Lightning v26.12.1 is out
+1632296	tech	1	323	0	0	15.2	382968	528	recent@tech|top@tech		CVE-2026-86990: A Camera Permission Bypass on iOS
+1631881	meta	1	273	0	15	34.0	36151	1753	recent@meta		What are you working on this week?
+1632064	AI	1	233	0	0	28.8	401865	8907	recent@AI		Google To Pay $1 Billion, Let Schools Opt Out of AI Mode in FTC Settlement
+1632278	tech	1	232	0	1	16.1	458256	5211	recent@tech|top@tech|recent@AI		Google to Pay Record $1B to Settle FTC Kids Privacy Charges on Gemini and Search
+1631908	AI	1	157	0	0	33.6	402772	22816	recent@AI		4 US states sue Anthropic, OpenAI, Meta, SpaceX, Alphabet over safety concerns
+1631977	bitcoinplusplus	1	135	0	0	31.6	280679	24338	recent@bitcoinplusplus		bitcoin++ Advent 2026: Default Fee Rates and Wallet Privacy -- Randy Naar
+1631979	bitcoin	1	135	0	1	31.6	462245	332	recent@bitcoinplusplus		10 Things You Should Know about Quantum Compute and Bitcoin
+1631990	devs	1	122	0	0	31.2	297791	8259	recent@devs		Police recover an estimated $200M in stolen Nvidia chips
+1632017	bitcoin_Mining	1	120	0	0	30.1	1054143	1571	recent@bitcoin_Mining		Perak police dispose of 1,855 Bitcoin mining machines
+1631989	bitcoin	1	84	0	2	31.2	296825	6052	recent@bitcoin_beginners		Paying the cost of overprinting
+1631969	AI	1	73	0	0	31.8	1575305	160	recent@AI		Sleuths caught hundreds of papers whose data was just NumPy's seed 42
+1632113	AI	1	57	0	0	26.8	297791	8259	recent@AI		States sue AI companies, seeking halt to new models
+1632251	bitcoin	1	39	0	0	17.7	238412	503	recent@bitcoin_Mining|top@bitcoin_Mining		The Solo Miner
+1632468	bitcoin	1	36	0	0	9.0	296825	6052	recent@bitcoin_beginners|top@bitcoin_beginners		Haller : Load your handwritten seed into your air-gapped device.
+1632284	bitcoin_beginners	1	36	0	1	15.6	1631166	5	recent@bitcoin_beginners|top@bitcoin_beginners		How to test your seed backup without putting your coins at risk
+1632014	bitcoin	1	36	0	0	30.3	296825	6052	recent@bitcoin_beginners		Bitcoin Pod Search: Search name, topic or word across all bitcoin podcasts
+1632020	bitcoin	1	36	0	1	29.9	296825	6052	recent@bitcoin_beginners|recent@bitcoin_Mining		They putting miners on renewable sites to use power the grid can't reach or take
+1632003	bitcoin	1	36	0	0	30.7	296825	6052	recent@bitcoin_beginners		Electrum Bitcoin Wallet: Latest release: Electrum-4.9.0
+1631992	bitcoin	1	36	0	2	31.0	296825	6052	recent@bitcoin_beginners		So, they have been hacked, while Bitcoin still remains safe
+1632350	bitcoin_beginners	1	30	0	0	12.3	296825	6052	recent@bitcoin_beginners|top@bitcoin_beginners		Companies disclose 401(k) disruptions as Principal Financial outage drags on
+1632172	bitcoin	1	21	0	0	24.2	1532836	2148	recent@bitcoinplusplus		BIP 363: Quantum Resistance ✍️✍️💪🙏🙏💪💪
+1632563	tech	1	21	0	0	6.3	272410	2785	recent@devs|top@devs|recent@AI		Open Intelligence Kit: reusable Rust components for AI agents
+1632385	devs	1	21	0	0	11.2	699824	182	recent@devs|top@devs		New Release: Breez SDK 0.32
+1632316	devs	1	21	0	0	14.1	297791	8259	recent@devs|top@devs		Pendlock Rust Backdoor Run Only on Attacker-Approved Computers 2 Evade Detection
+1632504	AI	1	21	0	0	7.7	1575305	160	recent@AI|top@AI		Hydrogen superconductor hits water's freezing point, confirmed by two more labs
+1632148	AI	1	10	0	0	25.8	1575305	160	recent@AI		GPT-6.3 Astra unshredded four cross-cut documents from one overhead photo
+1632030	bitcoin_Mining	1	0	0	0	29.8	1532836	2148	recent@bitcoin_Mining		A new miner with a small device (1.8 TH) has just solved a block!
+1632687	nostr	1	0	0	0	1.6	1278026	993	recent@devs|top@devs	FRESH	Split key idea 🗝️ proposed by builder of nmail - Russell
+1632724	devs	1	0	0	0	0.1	297791	8259	recent@devs|top@devs	FRESH	When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027
+1632219	devs	1	0	0	1	21.0	297791	8259	recent@devs|top@devs		Two Redis GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key
+1631959	devs	1	0	0	0	31.9	297791	8259	recent@devs		AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in 6h Attack
+1632207	AI	1	0	0	1	22.0	642641	10352	recent@AI|top@AI		AI Godfather WARNS: "Something Much Worse Is Coming In 2027...''
+1631851	art	3	0	0	0	34.5	1248037	2159	recent@AI		Myths of Maths: The Golden Ratio | Hacker News
