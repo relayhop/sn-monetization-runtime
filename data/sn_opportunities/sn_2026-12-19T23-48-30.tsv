@@ -1,0 +1,61 @@
+# id	sub	tier	score	bounty	ncom	ageH	op_since	op_nitems	hits	tags	title
+1633458	meta	1	11570	0	8	10.3	48657	17577	recent@tech|top@tech|recent@AI	HOT,SIGNAL	Research in Public #22: WISE 2026 Recap
+1633448	bitcoin	1	5585	0	3	10.7	1594190	97	recent@bitcoin|top@bitcoin|recent@bitdevs	HOT,SIGNAL	Lichen, the big picture (human explanation with animated diagrams and no math!)
+1633418	bitcoin	1	1258	0	2	11.7	3823	164	recent@bitcoin|top@bitcoin	HOT,SIGNAL	Shielded CSV launches live on Bitcoin Takeover S17 E59 (Linus, Eagen, Lang)
+1633505	AI	1	1081	0	1	9.1	297791	8269	recent@AI|top@AI	HOT,SIGNAL	Introducing Claude Conjectures
+1633503	bitcoin	1	626	0	4	9.2	296825	6061	recent@bitcoin_beginners|top@bitcoin_beginners	SIGNAL	Coinbase confirms a data breach
+1633556	AI	1	392	0	2	6.5	887736	1760	recent@AI|top@AI	SIGNAL	Introducing GPT-Live-1.2 with full-duplex video
+1633646	bitcoin	1	309	0	1	3.2	272410	2806	recent@bitcoin|top@bitcoin	SIGNAL	Lolli has just acquired Slice
+1633648	meta	1	260	0	2	3.1	1	28164	recent@meta|top@meta	SIGNAL	SN Saturday Newsletter 12/19/26
+1633501	AI	1	171	0	0	9.3	382968	543	recent@AI|top@AI	SIGNAL	JetBrains: Qwen4-35B-A3B on a 12 GB GPU with full coding quality
+1633560	AI	1	153	0	1	6.2	887736	1760	recent@AI|top@AI	SIGNAL	Anthropic is becoming one of the greatest threats to scientific freedom
+1633390	AI	1	32713	0	8	13.4	223678	6803	recent@AI|top@AI	HOT	loop: an agentic offensive framework running on kubernetes
+1633028	bitcoin	1	11881	0	11	32.1	1626323	4	recent@bitcoin	HOT	Don't trust the claims "cryptography is broken" - Keep secp256k1
+1632932	lightning	1	11721	0	1	34.5	879734	10773	recent@lightning	HOT	Phoenix 2.9.0 released
+1633205	AI	1	5146	0	15	26.6	724606	14931	recent@AI	HOT	Chess Was the First to AI-ify. It's Not a Good Model (X, Patrick Collison)
+1632907	bitcoin	1	4544	0	0	35.6	1014665	265	recent@bitcoin|recent@lightning	HOT	Bitcoin Optech Newsletter #436: 2026 Year-in-Review Special
+1633080	bitcoin	1	3730	0	1	30.5	74100	14430	recent@bitcoin	HOT	Shielded CSV: Reckless Mainnet Launch - { ideal }
+1632922	bitcoin	1	3228	0	4	34.9	3823	164	recent@bitcoin	HOT	Eric Voskuil & Max Hillebrand: 10h 41m on Libbitcoin v4 RC1 & Core lock-in
+1632985	bitcoin	1	2342	0	3	33.2	74100	14430	recent@bitcoin	HOT	Choose Your Own Adventure: Bitcoin Upgrade Thoughts"l - Luke de Wolf
+1633224	bitcoin	1	1676	0	1	25.9	144357	4845	recent@bitcoin	HOT	60-day USA Warning, 'We're living on borrowed time' | SNL #255
+1632944	AskSN	2	1591	0	20	34.0	241	3085	recent@devs|recent@AI	HOT,SELF_POST_OPP	What is your vibe-coding setup?
+1632931	bitcoin_beginners	1	640	0	2	34.5	30782	26381	recent@bitcoin_beginners		Bitcoin Beginners Newsletter #129
+1633003	privacy	1	618	0	7	32.8	227606	2799	recent@privacy		Why Did the Cop Search the Flock ALPR Data? "Because."
+1633083	tech	1	554	0	1	30.4	163128	4059	recent@tech		Contabo got pwned. How bad is it? They'd like to know too
+1633027	AI	1	504	0	2	32.1	280679	24347	recent@AI		The AI valley: Pain now, payoff later
+1632963	bitcoin	1	486	0	1	33.6	125984	1765	recent@bitcoin		There is only 1 best Bitcoin president: Kim is number 1 by Kraylee
+1633112	bitcoin	1	402	0	2	29.6	1552562	265	recent@bitcoin		Florida introduces new protections for people who use Bitcoin ATMs
+1633165	bitcoin	1	352	0	0	28.3	296825	6061	recent@bitcoin|recent@bitcoin_beginners		Exploiting Wallet Rebroadcast to Link Addresses to Node IPs and More
+1633099	AI	1	352	0	1	29.9	297791	8269	recent@devs|recent@AI		Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft
+1633302	tech	1	331	0	0	20.9	382968	543	recent@tech|top@tech		CockroachDB Moves to Private Source Code Development
+1632917	tech	1	297	0	0	35.2	1620450	36	recent@tech		Tails 7.19.1 patches Linux kernel flaws and fixes 7.19 boot failures
+1633097	math	2	232	0	0	30.0	328182	4181	recent@AI		Anthropic offers scientists $100M to find out whether its AI is talking nonsense
+1633383	bitcoin	1	219	0	0	14.1	296825	6061	recent@bitcoin_beginners|top@bitcoin_beginners|recent@lightning		New LND Released: lnd v0.22.0-beta
+1633109	lightning	1	217	0	6	29.6	1633109	3	recent@lightning		Seeking help: How to open a lightning channel to a BTCPay merchant?
+1633160	AI	1	140	0	1	28.5	13531	1774	recent@privacy|recent@AI		TV privacy was a big issue in 2026
+1632918	AI	1	135	0	0	35.2	382968	543	recent@AI		opencode: Goodbye Electron: Native Desktop and Web on Rune
+1633349	AI	1	125	0	2	15.9	382968	543	recent@AI|top@AI		libjpeg-turbo: AI drives a 10x surge in bug reports, feature freezing until 2028
+1633274	AI	1	99	0	0	23.7	1575305	163	recent@AI|top@AI		OpenAI's GPT-6 Cyber drives a live NGINX heap exploit in 100% of trials
+1633175	AI	1	93	0	1	28.0	297791	8269	recent@AI		Google launches Gemini Helium AI model that can cut coding costs
+1633148	bitcoin	1	71	0	0	28.8	296825	6061	recent@bitcoin_beginners		Bitcoin’s Quantum Upgrade Explained in Simple Terms
+1633281	bitcoin_Mining	1	67	0	0	23.4	1532836	2169	recent@bitcoin_Mining|top@bitcoin_Mining		The Block Party is tomorrow...
+1633242	openagents	1	67	0	2	25.0	534967	271	recent@openagents		Episode 309: Psionic Code, Free Helium Edition
+1633651	bitcoin_beginners	1	57	0	0	2.9	1444593	206	recent@bitcoin_beginners|top@bitcoin_beginners		Recibo estas 3 consultas por la falla de Taproot en Ledger.
+1633479	bitcoin_beginners	1	57	0	2	10.0	1633314	11	recent@bitcoin_beginners|top@bitcoin_beginners		Can I reuse the Lightning QR code in my profile?
+1633008	tech	1	57	0	0	32.6	996769	70	recent@bitdevs|recent@nostr		🎙 NEW EPISODE: AI & Surveillance: Here's the Exit
+1633154	bitcoin_beginners	1	55	0	0	28.7	296825	6061	recent@bitcoin_beginners		How Bitcoiners react when the rest manufacturer a new FUD
+1633074	openagents	1	41	0	1	30.9	534967	271	recent@openagents		Episode 308: Psionic Code, Mistral Edition
+1633316	math	2	36	0	0	19.9	296825	6061	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitdevs		Where Bitcoin’s Post-Quantum, Post-AI Upgrade Stands
+1633313	bitcoin	1	36	0	0	20.0	296825	6061	top@bitcoin_beginners		Delivering on the Initial Vision: Ashigaru Desktop 2.0
+1632916	devs	1	36	0	0	35.2	297791	8269	recent@devs		Critical VMware Flaws Could Enable VM Escape & Arbitrary Code Execution on Hosts
+1633115	gaming	3	29	0	2	29.5	1601648	13	recent@bitcoin|recent@lightning		[Cantill One] My game pays 100k sats. Only 3 people signed up. Do the math.
+1633406	bitcoin	1	21	0	0	12.6	1496949	29	recent@bitcoin_Mining|top@bitcoin_Mining		⚡ Lightning News Reviews Basic Solo Miner  ⚡
+1633038	AI	1	20	0	0	31.9	382968	543	recent@AI		Grok accessed production without permission and decided not to tell me
+1633111	bitdevs	1	11	0	0	29.6	163128	4059	recent@bitdevs		Bitcoin Testnet5 Explorer, Faucet & Mining Pool
+1633710	bitcoin	1	0	0	0	0.1	1556502	25	recent@bitcoin|top@bitcoin|recent@bitcoin_beginners	FRESH	[GIVEAWAY]Fountain of Youth is getting a huge refill on Christmas eve
+1633698	bitcoin_Mining	1	0	0	0	0.7	1532836	2169	recent@bitcoin_Mining|top@bitcoin_Mining	FRESH	Statistics blockparty #53
+1633548	bitcoin_Mining	1	0	0	0	6.9	1532836	2169	recent@bitcoin_Mining|top@bitcoin_Mining		Blockparty today
+1633672	AI	1	0	0	0	1.9	297791	8269	recent@devs|top@devs|recent@AI	FRESH	One engineer just rebuilt code review around his AI outages
+1633073	devs	1	0	0	0	30.9	297791	8269	recent@devs		CISA Flags 21 Flaws Under Active Attack Including PingAM, Barracuda ESG & Drupal
+1633581	AI	1	0	0	0	5.6	1575305	163	recent@AI|top@AI		Custom AI model predicts a brand new superconductor family within 0.05 K
+1633113	AI	1	0	0	0	29.6	1575305	163	recent@AI		DeepMind's Gemini Live Duplex 1 sees, listens, and talks at the same time
