@@ -65373,3 +65373,20 @@
 2026-12-19T17:55:59.259Z	1633501	AI	1	171	0	0	3.4	382968	543	recent@AI|top@AI	SIGNAL	JetBrains: Qwen4-35B-A3B on a 12 GB GPU with full coding quality
 2026-12-19T17:55:59.259Z	1633556	AI	1	125	0	1	0.7	887736	1760	recent@AI|top@AI	FRESH,SIGNAL	Introducing GPT-Live-1.2 with full-duplex video
 2026-12-19T17:55:59.259Z	1633349	AI	1	125	0	2	10.1	382968	543	recent@AI|top@AI	SIGNAL	libjpeg-turbo: AI drives a 10x surge in bug reports, feature freezing until 2028
+2026-12-19T18:17:04.800Z	1633390	AI	1	32713	0	7	7.9	223678	6800	recent@AI|top@AI	HOT,SIGNAL	loop: an agentic offensive framework running on kubernetes
+2026-12-19T18:17:04.800Z	1633458	meta	1	11570	0	8	4.8	48657	17572	recent@tech|top@tech|recent@AI	HOT,SIGNAL	Research in Public #22: WISE 2026 Recap
+2026-12-19T18:17:04.800Z	1633448	bitcoin	1	5585	0	3	5.2	1594190	94	recent@bitcoin|top@bitcoin|recent@bitdevs	HOT,SIGNAL	Lichen, the big picture (human explanation with animated diagrams and no math!)
+2026-12-19T18:17:04.800Z	1633496	BooksAndArticles	2	1613	0	3	4.0	74100	14429	recent@BooksAndArticles|top@BooksAndArticles	HOT,SIGNAL	A Lodging for Wayfaring Men Book Club: Chapter 6
+2026-12-19T18:17:04.800Z	1633418	bitcoin	1	1058	0	1	6.2	3823	163	recent@bitcoin|top@bitcoin	HOT,SIGNAL	Shielded CSV launches live on Bitcoin Takeover S17 E59 (Linus, Eagen, Lang)
+2026-12-19T18:17:04.800Z	1633505	AI	1	1000	0	0	3.6	297791	8268	recent@AI|top@AI	HOT,SIGNAL	Introducing Claude Conjectures
+2026-12-19T18:17:04.800Z	1633517	econ	2	627	0	7	3.1	30782	26380	recent@econ|top@econ	SIGNAL,SELF_POST_OPP	Microsoft AI Boss Calls For Massive Inheritance Tax Hike
+2026-12-19T18:17:04.800Z	1633503	bitcoin	1	626	0	2	3.7	296825	6061	recent@bitcoin_beginners|top@bitcoin_beginners	SIGNAL	Coinbase confirms a data breach
+2026-12-19T18:17:04.800Z	1633442	BooksAndArticles	2	511	0	7	5.3	30782	26380	recent@BooksAndArticles|top@BooksAndArticles	SIGNAL,SELF_POST_OPP	Books & Articles Weekly, #140
+2026-12-19T18:17:04.800Z	1633425	news	2	472	0	1	5.8	51481	4423	recent@news|top@news	SIGNAL	U.S. planning to send hundreds of troops to Guantanamo Bay to conduct training
+2026-12-19T18:17:04.800Z	1633489	charts_and_maps	2	343	0	0	4.2	458256	5219	recent@econ|top@econ|recent@charts_and_maps	SIGNAL	The World’s 20 Largest Defense Companies
+2026-12-19T18:17:04.800Z	1633383	bitcoin	1	219	0	0	8.6	296825	6061	recent@bitcoin_beginners|top@bitcoin_beginners|recent@lightning	SIGNAL	New LND Released: lnd v0.22.0-beta
+2026-12-19T18:17:04.800Z	1633403	art	3	190	0	0	7.3	988069	361	recent@BooksAndArticles|top@BooksAndArticles	SIGNAL	Yule is in my heart (and so are you) ❤️
+2026-12-19T18:17:04.800Z	1633501	AI	1	171	0	0	3.7	382968	543	recent@AI|top@AI	SIGNAL	JetBrains: Qwen4-35B-A3B on a 12 GB GPU with full coding quality
+2026-12-19T18:17:04.800Z	1633520	Design	2	136	0	0	2.8	383547	4333	recent@Design|top@Design	SIGNAL	AI won’t tell you what you need to hear
+2026-12-19T18:17:04.800Z	1633556	AI	1	125	0	1	1.0	887736	1760	recent@AI|top@AI	FRESH,SIGNAL	Introducing GPT-Live-1.2 with full-duplex video
+2026-12-19T18:17:04.800Z	1633349	AI	1	125	0	2	10.4	382968	543	recent@AI|top@AI	SIGNAL	libjpeg-turbo: AI drives a 10x surge in bug reports, feature freezing until 2028
