@@ -1,32 +1,28 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2026-12-18T20:20:09.000Z; n=40
-archive	hn	4.76	yes	
+# generated 2026-12-19T01:01:34.255Z; n=40
+archive	hn	5.34	yes	
+what	hn,sn:AskSN	5.31	yes	
+episode	sn:openagents	5.31	yes	
+psionic code	sn:openagents	5.31	no	RISING
+anthropic	hn	5	yes	
 in-depth econ	sn:econ	4.15	no	RISING
 exorbitant privilege means selling liquidity	sn:econ	4.15	no	RISING
-waystone	sn:bitcoin	4.14	yes	
-bitcoin	sn:bitcoin	4.14	yes	
 keep	sn:bitcoin	4.07	yes	
-phoenix	sn:lightning	4.06	no	RISING
-capitalism book club	sn:BooksAndArticles	3.94	no	RISING
-chapter	sn:BooksAndArticles	3.94	no	RISING
-very imperfect perfect storm	sn:BooksAndArticles	3.94	no	RISING
+phoenix	sn:lightning	4.07	no	RISING
 rough	sn:bitcoin	3.89	yes	
+chess was	sn:AI	3.7	yes	
+first	sn:AI	3.7	yes	
+good model	sn:AI	3.7	yes	
+patrick collison	sn:AI	3.7	yes	
 bitcoin optech newsletter	sn:bitcoin	3.66	yes	
 year	sn:bitcoin	3.66	yes	
 review special	sn:bitcoin	3.66	yes	
-everything is gambling	sn:Stacker_Stocks	3.61	no	RISING
-jane street version	sn:Stacker_Stocks	3.61	no	RISING
-bloomberg	sn:Stacker_Stocks	3.61	no	RISING
-matt levine	sn:Stacker_Stocks	3.61	no	RISING
-shielded	sn:bitcoin	3.5	yes	
-reckless mainnet launch	sn:bitcoin	3.5	yes	
+shielded	sn:bitcoin	3.55	yes	
+reckless mainnet launch	sn:bitcoin	3.55	yes	
 what led	sn:BooksAndArticles	3.49	no	RISING
 page	sn:BooksAndArticles	3.49	no	RISING
 novel makes	sn:BooksAndArticles	3.49	no	RISING
 case	sn:BooksAndArticles	3.49	no	RISING
-cash app operator block charged with violating the bank secrecy act	sn:bitcoin	3.39	yes	
-episode	sn:openagents	3.36	yes	
-psionic code	sn:openagents	3.36	no	RISING
 choose your own adventure	sn:bitcoin	3.36	yes	
 bitcoin upgrade thoughts	sn:bitcoin	3.36	yes	
 luke	sn:bitcoin	3.36	yes	
@@ -37,6 +33,10 @@ review	sn:movies	3.34	no	RISING
 literary question	sn:the_stacker_muse	3.31	no	RISING
 the atlantic	sn:the_stacker_muse	3.31	no	RISING
 gilad edelman	sn:the_stacker_muse	3.31	no	RISING
-mistral	hn	3.21	no	RISING
-nano	hn	3.21	no	RISING
-flash	hn	3.21	no	RISING
+vibe-coding	sn:AskSN	3.17	yes	
+warning	sn:bitcoin	3.13	yes	
+eric voskuil	sn:bitcoin	3.09	yes	
+max hillebrand	sn:bitcoin	3.09	yes	
+libbitcoin	sn:bitcoin	3.09	yes	
+core	sn:bitcoin	3.09	yes	
+lock-in	sn:bitcoin	3.09	yes	
