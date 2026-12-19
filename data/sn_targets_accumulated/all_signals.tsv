@@ -65355,3 +65355,11 @@
 2026-12-19T13:36:51.483Z	1633418	bitcoin	1	318	0	1	1.5	3823	161	recent@bitcoin|top@bitcoin	FRESH,SIGNAL	Shielded CSV launches live on Bitcoin Takeover S17 E59 (Linus, Eagen, Lang)
 2026-12-19T13:36:51.483Z	1633458	meta	1	125	0	0	0.1	48657	17561	recent@tech|top@tech|recent@AI	FRESH,SIGNAL	Research in Public #21: WISE 2026 Recap
 2026-12-19T13:36:51.483Z	1633349	AI	1	125	0	2	5.7	382968	541	recent@AI|top@AI	SIGNAL	libjpeg-turbo: AI drives a 10x surge in bug reports, feature freezing until 2028
+2026-12-19T14:01:05.090Z	1633390	AI	1	32713	0	7	3.6	223678	6799	recent@AI|top@AI	HOT,SIGNAL	loop: an agentic offensive framework running on kubernetes
+2026-12-19T14:01:05.090Z	1633448	bitcoin	1	1385	0	1	1.0	1594190	93	recent@bitcoin|top@bitcoin|recent@bitdevs	FRESH,HOT,SIGNAL	Lichen, the big picture (human explanation with animated diagrams and no math!)
+2026-12-19T14:01:05.090Z	1633458	meta	1	1125	0	2	0.5	48657	17564	recent@tech|top@tech|recent@AI	FRESH,HOT,SIGNAL	Research in Public #22: WISE 2026 Recap
+2026-12-19T14:01:05.090Z	1633425	news	2	472	0	1	1.6	51481	4423	recent@news|top@news	FRESH,SIGNAL	U.S. planning to send hundreds of troops to Guantanamo Bay to conduct training
+2026-12-19T14:01:05.090Z	1633442	BooksAndArticles	2	431	0	4	1.1	30782	26378	recent@BooksAndArticles|top@BooksAndArticles	FRESH,SIGNAL	Books & Articles Weekly, #140
+2026-12-19T14:01:05.090Z	1633302	tech	1	331	0	0	11.1	382968	541	recent@tech|top@tech	SIGNAL	CockroachDB Moves to Private Source Code Development
+2026-12-19T14:01:05.090Z	1633418	bitcoin	1	318	0	1	1.9	3823	161	recent@bitcoin|top@bitcoin	FRESH,SIGNAL	Shielded CSV launches live on Bitcoin Takeover S17 E59 (Linus, Eagen, Lang)
+2026-12-19T14:01:05.090Z	1633349	AI	1	125	0	2	6.1	382968	541	recent@AI|top@AI	SIGNAL	libjpeg-turbo: AI drives a 10x surge in bug reports, feature freezing until 2028
