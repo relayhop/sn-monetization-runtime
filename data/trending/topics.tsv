@@ -1,42 +1,42 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2026-12-19T15:22:48.487Z; n=40
-anthropic	hn	9.37	yes	
-shielded	sn:bitcoin	6.55	yes	
-episode	sn:openagents,sn:Stacker_Sports	6.23	yes	
-linux	hn	5.3	yes	
-in-depth econ	sn:econ	4.15	no	RISING
-exorbitant privilege means selling liquidity	sn:econ	4.15	no	RISING
-keep	sn:bitcoin	4.07	yes	
+# generated 2026-12-19T19:32:21.006Z; n=40
+linux	hn	7.26	yes	
+episode	sn:openagents,sn:Stacker_Sports	4.67	yes	
 research	sn:meta	4.06	yes	
 public	sn:meta	4.06	yes	
 wise	sn:meta	4.06	yes	
 recap	sn:meta	4.06	yes	
+lichen	sn:bitcoin	3.75	yes	
 chess was	sn:AI	3.71	yes	
 first	sn:AI	3.71	yes	
 good model	sn:AI	3.71	yes	
 patrick collison	sn:AI	3.71	yes	
-reckless mainnet launch	sn:bitcoin	3.57	yes	
-psionic code	sn:openagents	3.46	no	RISING
-literary question	sn:the_stacker_muse	3.31	no	RISING
-the atlantic	sn:the_stacker_muse	3.31	no	RISING
-gilad edelman	sn:the_stacker_muse	3.31	no	RISING
+lodging	sn:BooksAndArticles	3.23	no	RISING
+wayfaring men book club	sn:BooksAndArticles	3.23	no	RISING
+chapter	sn:BooksAndArticles	3.23	no	RISING
 warning	sn:bitcoin	3.22	yes	
-lodging	sn:BooksAndArticles	3.15	no	RISING
-wayfaring men book club	sn:BooksAndArticles	3.15	no	RISING
-chapter	sn:BooksAndArticles	3.15	no	RISING
-lichen	sn:bitcoin	3.14	yes	
-anna	hn	3.12	no	RISING
-archive torrent swarm triage	hn	3.12	no	RISING
-bitcoin takeover	sn:bitcoin	2.98	yes	
-linus	sn:bitcoin	2.98	yes	
-eagen	sn:bitcoin	2.98	yes	
-lang	sn:bitcoin	2.98	yes	
-france	sn:news	2.94	no	RISING
-gemini helium	hn	2.88	yes	
-rattle language	hn	2.87	no	RISING
-muse glimmer	hn	2.81	no	RISING
-why does nature rhyme	sn:math	2.8	no	RISING
-expanding	hn	2.79	no	RISING
-now playable	hn	2.78	no	RISING
-stacker sports prepod	sn:Stacker_Sports	2.77	no	RISING
-contabo	sn:tech	2.74	yes	
+anthropic	hn	3.08	yes	
+shielded	sn:bitcoin	3.02	yes	
+bitcoin takeover	sn:bitcoin	3.02	yes	
+linus	sn:bitcoin	3.02	yes	
+eagen	sn:bitcoin	3.02	yes	
+lang	sn:bitcoin	3.02	yes	
+introducing claude conjectures	sn:AI	3.02	yes	
+claude	hn	2.97	no	RISING
+license	hn	2.97	no	RISING
+mitnc	hn	2.97	no	RISING
+daily putt	sn:gaming	2.9	no	RISING
+play	sn:gaming	2.9	no	RISING
+putt	sn:gaming	2.9	no	RISING
+score	sn:gaming	2.9	no	RISING
+muse glimmer	hn	2.85	no	RISING
+stacker sports prepod	sn:Stacker_Sports	2.84	no	RISING
+expanding	hn	2.82	no	RISING
+now playable	hn	2.82	no	RISING
+microsoft	sn:econ	2.82	no	RISING
+boss calls for massive inheritance tax hike	sn:econ	2.82	no	RISING
+coinbase	sn:bitcoin	2.8	no	RISING
+books	sn:BooksAndArticles	2.71	no	RISING
+articles weekly	sn:BooksAndArticles	2.71	no	RISING
+guantanamo bay	sn:news	2.67	no	RISING
+shaquille	sn:Stacker_Sports	2.66	no	RISING
