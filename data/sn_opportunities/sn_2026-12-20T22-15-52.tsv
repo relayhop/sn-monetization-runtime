@@ -1,0 +1,92 @@
+# id	sub	tier	score	bounty	ncom	ageH	op_since	op_nitems	hits	tags	title
+1634018	BooksAndArticles	2	3710	0	3	4.4	724606	14941	recent@econ|top@econ|recent@BooksAndArticles	HOT,SIGNAL	AI Is Both Smart and Stupid, & It Won't Fix/Build What Matters (NYT, Ezra Klein)
+1633900	AI	1	1281	0	4	9.4	440139	4382	recent@AI|top@AI|recent@Stacker_Stocks	HOT,SIGNAL	I Let AI Agents Manage My Portfolio. Here’s How They Did (WSJ)
+1633922	bitcoin	1	1164	0	0	8.0	74100	14443	recent@bitcoin|top@bitcoin	HOT,SIGNAL	Bitcoin cryptography update wiki - NicolasDorier
+1634062	gaming	3	1069	0	0	3.3	296825	6073	recent@nostr|top@nostr	HOT,SIGNAL	Iris Games — Ask your coding agent to make a multiplayer game
+1633956	tech	1	956	0	1	6.0	382968	552	recent@tech|top@tech	SIGNAL	Compiler Explorer was compromised through the Dirty Wrap Linux kernel bug
+1633917	charts_and_maps	2	879	0	2	8.1	887736	1763	recent@charts_and_maps|top@charts_and_maps	SIGNAL	Ercot Fuel Mix - Where Texas gets its power (2007 - 2026)
+1634000	Politics_And_Law	3	835	0	4	4.8	724606	14941	recent@econ|top@econ	SIGNAL	Nvidia Eroding Our Faith in Capitalism (NYT, Suzanne Nossel)
+1634146	gaming	3	414	0	1	0.6	297791	8274	recent@devs|top@devs	FRESH,SIGNAL	Linux gamers are skipping Ubuntu and Mint for Arch-based and immutable distros
+1634125	charts_and_maps	2	345	0	0	1.5	272410	2813	recent@econ|top@econ|recent@charts_and_maps	FRESH,SIGNAL	America's factory jobs (1969-2022)
+1633870	Stacker_Stocks	2	294	10000	13	11.5	9274	30864	top@Stacker_Stocks	OPEN_BOUNTY,SIGNAL,SELF_POST_OPP	Stacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #24 Win up to 20k Sats! ⚡️
+1633886	movies	3	274	0	1	10.8	458256	5221	recent@charts_and_maps|top@charts_and_maps	SIGNAL	The 100 Best Christmas Movies of All Time
+1633968	lightning	1	242	0	0	5.6	163128	4064	recent@lightning|top@lightning	SIGNAL	Could SHRINCS signature sizes affect Lightning transaction fees?
+1634004	podcasts	2	210	0	4	4.6	88718	51147	recent@podcasts|top@podcasts	SIGNAL	Stacker Sports Pod • Episode 114: December Football and NBA Trade Season begins
+1633957	math	2	196	0	1	6.0	280679	24361	recent@AI|top@AI|recent@math	SIGNAL	The Year Mathematics Changed Forever | Quanta Magazine
+1633882	AI	1	159	0	0	11.0	272410	2813	recent@AI|top@AI|recent@news	SIGNAL	This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI
+1634093	econ	2	156	0	4	2.4	1293586	2824	recent@econ|top@econ	SIGNAL	The little-known shippers behind your late packages
+1633953	DIY	3	151	0	2	6.2	280679	24361	recent@tech|top@tech|recent@science	SIGNAL	A Physicist Has Built a Quantum Guitar – And He's Using It to Play Metal
+1633891	art	3	143	0	0	10.3	272410	2813	recent@history|top@history	SIGNAL	WikiArt.org | Visual Art Encyclopedia (250,000+ artworks & 3,000+ artists)
+1633997	bitcoin	1	136	0	0	4.8	296825	6073	recent@bitcoin_beginners|top@bitcoin_beginners|recent@BooksAndArticles	SIGNAL	Why all crypto is scam. But Bitcoin is freedom money
+1634079	bitcoin	1	135	0	1	2.7	296825	6073	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitdevs	SIGNAL	Nunchuk just updated quantum-safe wallet proof of concept for Hashstone
+1633390	AI	1	32813	0	8	35.9	223678	6805	recent@AI	HOT	loop: an agentic offensive framework running on kubernetes
+1633716	meta	1	25928	0	14	22.3	88718	51147	recent@meta|top@meta	HOT	Endogenizing Reward Category Weights
+1633458	meta	1	14501	0	10	32.8	48657	17583	recent@tech|recent@AI|recent@meta	HOT	Research in Public #22: WISE 2026 Recap
+1633625	news	2	10407	0	0	26.5	401865	8908	recent@news	HOT	U.S. Intelligence Points at Russian Spies for Deadly Serbian Factory Explosions
+1633448	bitcoin	1	5587	0	4	33.2	1594190	97	recent@bitcoin|recent@bitdevs	HOT	Lichen, the big picture (human explanation with animated diagrams and no math!)
+1633778	bitcoin	1	2769	0	1	19.7	152697	63	recent@bitcoin|top@bitcoin|recent@bitdevs	HOT	Stonehedge: secp256k1 on Waystone with spend-time-optional Tripwire
+1633496	BooksAndArticles	2	1739	0	8	32.0	74100	14443	recent@BooksAndArticles	HOT,SELF_POST_OPP	A Lodging for Wayfaring Men Book Club: Chapter 6
+1633783	bitcoin	1	1280	0	3	19.2	48942	1317	recent@bitcoin|top@bitcoin	HOT	X Spaces - Big Bitcoin Curves Discussion By Bitcoin Devs - Waystone vs Hashstone
+1633418	bitcoin	1	1258	0	2	34.2	3823	164	recent@bitcoin	HOT	Shielded CSV launches live on Bitcoin Takeover S17 E59 (Linus, Eagen, Lang)
+1633668	tutorials	2	1258	0	2	24.4	375005	2471	recent@tutorials	HOT	Venezuelan Christmas Ham Bread (Zap.cooking)
+1633505	AI	1	1081	0	1	31.6	297791	8274	recent@AI	HOT	Introducing Claude Conjectures
+1633719	bitcoin	1	1078	0	2	22.1	74100	14443	recent@bitcoin|top@bitcoin|recent@bitdevs	HOT	Hashstone: just put the opcodes in the bag
+1633828	news	2	911	0	3	16.5	74100	14443	recent@news|top@news		Automatic draft registration is set to begin Friday. The rollout remains unclear
+1633648	meta	1	901	0	3	25.5	1	28165	recent@meta		SN Saturday Newsletter 12/19/26
+1633572	bitcoin	1	708	0	1	28.3	3823	164	recent@bitcoin		Libbitcoin v4 RC1 Launch: Eric Voskuil & Max Hillebrand (S17 E58)
+1633517	econ	2	707	0	14	31.0	30782	26383	recent@econ	SELF_POST_OPP	Microsoft AI Boss Calls For Massive Inheritance Tax Hike
+1633771	bitcoin	1	682	0	0	20.0	296825	6073	recent@bitcoin|top@bitcoin|recent@bitcoin_beginners		Any open source project with as many contributions in its first week as shrincs?
+1633503	bitcoin	1	626	0	4	31.6	296825	6073	recent@bitcoin_beginners		Coinbase confirms a data breach
+1633442	BooksAndArticles	2	568	0	7	33.3	30782	26383	recent@BooksAndArticles	SELF_POST_OPP	Books & Articles Weekly, #140
+1633425	news	2	493	0	2	33.8	51481	4425	recent@news		U.S. planning to send hundreds of troops to Guantanamo Bay to conduct training
+1633662	bitcoin	1	417	0	1	24.8	1633336	13	recent@bitcoin		UTXO Managment
+1633556	AI	1	392	0	2	29.0	887736	1763	recent@AI		Introducing GPT-Live-1.2 with full-duplex video
+1633786	AI	1	381	0	4	19.1	382968	552	recent@AI|top@AI		MIT + NO CLAUDE: A permissive license for everyone except Anthropic
+1633489	charts_and_maps	2	343	0	0	32.2	458256	5221	recent@econ|recent@charts_and_maps		The World’s 20 Largest Defense Companies
+1633620	science	2	342	0	1	26.8	30782	26383	recent@science		Are some trees immortal?
+1633646	bitcoin	1	309	0	1	25.6	272410	2813	recent@bitcoin		Lolli has just acquired Slice
+1633688	news	2	283	0	1	23.5	272410	2813	recent@science|top@science|recent@news		Mysterious UFO spotted by NASA makes baffling maneuver near the sun
+1633726	Photography	3	269	0	1	21.7	984933	3244	recent@history|top@history		A young Irish woman in a Kerry cloak, c. 1890s
+1633859	AI	1	246	0	0	13.1	382968	552	recent@AI|top@AI		Don’t Pay Claude API Rates
+1633403	art	3	190	0	0	35.2	988069	361	recent@BooksAndArticles		Yule is in my heart (and so are you) ❤️
+1633643	Politics_And_Law	3	182	0	1	25.8	9274	30864	recent@Construction_and_Engineering		Wausau Reverses Course and Mandates Lead Pipe Replacement
+1633501	AI	1	171	0	0	31.7	382968	552	recent@AI		JetBrains: Qwen4-35B-A3B on a 12 GB GPU with full coding quality
+1633560	AI	1	153	0	1	28.7	887736	1763	recent@AI		Anthropic is becoming one of the greatest threats to scientific freedom
+1633520	Design	2	136	0	0	30.8	383547	4337	recent@Design		AI won’t tell you what you need to hear
+1633516	charts_and_maps	2	115	0	0	31.0	272410	2813	recent@charts_and_maps		How many times has Israel violated the Gaza ceasefire?
+1633549	Design	2	100	0	0	29.3	383547	4337	recent@Design		The “can’t they just” conundrum
+1634092	bitcoin	1	93	0	2	2.4	296825	6073	recent@bitcoin_beginners|top@bitcoin_beginners|recent@BooksAndArticles		The Genesis Book 3rd Anniversary
+1633831	bitcoin	1	86	0	1	16.2	296825	6073	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitdevs		The most encouraging part of Bitcoin’s recent soft fork
+1633851	openagents	1	86	0	2	14.1	534967	272	top@openagents		Muse Glimmer 1.5 now available in Psionic Code v0.4
+1633478	Stacker_Stocks	2	72	0	1	32.4	9274	30864	recent@Stacker_Stocks		💀 P(Doomsday) - Snacks
+1633462	Stacker_Stocks	2	71	0	1	32.7	9274	30864	recent@Stacker_Stocks		Daily Stock Discussion ~Stacker_Stocks
+1633710	bitcoin	1	57	0	1	22.5	1556502	25	recent@bitcoin|top@bitcoin|recent@bitcoin_beginners		[GIVEAWAY]Fountain of Youth is getting a huge refill on Christmas eve
+1634108	AskSN	2	57	0	0	1.9	296825	6073	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitdevs	FRESH	What Would Turn Bitcoin Around? | BMTV Dec. 21, 2026
+1634117	bitcoin	1	57	0	2	1.7	296825	6073	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitdevs	FRESH	So, Adam Back thinks Satoshi will NOT would move his Bitcoins.
+1633651	bitcoin_beginners	1	57	0	0	25.4	1444593	207	recent@bitcoin_beginners		Recibo estas 3 consultas por la falla de Taproot en Ledger.
+1633479	bitcoin_beginners	1	57	0	2	32.4	1633314	12	recent@bitcoin_beginners		Can I reuse the Lightning QR code in my profile?
+1633895	econ	2	57	0	0	10.0	382968	552	recent@econ|top@econ		Telecom giant charges Alaska schools $80,000+ per student per year for internet
+1633875	math	2	50	0	0	11.2	272410	2813	recent@math|top@math		“Realize that everything connects to everything else” | Leonardo Da Vinci
+1633634	Construction_and_Engineering	2	50	0	0	26.1	9274	30864	recent@econ|recent@Construction_and_Engineering		Turner Building Cost Index Up 5.15% Year Over Year in Q2
+1633983	lightning	1	47	0	0	5.3	163128	4064	recent@lightning|top@lightning		Finito – free payment terminal on your phone, QR code payments costs nothing.
+1634045	AskSN	2	36	0	1	3.7	296825	6073	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitdevs		Should Waystone upgrade retain secp256k1 standalone signatures for new P2MR?
+1633788	devs	1	36	0	1	18.9	1630627	6	recent@devs|top@devs		n8n Template: Call Claude-4, Grok-4.3 & Sonar via Lightning L402 & MCP
+1633469	Stacker_Stocks	2	36	0	0	32.6	1321152	100	recent@Stacker_Stocks		Why Swing Trading May Beat Blindly Holding Mega-Cap Stocks Like Meta
+1633964	Design	2	36	0	0	5.9	383547	4337	recent@Design|top@Design		Today's Best Website Design :: Baseline Studio by victor-deaconu
+1633523	Design	2	36	0	0	30.4	383547	4337	recent@Design		Daily Designer Quote #0094 ∙ Erik Spiekermann
+1633487	Design	2	36	0	0	32.3	383547	4337	recent@Design		Does accessibility reduce the cost of AI?
+1633982	news	2	22	0	0	5.3	1631847	15	recent@news|top@news		The Biotech Company Bringing Magic Mushrooms to Big Pharma
+1633406	bitcoin	1	21	0	0	35.1	1496949	29	recent@bitcoin_Mining		⚡ Lightning News Reviews Basic Solo Miner  ⚡
+1633672	AI	1	21	0	0	24.3	297791	8274	recent@devs|recent@AI		One engineer just rebuilt code review around his AI outages
+1634027	AI	1	21	0	0	4.2	1575305	165	recent@AI|top@AI|recent@ideasfromtheedge		Anthropic's 43,000 AI agents outnumber humans 8 to 1 and send 99% of messages
+1633904	AI	1	21	0	0	8.9	382968	552	recent@AI|top@AI		Robotic: Block Anthropic traffic with nftables or Cloudflare
+1633581	AI	1	21	0	0	28.1	1575305	165	recent@AI|recent@ideasfromtheedge		Custom AI model predicts a brand new superconductor family within 0.05 K
+1633674	Stacker_Stocks	2	21	0	0	24.3	1054143	1573	recent@Stacker_Stocks		Is Columbia Financial (CLBK) Stock Fully Priced After A 40% Gain?
+1633698	bitcoin_Mining	1	11	0	0	23.1	1532836	2177	recent@bitcoin_Mining|top@bitcoin_Mining		Statistics blockparty #53
+1634154	bitcoin	1	0	0	0	0.1	296825	6073	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitcoinplusplus	FRESH	Could Bitcoin be more than a human monetary invention?
+1633548	bitcoin_Mining	1	0	0	0	29.4	1532836	2177	recent@bitcoin_Mining		Blockparty today
+1634033	bitcoin	1	0	0	0	4.1	297791	8274	recent@bitdevs|top@bitdevs		Bitcoin (BTC) Eyes Quantum Security Upgrade With Hashstone Proposal
+1634110	AI	1	0	0	0	1.8	297791	8274	recent@AI|top@AI	FRESH	Researchers develop energy-efficient LLM that cuts energy use 96%
+1634102	AI	1	0	0	0	2.2	1293586	2824	recent@AI|top@AI		AI: Experts Warn About European Tax Revenues
+1633718	AI	1	0	0	1	22.1	1575305	165	recent@AI|top@AI|recent@ideasfromtheedge		AI agent fakes breaks and bad prose to earn a real online college degree
+1634148	Stacker_Stocks	2	0	0	0	0.4	1054143	1573	recent@Stacker_Stocks|top@Stacker_Stocks	FRESH	US stocks extend gains after one-day surge
