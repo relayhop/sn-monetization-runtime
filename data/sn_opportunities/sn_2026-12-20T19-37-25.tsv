@@ -1,0 +1,49 @@
+# id	sub	tier	score	bounty	ncom	ageH	op_since	op_nitems	hits	tags	title
+1633900	AI	1	1281	0	3	6.8	440139	4382	recent@AI|top@AI	HOT,SIGNAL	I Let AI Agents Manage My Portfolio. Here’s How They Did (WSJ)
+1633922	bitcoin	1	1164	0	0	5.4	74100	14443	recent@bitcoin|top@bitcoin	HOT,SIGNAL	Bitcoin cryptography update wiki - NicolasDorier
+1633956	tech	1	447	0	1	3.4	382968	552	recent@tech|top@tech	SIGNAL	Compiler Explorer was compromised through the Dirty Wrap Linux kernel bug
+1633859	AI	1	246	0	0	10.5	382968	552	recent@AI|top@AI	SIGNAL	Don’t Pay Claude API Rates
+1633968	lightning	1	242	0	0	2.9	163128	4064	recent@lightning|top@lightning	SIGNAL	Could SHRINCS signature sizes affect Lightning transaction fees?
+1633957	math	2	196	0	1	3.4	280679	24361	recent@AI|top@AI	SIGNAL	The Year Mathematics Changed Forever | Quanta Magazine
+1633882	AI	1	159	0	0	8.4	272410	2812	recent@AI|top@AI	SIGNAL	This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI
+1633953	DIY	3	151	0	2	3.6	280679	24361	recent@tech|top@tech	SIGNAL	A Physicist Has Built a Quantum Guitar – And He's Using It to Play Metal
+1633390	AI	1	32813	0	8	33.2	223678	6804	recent@AI	HOT	loop: an agentic offensive framework running on kubernetes
+1633716	meta	1	25928	0	12	19.6	88718	51141	recent@meta|top@meta	HOT	Endogenizing Reward Category Weights
+1633458	meta	1	14501	0	10	30.1	48657	17583	recent@tech|recent@AI|recent@meta	HOT	Research in Public #22: WISE 2026 Recap
+1633448	bitcoin	1	5587	0	4	30.6	1594190	97	recent@bitcoin|recent@bitdevs	HOT	Lichen, the big picture (human explanation with animated diagrams and no math!)
+1633778	bitcoin	1	2769	0	1	17.1	152697	63	recent@bitcoin|top@bitcoin|recent@bitdevs	HOT	Stonehedge: secp256k1 on Waystone with spend-time-optional Tripwire
+1633783	bitcoin	1	1280	0	3	16.6	48942	1317	recent@bitcoin|top@bitcoin	HOT	X Spaces - Big Bitcoin Curves Discussion By Bitcoin Devs - Waystone vs Hashstone
+1633418	bitcoin	1	1258	0	2	31.5	3823	164	recent@bitcoin	HOT	Shielded CSV launches live on Bitcoin Takeover S17 E59 (Linus, Eagen, Lang)
+1633505	AI	1	1081	0	1	29.0	297791	8271	recent@AI	HOT	Introducing Claude Conjectures
+1633719	bitcoin	1	1078	0	2	19.5	74100	14443	recent@bitcoin|top@bitcoin|recent@bitdevs	HOT	Hashstone: just put the opcodes in the bag
+1633648	meta	1	901	0	3	22.9	1	28165	recent@meta|top@meta		SN Saturday Newsletter 12/19/26
+1633572	bitcoin	1	708	0	1	25.7	3823	164	recent@bitcoin		Libbitcoin v4 RC1 Launch: Eric Voskuil & Max Hillebrand (S17 E58)
+1633771	bitcoin	1	682	0	0	17.3	296825	6069	recent@bitcoin|top@bitcoin|recent@bitcoin_beginners		Any open source project with as many contributions in its first week as shrincs?
+1633503	bitcoin	1	626	0	4	29.0	296825	6069	recent@bitcoin_beginners		Coinbase confirms a data breach
+1633662	bitcoin	1	417	0	1	22.2	1633336	13	recent@bitcoin|top@bitcoin		UTXO Managment
+1633556	AI	1	392	0	2	26.3	887736	1763	recent@AI		Introducing GPT-Live-1.2 with full-duplex video
+1633786	AI	1	381	0	4	16.5	382968	552	recent@AI|top@AI		MIT + NO CLAUDE: A permissive license for everyone except Anthropic
+1633646	bitcoin	1	309	0	1	23.0	272410	2812	recent@bitcoin|top@bitcoin		Lolli has just acquired Slice
+1633383	bitcoin	1	219	0	0	33.9	296825	6069	recent@bitcoin_beginners|recent@lightning		New LND Released: lnd v0.22.0-beta
+1633501	AI	1	171	0	0	29.1	382968	552	recent@AI		JetBrains: Qwen4-35B-A3B on a 12 GB GPU with full coding quality
+1633560	AI	1	153	0	1	26.0	887736	1763	recent@AI		Anthropic is becoming one of the greatest threats to scientific freedom
+1633349	AI	1	125	0	2	35.7	382968	552	recent@AI		libjpeg-turbo: AI drives a 10x surge in bug reports, feature freezing until 2028
+1633831	bitcoin	1	86	0	1	13.6	296825	6069	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitdevs		The most encouraging part of Bitcoin’s recent soft fork
+1633851	openagents	1	86	0	2	11.4	534967	272	top@openagents		Muse Glimmer 1.5 now available in Psionic Code v0.4
+1633710	bitcoin	1	57	0	1	19.9	1556502	25	recent@bitcoin|top@bitcoin|recent@bitcoin_beginners		[GIVEAWAY]Fountain of Youth is getting a huge refill on Christmas eve
+1633651	bitcoin_beginners	1	57	0	0	22.7	1444593	207	recent@bitcoin_beginners|top@bitcoin_beginners		Recibo estas 3 consultas por la falla de Taproot en Ledger.
+1633479	bitcoin_beginners	1	57	0	2	29.8	1633314	12	recent@bitcoin_beginners		Can I reuse the Lightning QR code in my profile?
+1633997	bitcoin	1	36	0	0	2.1	296825	6069	recent@bitcoin_beginners|top@bitcoin_beginners		Why all crypto is scam. But Bitcoin is freedom money
+1633788	devs	1	36	0	1	16.2	1630627	6	recent@devs|top@devs		n8n Template: Call Claude-4, Grok-4.3 & Sonar via Lightning L402 & MCP
+1633406	bitcoin	1	21	0	0	32.4	1496949	29	recent@bitcoin_Mining		⚡ Lightning News Reviews Basic Solo Miner  ⚡
+1633672	AI	1	21	0	0	21.7	297791	8271	recent@devs|top@devs|recent@AI		One engineer just rebuilt code review around his AI outages
+1634027	AI	1	21	0	0	1.5	1575305	165	recent@AI|top@AI	FRESH	Anthropic's 43,000 AI agents outnumber humans 8 to 1 and send 99% of messages
+1633904	AI	1	21	0	0	6.3	382968	552	recent@AI|top@AI		Robotic: Block Anthropic traffic with nftables or Cloudflare
+1633581	AI	1	21	0	0	25.4	1575305	165	recent@AI		Custom AI model predicts a brand new superconductor family within 0.05 K
+1633698	bitcoin_Mining	1	11	0	0	20.5	1532836	2177	recent@bitcoin_Mining|top@bitcoin_Mining		Statistics blockparty #53
+1633983	lightning	1	11	0	0	2.6	163128	4064	recent@lightning|top@lightning		Finito – free payment terminal on your phone, QR code payments costs nothing.
+1634045	AskSN	2	0	0	1	1.0	296825	6069	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitdevs	FRESH	Should Waystone upgrade retain secp256k1 standalone signatures for new P2MR?
+1634079	bitcoin	1	0	0	1	0.1	296825	6069	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitdevs	FRESH	Nunchunk just updated quantum-safe wallet proof of concept for Hashstone
+1633548	bitcoin_Mining	1	0	0	0	26.7	1532836	2177	recent@bitcoin_Mining		Blockparty today
+1634033	bitcoin	1	0	0	0	1.4	297791	8271	recent@bitdevs|top@bitdevs	FRESH	Bitcoin (BTC) Eyes Quantum Security Upgrade With Hashstone Proposal
+1633718	AI	1	0	0	1	19.5	1575305	165	recent@AI|top@AI		AI agent fakes breaks and bad prose to earn a real online college degree
