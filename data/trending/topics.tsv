@@ -1,42 +1,42 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2026-12-20T09:56:26.484Z; n=40
-waystone	sn:bitcoin	6.54	yes	
-claude	hn	6.17	yes	
-hashstone	sn:bitcoin	6.12	yes	
-tell	hn	6	no	RISING
+# generated 2026-12-20T15:35:22.325Z; n=40
+show	hn	9.52	no	RISING
+waystone	sn:bitcoin	6.55	yes	
+hashstone	sn:bitcoin	6.14	yes	
+anthropic	hn,sn:AI	6.01	yes	
+claude	hn,sn:AI	5.53	yes	
 endogenizing reward category weights	sn:meta	4.41	yes	
-research	sn:meta	4.16	yes	
-public	sn:meta	4.16	yes	
-wise	sn:meta	4.16	yes	
-recap	sn:meta	4.16	yes	
-lichen	sn:bitcoin	3.75	yes	
+what	hn	3.83	yes	
 stonehedge	sn:bitcoin	3.44	yes	
 spend-time	sn:bitcoin	3.44	yes	
 tripwire	sn:bitcoin	3.44	yes	
-anthropic	hn	3.39	yes	
-license	hn	3.28	no	RISING
-mitnc	hn	3.28	no	RISING
-lodging	sn:BooksAndArticles	3.24	no	RISING
-wayfaring men book club	sn:BooksAndArticles	3.24	no	RISING
-chapter	sn:BooksAndArticles	3.24	no	RISING
-opus	hn	3.17	no	RISING
-biology-adjacent	hn	3.17	no	RISING
-show	hn	3.11	no	RISING
+tell	hn	3.22	no	RISING
+opus	hn	3.22	no	RISING
+biology-adjacent	hn	3.22	no	RISING
 spaces	sn:bitcoin	3.11	yes	
 big bitcoin curves discussion by bitcoin devs	sn:bitcoin	3.11	yes	
 venezuelan christmas ham bread	sn:tutorials	3.1	no	RISING
-shielded	sn:bitcoin	3.1	yes	
-bitcoin takeover	sn:bitcoin	3.1	yes	
-linus	sn:bitcoin	3.1	yes	
-eagen	sn:bitcoin	3.1	yes	
-lang	sn:bitcoin	3.1	yes	
-introducing claude conjectures	sn:AI	3.03	yes	
 saturday newsletter	sn:meta	2.94	yes	
-microsoft	sn:econ	2.85	no	RISING
-boss calls for massive inheritance tax hike	sn:econ	2.85	no	RISING
+agents manage my portfolio	sn:AI	2.89	yes	
+here	sn:AI	2.89	yes	
+how they did	sn:AI	2.89	yes	
 libbitcoin	sn:bitcoin	2.85	yes	
 launch	sn:bitcoin	2.85	yes	
 eric voskuil	sn:bitcoin	2.85	yes	
 max hillebrand	sn:bitcoin	2.85	yes	
 saturday	sn:Stacker_Sports	2.84	no	RISING
 discussion thread	sn:Stacker_Sports	2.84	no	RISING
+bills	sn:Stacker_Sports	2.84	no	RISING
+bears	sn:Stacker_Sports	2.84	no	RISING
+my three takeaways	sn:Stacker_Sports	2.84	no	RISING
+scared	sn:Stacker_Sports	2.82	no	RISING
+grayruby	sn:Stacker_Sports	2.82	no	RISING
+block anthropic	hn	2.8	yes	
+daily putt	sn:gaming	2.76	no	RISING
+play	sn:gaming	2.76	no	RISING
+putt	sn:gaming	2.76	no	RISING
+score	sn:gaming	2.76	no	RISING
+automatic	sn:news	2.75	no	RISING
+friday	sn:news	2.75	no	RISING
+sunday	sn:Photography	2.75	no	RISING
+share	sn:Photography	2.75	no	RISING
