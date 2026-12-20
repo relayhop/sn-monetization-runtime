@@ -1,0 +1,40 @@
+# id	sub	tier	score	bounty	ncom	ageH	op_since	op_nitems	hits	tags	title
+1633716	meta	1	25896	0	4	10.3	88718	51125	recent@meta|top@meta	HOT,SIGNAL	Endogenizing Reward Category Weights
+1633778	bitcoin	1	2737	0	1	7.8	152697	63	recent@bitcoin|top@bitcoin|recent@bitdevs	HOT,SIGNAL	Stonehedge: secp256k1 on Waystone with spend-time-optional Tripwire
+1633783	bitcoin	1	1280	0	3	7.3	48942	1317	recent@bitcoin|top@bitcoin	HOT,SIGNAL	X Spaces - Big Bitcoin Curves Discussion By Bitcoin Devs - Waystone vs Hashstone
+1633719	bitcoin	1	1028	0	2	10.2	74100	14439	recent@bitcoin|top@bitcoin|recent@bitdevs	HOT,SIGNAL	Hashstone: just put the opcodes in the bag
+1633771	bitcoin	1	661	0	0	8.0	296825	6063	recent@bitcoin|top@bitcoin|recent@bitcoin_beginners	SIGNAL	Any open source project with as many contributions in its first week as shrincs?
+1633786	AI	1	350	0	1	7.2	382968	548	recent@AI|top@AI	SIGNAL	MIT + NO CLAUDE: A permissive license for everyone except Anthropic
+1633859	AI	1	125	0	0	1.2	382968	548	recent@AI|top@AI	FRESH,SIGNAL	Don’t Pay Claude API Rates
+1633390	AI	1	32813	0	8	23.9	223678	6803	recent@AI|top@AI	HOT	loop: an agentic offensive framework running on kubernetes
+1633458	meta	1	14480	0	10	20.8	48657	17579	recent@tech|top@tech|recent@AI	HOT	Research in Public #22: WISE 2026 Recap
+1633448	bitcoin	1	5587	0	4	21.3	1594190	97	recent@bitcoin|top@bitcoin|recent@bitdevs	HOT	Lichen, the big picture (human explanation with animated diagrams and no math!)
+1633418	bitcoin	1	1258	0	2	22.3	3823	164	recent@bitcoin|top@bitcoin	HOT	Shielded CSV launches live on Bitcoin Takeover S17 E59 (Linus, Eagen, Lang)
+1633505	AI	1	1081	0	1	19.7	297791	8270	recent@AI|top@AI	HOT	Introducing Claude Conjectures
+1633648	meta	1	869	0	2	13.6	1	28165	recent@meta|top@meta		SN Saturday Newsletter 12/19/26
+1633572	bitcoin	1	708	0	1	16.4	3823	164	recent@bitcoin|top@bitcoin		Libbitcoin v4 RC1 Launch: Eric Voskuil & Max Hillebrand (S17 E58)
+1633503	bitcoin	1	626	0	4	19.7	296825	6063	recent@bitcoin_beginners|top@bitcoin_beginners		Coinbase confirms a data breach
+1633662	bitcoin	1	417	0	1	12.9	1633336	13	recent@bitcoin|top@bitcoin		UTXO Managment
+1633556	AI	1	392	0	2	17.0	887736	1760	recent@AI|top@AI		Introducing GPT-Live-1.2 with full-duplex video
+1633302	tech	1	331	0	0	31.4	382968	548	recent@tech		CockroachDB Moves to Private Source Code Development
+1633646	bitcoin	1	309	0	1	13.7	272410	2806	recent@bitcoin|top@bitcoin		Lolli has just acquired Slice
+1633383	bitcoin	1	219	0	0	24.6	296825	6063	recent@bitcoin_beginners|recent@lightning		New LND Released: lnd v0.22.0-beta
+1633501	AI	1	171	0	0	19.8	382968	548	recent@AI|top@AI		JetBrains: Qwen4-35B-A3B on a 12 GB GPU with full coding quality
+1633560	AI	1	153	0	1	16.7	887736	1760	recent@AI|top@AI		Anthropic is becoming one of the greatest threats to scientific freedom
+1633349	AI	1	125	0	2	26.4	382968	548	recent@AI		libjpeg-turbo: AI drives a 10x surge in bug reports, feature freezing until 2028
+1633274	AI	1	99	0	0	34.2	1575305	164	recent@AI		OpenAI's GPT-6 Cyber drives a live NGINX heap exploit in 100% of trials
+1633281	bitcoin_Mining	1	67	0	0	33.9	1532836	2175	recent@bitcoin_Mining		The Block Party is tomorrow...
+1633242	openagents	1	67	0	2	35.6	534967	272	recent@openagents		Episode 309: Psionic Code, Free Helium Edition
+1633651	bitcoin_beginners	1	57	0	0	13.4	1444593	206	recent@bitcoin_beginners|top@bitcoin_beginners		Recibo estas 3 consultas por la falla de Taproot en Ledger.
+1633479	bitcoin_beginners	1	57	0	2	20.5	1633314	12	recent@bitcoin_beginners|top@bitcoin_beginners		Can I reuse the Lightning QR code in my profile?
+1633831	bitcoin	1	50	0	1	4.3	296825	6063	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitdevs		The most encouraging part of Bitcoin’s recent soft fork
+1633710	bitcoin	1	36	0	1	10.6	1556502	25	recent@bitcoin|top@bitcoin|recent@bitcoin_beginners		[GIVEAWAY]Fountain of Youth is getting a huge refill on Christmas eve
+1633316	math	2	36	0	0	30.4	296825	6063	recent@bitcoin_beginners|recent@bitdevs		Where Bitcoin’s Post-Quantum, Post-AI Upgrade Stands
+1633788	devs	1	36	0	1	6.9	1630627	6	recent@devs|top@devs		n8n Template: Call Claude-4, Grok-4.3 & Sonar via Lightning L402 & MCP
+1633406	bitcoin	1	21	0	0	23.1	1496949	29	recent@bitcoin_Mining|top@bitcoin_Mining		⚡ Lightning News Reviews Basic Solo Miner  ⚡
+1633672	AI	1	21	0	0	12.4	297791	8270	recent@devs|top@devs|recent@AI		One engineer just rebuilt code review around his AI outages
+1633581	AI	1	21	0	0	16.1	1575305	164	recent@AI|top@AI		Custom AI model predicts a brand new superconductor family within 0.05 K
+1633851	openagents	1	21	0	1	2.1	534967	272	recent@openagents|top@openagents		Muse Glimmer 1.5 now available in Psionic Code v0.4
+1633698	bitcoin_Mining	1	0	0	0	11.2	1532836	2175	recent@bitcoin_Mining|top@bitcoin_Mining		Statistics blockparty #53
+1633548	bitcoin_Mining	1	0	0	0	17.5	1532836	2175	recent@bitcoin_Mining|top@bitcoin_Mining		Blockparty today
+1633718	AI	1	0	0	1	10.2	1575305	164	recent@AI|top@AI		AI agent fakes breaks and bad prose to earn a real online college degree
