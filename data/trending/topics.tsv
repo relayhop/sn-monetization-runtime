@@ -1,20 +1,29 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2026-12-20T00:30:52.662Z; n=40
-tell	hn	5.55	no	RISING
+# generated 2026-12-20T09:56:26.484Z; n=40
+waystone	sn:bitcoin	6.54	yes	
+claude	hn	6.17	yes	
+hashstone	sn:bitcoin	6.12	yes	
+tell	hn	6	no	RISING
+endogenizing reward category weights	sn:meta	4.41	yes	
 research	sn:meta	4.16	yes	
 public	sn:meta	4.16	yes	
 wise	sn:meta	4.16	yes	
 recap	sn:meta	4.16	yes	
-linux	hn	4.1	yes	
 lichen	sn:bitcoin	3.75	yes	
-endogenizing reward category weights	sn:meta	3.3	yes	
-anthropic	hn	3.28	yes	
+stonehedge	sn:bitcoin	3.44	yes	
+spend-time	sn:bitcoin	3.44	yes	
+tripwire	sn:bitcoin	3.44	yes	
+anthropic	hn	3.39	yes	
+license	hn	3.28	no	RISING
+mitnc	hn	3.28	no	RISING
 lodging	sn:BooksAndArticles	3.24	no	RISING
 wayfaring men book club	sn:BooksAndArticles	3.24	no	RISING
 chapter	sn:BooksAndArticles	3.24	no	RISING
-claude	hn	3.21	no	RISING
-license	hn	3.21	no	RISING
-mitnc	hn	3.21	no	RISING
+opus	hn	3.17	no	RISING
+biology-adjacent	hn	3.17	no	RISING
+show	hn	3.11	no	RISING
+spaces	sn:bitcoin	3.11	yes	
+big bitcoin curves discussion by bitcoin devs	sn:bitcoin	3.11	yes	
 venezuelan christmas ham bread	sn:tutorials	3.1	no	RISING
 shielded	sn:bitcoin	3.1	yes	
 bitcoin takeover	sn:bitcoin	3.1	yes	
@@ -22,21 +31,12 @@ linus	sn:bitcoin	3.1	yes
 eagen	sn:bitcoin	3.1	yes	
 lang	sn:bitcoin	3.1	yes	
 introducing claude conjectures	sn:AI	3.03	yes	
-hashstone	sn:bitcoin	3.01	yes	
-opus	hn	3	no	RISING
-biology-adjacent	hn	3	no	RISING
-daily putt	sn:gaming	2.9	no	RISING
-play	sn:gaming	2.9	no	RISING
-putt	sn:gaming	2.9	no	RISING
-score	sn:gaming	2.9	no	RISING
-saturday newsletter	sn:meta	2.89	yes	
+saturday newsletter	sn:meta	2.94	yes	
+microsoft	sn:econ	2.85	no	RISING
+boss calls for massive inheritance tax hike	sn:econ	2.85	no	RISING
 libbitcoin	sn:bitcoin	2.85	yes	
 launch	sn:bitcoin	2.85	yes	
 eric voskuil	sn:bitcoin	2.85	yes	
 max hillebrand	sn:bitcoin	2.85	yes	
-microsoft	sn:econ	2.84	no	RISING
-boss calls for massive inheritance tax hike	sn:econ	2.84	no	RISING
-stacker sports prepod	sn:Stacker_Sports	2.84	no	RISING
-episode	sn:Stacker_Sports	2.84	yes	
-coinbase	sn:bitcoin	2.8	no	RISING
-daily discussion thread	sn:Music	2.72	no	RISING
+saturday	sn:Stacker_Sports	2.84	no	RISING
+discussion thread	sn:Stacker_Sports	2.84	no	RISING
