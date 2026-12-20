@@ -1,42 +1,42 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2026-12-20T15:35:22.325Z; n=40
-show	hn	9.52	no	RISING
+# generated 2026-12-20T19:49:00.007Z; n=40
+show	hn	8.91	no	RISING
 waystone	sn:bitcoin	6.55	yes	
 hashstone	sn:bitcoin	6.14	yes	
-anthropic	hn,sn:AI	6.01	yes	
-claude	hn,sn:AI	5.53	yes	
+sunday	sn:Photography,sn:Stacker_Sports	5.68	no	RISING
+discussion thread	sn:Stacker_Sports	5.62	no	RISING
 endogenizing reward category weights	sn:meta	4.41	yes	
-what	hn	3.83	yes	
+what	hn	3.63	yes	
+is both smart	sn:BooksAndArticles	3.54	no	RISING
+stupid	sn:BooksAndArticles	3.54	no	RISING
+it won	sn:BooksAndArticles	3.54	no	RISING
+build what matters	sn:BooksAndArticles	3.54	no	RISING
+ezra klein	sn:BooksAndArticles	3.54	no	RISING
 stonehedge	sn:bitcoin	3.44	yes	
 spend-time	sn:bitcoin	3.44	yes	
 tripwire	sn:bitcoin	3.44	yes	
-tell	hn	3.22	no	RISING
-opus	hn	3.22	no	RISING
-biology-adjacent	hn	3.22	no	RISING
+open	hn	3.42	yes	
+tell	hn	3.25	no	RISING
+opus	hn	3.25	no	RISING
+biology-adjacent	hn	3.25	no	RISING
 spaces	sn:bitcoin	3.11	yes	
 big bitcoin curves discussion by bitcoin devs	sn:bitcoin	3.11	yes	
+agents manage my portfolio	sn:AI	3.11	yes	
+here	sn:AI	3.11	yes	
+how they did	sn:AI	3.11	yes	
 venezuelan christmas ham bread	sn:tutorials	3.1	no	RISING
-saturday newsletter	sn:meta	2.94	yes	
-agents manage my portfolio	sn:AI	2.89	yes	
-here	sn:AI	2.89	yes	
-how they did	sn:AI	2.89	yes	
-libbitcoin	sn:bitcoin	2.85	yes	
-launch	sn:bitcoin	2.85	yes	
-eric voskuil	sn:bitcoin	2.85	yes	
-max hillebrand	sn:bitcoin	2.85	yes	
-saturday	sn:Stacker_Sports	2.84	no	RISING
-discussion thread	sn:Stacker_Sports	2.84	no	RISING
-bills	sn:Stacker_Sports	2.84	no	RISING
-bears	sn:Stacker_Sports	2.84	no	RISING
-my three takeaways	sn:Stacker_Sports	2.84	no	RISING
-scared	sn:Stacker_Sports	2.82	no	RISING
-grayruby	sn:Stacker_Sports	2.82	no	RISING
-block anthropic	hn	2.8	yes	
-daily putt	sn:gaming	2.76	no	RISING
-play	sn:gaming	2.76	no	RISING
-putt	sn:gaming	2.76	no	RISING
-score	sn:gaming	2.76	no	RISING
-automatic	sn:news	2.75	no	RISING
-friday	sn:news	2.75	no	RISING
-sunday	sn:Photography	2.75	no	RISING
-share	sn:Photography	2.75	no	RISING
+block anthropic	hn	3.08	yes	
+bitcoin	sn:bitcoin	3.07	yes	
+review	sn:movies	2.99	no	RISING
+with dune part	sn:movies	2.99	no	RISING
+sci-fi	sn:movies	2.99	no	RISING
+saturday newsletter	sn:meta	2.96	yes	
+automatic	sn:news	2.96	no	RISING
+friday	sn:news	2.96	no	RISING
+compiler explorer	sn:tech	2.96	yes	
+dirty wrap linux	sn:tech	2.96	yes	
+ercot fuel mix	sn:charts_and_maps	2.94	no	RISING
+where texas	sn:charts_and_maps	2.94	no	RISING
+nvidia eroding our faith	sn:Politics_And_Law	2.9	no	RISING
+capitalism	sn:Politics_And_Law	2.9	no	RISING
+suzanne nossel	sn:Politics_And_Law	2.9	no	RISING
