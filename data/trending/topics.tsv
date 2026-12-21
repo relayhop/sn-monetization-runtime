@@ -1,42 +1,42 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2026-12-20T19:49:00.007Z; n=40
-show	hn	8.91	no	RISING
+# generated 2026-12-21T00:55:39.945Z; n=40
 waystone	sn:bitcoin	6.55	yes	
-hashstone	sn:bitcoin	6.14	yes	
-sunday	sn:Photography,sn:Stacker_Sports	5.68	no	RISING
-discussion thread	sn:Stacker_Sports	5.62	no	RISING
-endogenizing reward category weights	sn:meta	4.41	yes	
-what	hn	3.63	yes	
-is both smart	sn:BooksAndArticles	3.54	no	RISING
-stupid	sn:BooksAndArticles	3.54	no	RISING
-it won	sn:BooksAndArticles	3.54	no	RISING
-build what matters	sn:BooksAndArticles	3.54	no	RISING
-ezra klein	sn:BooksAndArticles	3.54	no	RISING
+show	hn	6.44	no	RISING
+sunday	sn:Stacker_Sports,sn:Photography	5.78	no	RISING
+what	hn,sn:tech	5.57	yes	
+is both smart	sn:BooksAndArticles	3.58	no	RISING
+stupid	sn:BooksAndArticles	3.58	no	RISING
+it won	sn:BooksAndArticles	3.58	no	RISING
+build what matters	sn:BooksAndArticles	3.58	no	RISING
+ezra klein	sn:BooksAndArticles	3.58	no	RISING
 stonehedge	sn:bitcoin	3.44	yes	
 spend-time	sn:bitcoin	3.44	yes	
 tripwire	sn:bitcoin	3.44	yes	
-open	hn	3.42	yes	
-tell	hn	3.25	no	RISING
-opus	hn	3.25	no	RISING
-biology-adjacent	hn	3.25	no	RISING
+tell	hn	3.26	no	RISING
+opus	hn	3.26	no	RISING
+biology-adjacent	hn	3.26	no	RISING
+block anthropic	hn	3.14	yes	
 spaces	sn:bitcoin	3.11	yes	
 big bitcoin curves discussion by bitcoin devs	sn:bitcoin	3.11	yes	
+hashstone	sn:bitcoin	3.11	yes	
 agents manage my portfolio	sn:AI	3.11	yes	
 here	sn:AI	3.11	yes	
 how they did	sn:AI	3.11	yes	
-venezuelan christmas ham bread	sn:tutorials	3.1	no	RISING
-block anthropic	hn	3.08	yes	
-bitcoin	sn:bitcoin	3.07	yes	
+bitcoin	sn:bitcoin	3.08	yes	
+iris games	sn:gaming	3.03	yes	
 review	sn:movies	2.99	no	RISING
 with dune part	sn:movies	2.99	no	RISING
 sci-fi	sn:movies	2.99	no	RISING
-saturday newsletter	sn:meta	2.96	yes	
+compiler explorer	sn:tech	2.98	yes	
+dirty wrap linux	sn:tech	2.98	yes	
 automatic	sn:news	2.96	no	RISING
 friday	sn:news	2.96	no	RISING
-compiler explorer	sn:tech	2.96	yes	
-dirty wrap linux	sn:tech	2.96	yes	
+the jets	sn:Stacker_Sports	2.95	no	RISING
+nvidia eroding our faith	sn:Politics_And_Law	2.95	no	RISING
+capitalism	sn:Politics_And_Law	2.95	no	RISING
+suzanne nossel	sn:Politics_And_Law	2.95	no	RISING
 ercot fuel mix	sn:charts_and_maps	2.94	no	RISING
 where texas	sn:charts_and_maps	2.94	no	RISING
-nvidia eroding our faith	sn:Politics_And_Law	2.9	no	RISING
-capitalism	sn:Politics_And_Law	2.9	no	RISING
-suzanne nossel	sn:Politics_And_Law	2.9	no	RISING
+share	sn:Photography	2.9	no	RISING
+discussion thread	sn:Stacker_Sports	2.89	no	RISING
+bills	sn:Stacker_Sports	2.84	no	RISING
