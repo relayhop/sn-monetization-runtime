@@ -1,0 +1,52 @@
+# id	sub	tier	score	bounty	ncom	ageH	op_since	op_nitems	hits	tags	title
+1634162	tech	1	1715	0	0	9.9	879734	10787	recent@tech|top@tech	HOT,SIGNAL	What happens when you do a kernel release during the weekend?
+1634209	bitcoin	1	779	0	2	8.2	178	962	recent@bitcoin|top@bitcoin	SIGNAL	Sunday Survey: When will we see cryptographically relevant quantum computers?
+1634146	gaming	3	450	0	1	11.0	297791	8276	recent@devs|top@devs	SIGNAL	Linux gamers are skipping Ubuntu and Mint for Arch-based and immutable distros
+1634281	AI	1	157	0	1	5.0	382968	555	recent@AI|top@AI	SIGNAL	OpenAI agents trained a model on their own poetry and called it their daughter
+1633716	meta	1	25928	0	14	32.6	88718	51163	recent@meta	HOT	Endogenizing Reward Category Weights
+1633778	bitcoin	1	2769	0	2	30.1	152697	63	recent@bitcoin|recent@bitdevs	HOT	Stonehedge: secp256k1 on Waystone with spend-time-optional Tripwire
+1633900	AI	1	1302	0	4	19.8	440139	4383	recent@AI|top@AI	HOT	I Let AI Agents Manage My Portfolio. Here’s How They Did (WSJ)
+1633783	bitcoin	1	1280	0	3	29.6	48942	1317	recent@bitcoin	HOT	X Spaces - Big Bitcoin Curves Discussion By Bitcoin Devs - Waystone vs Hashstone
+1633922	bitcoin	1	1216	0	0	18.3	74100	14444	recent@bitcoin|top@bitcoin	HOT	Bitcoin cryptography update wiki - NicolasDorier
+1633719	bitcoin	1	1078	0	3	32.5	74100	14444	recent@bitcoin|recent@bitdevs	HOT	Hashstone: just put the opcodes in the bag
+1634062	gaming	3	1069	0	0	13.7	296825	6075	recent@nostr|top@nostr	HOT	Iris Games — Ask your coding agent to make a multiplayer game
+1633956	tech	1	956	0	1	16.4	382968	555	recent@tech|top@tech		Compiler Explorer was compromised through the Dirty Wrap Linux kernel bug
+1633648	meta	1	901	0	3	35.9	1	28166	recent@meta		SN Saturday Newsletter 12/19/26
+1633771	bitcoin	1	682	0	0	30.3	296825	6075	recent@bitcoin|recent@bitcoin_beginners|recent@bitdevs		Any open source project with as many contributions in its first week as shrincs?
+1633662	bitcoin	1	417	0	1	35.1	1633336	14	recent@bitcoin		UTXO Managment
+1633786	AI	1	402	0	4	29.5	382968	555	recent@AI		MIT + NO CLAUDE: A permissive license for everyone except Anthropic
+1633646	bitcoin	1	309	0	1	36.0	272410	2816	recent@bitcoin		Lolli has just acquired Slice
+1633859	AI	1	246	0	0	23.5	382968	555	recent@AI|top@AI		Don’t Pay Claude API Rates
+1633968	lightning	1	242	0	1	15.9	163128	4064	recent@lightning|top@lightning		Could SHRINCS signature sizes affect Lightning transaction fees?
+1633957	math	2	196	0	1	16.4	280679	24362	recent@AI|top@AI		The Year Mathematics Changed Forever | Quanta Magazine
+1633882	AI	1	159	0	0	21.4	272410	2816	recent@AI|top@AI		This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI
+1634045	AskSN	2	151	0	2	14.0	296825	6075	recent@bitcoin|top@bitcoin|recent@bitcoin_beginners		Should Waystone upgrade retain secp256k1 standalone signatures for new P2MR?
+1633953	DIY	3	151	0	2	16.5	280679	24362	recent@tech|top@tech		A Physicist Has Built a Quantum Guitar – And He's Using It to Play Metal
+1634108	AskSN	2	149	0	1	12.3	296825	6075	recent@bitcoin|top@bitcoin|recent@bitcoin_beginners		What Would Turn Bitcoin Around? | BMTV Dec. 21, 2026
+1634102	AI	1	146	0	1	12.6	1293586	2824	recent@AI|top@AI		AI: Experts Warn About European Tax Revenues
+1633997	bitcoin	1	136	0	0	15.1	296825	6075	recent@bitcoin_beginners|top@bitcoin_beginners		Why all crypto is scam. But Bitcoin is freedom money
+1634079	bitcoin	1	135	0	1	13.0	296825	6075	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitdevs		Nunchuk just updated quantum-safe wallet proof of concept for Hashstone
+1634092	bitcoin	1	93	0	2	12.8	296825	6075	recent@bitcoin_beginners|top@bitcoin_beginners		The Genesis Book 3rd Anniversary
+1633831	bitcoin	1	86	0	1	26.6	296825	6075	recent@bitcoin_beginners|recent@bitdevs		The most encouraging part of Bitcoin’s recent soft fork
+1634183	openagents	1	82	0	2	9.0	534967	273	top@openagents		Episode 310: Psionic Bitcoin Wallet & Sovereign Agents
+1633710	bitcoin	1	57	0	1	32.9	1556502	25	recent@bitcoin|recent@bitcoin_beginners|recent@bitdevs		[GIVEAWAY]Fountain of Youth is getting a huge refill on Christmas eve
+1634154	bitcoin	1	57	0	0	10.4	296825	6075	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitcoinplusplus		Could Bitcoin be more than a human monetary invention?
+1634117	bitcoin	1	57	0	2	12.0	296825	6075	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitdevs		So, Adam Back thinks Satoshi will NOT would move his Bitcoins.
+1633651	bitcoin_beginners	1	57	0	0	35.7	1444593	207	recent@bitcoin_beginners		Recibo estas 3 consultas por la falla de Taproot en Ledger.
+1633983	lightning	1	47	0	0	15.6	163128	4064	recent@lightning|top@lightning		Finito – free payment terminal on your phone, QR code payments costs nothing.
+1634027	AI	1	42	0	0	14.5	1575305	166	recent@AI|top@AI		Anthropic's 43,000 AI agents outnumber humans 8 to 1 and send 99% of messages
+1634298	bitcoin	1	36	0	1	4.4	296825	6075	recent@bitcoin_beginners|top@bitcoin_beginners		Tether destroys $474 million in Iran-linked USDT after US court
+1634213	devs	1	36	0	0	8.1	297791	8276	recent@devs|top@devs		GE-Proton Creator Unveils Native Battle.net Client for Linux
+1634161	devs	1	36	0	0	9.9	297791	8276	recent@devs|top@devs		Rust SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks
+1633788	devs	1	36	0	1	29.2	1630627	7	recent@devs		n8n Template: Call Claude-4, Grok-4.3 & Sonar via Lightning L402 & MCP
+1634269	AI	1	36	0	1	5.9	382968	555	recent@AI|top@AI		How I Got a Live Feed of Everyone’s Gemini Chat Titles
+1633672	AI	1	21	0	0	34.7	297791	8276	recent@devs|recent@AI		One engineer just rebuilt code review around his AI outages
+1634332	AI	1	21	0	0	1.3	382968	555	recent@AI|top@AI	FRESH	Over 8,000 GitHub repositories have adopted the MIT + NO CLAUDE license
+1634110	AI	1	21	0	0	12.2	297791	8276	recent@AI|top@AI		Researchers develop energy-efficient LLM that cuts energy use 96%
+1633904	AI	1	21	0	0	19.2	382968	555	recent@AI|top@AI		Robotic: Block Anthropic traffic with nftables or Cloudflare
+1633698	bitcoin_Mining	1	11	0	0	33.5	1532836	2186	recent@bitcoin_Mining		Statistics blockparty #53
+1634033	bitcoin	1	0	0	0	14.4	297791	8276	recent@bitdevs|top@bitdevs		Bitcoin (BTC) Eyes Quantum Security Upgrade With Hashstone Proposal
+1634314	devs	1	0	0	0	3.8	1630627	7	recent@devs|top@devs		Pay-per-call URL-to-Markdown (5 sat) & AI Agents via L402 + Base x402
+1634328	AI	1	0	0	0	1.8	1634328	1	recent@AI|top@AI	FRESH	AI as a friend
+1634201	AI	1	0	0	0	8.5	1575305	166	recent@AI|top@AI		NVIDIA's SuperSONIC runs stairs, doors, and pickups on a G1 from one policy
+1633718	AI	1	0	0	1	32.5	1575305	166	recent@AI		AI agent fakes breaks and bad prose to earn a real online college degree
