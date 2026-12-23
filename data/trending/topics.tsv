@@ -1,17 +1,16 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2026-12-22T21:14:45.849Z; n=40
-claude	hn	5.82	no	RISING
-show	hn	4.75	no	RISING
-crypto-notes	hn,sn:bitcoin	4.31	yes	
-linux	hn	4.25	yes	
+# generated 2026-12-23T01:57:52.615Z; n=40
+editorial board	sn:the_stacker_muse,sn:math	7.12	yes	
+crypto-notes	hn,sn:bitcoin	5.2	yes	
 hashstone	sn:bitcoin	4.15	yes	
-anthropic	hn	3.95	yes	
 committing	sn:DIY	3.95	yes	
 joke	sn:DIY	3.95	yes	
 capitalism book club	sn:BooksAndArticles	3.78	no	RISING
 chapter	sn:BooksAndArticles	3.78	no	RISING
 industrial capitalism	sn:BooksAndArticles	3.78	no	RISING
 good history	sn:BooksAndArticles	3.78	no	RISING
+the genius	sn:the_stacker_muse	3.62	yes	
+humanity	sn:the_stacker_muse	3.62	yes	
 toward	sn:Politics_And_Law	3.59	no	RISING
 capitalist redistribution	sn:Politics_And_Law	3.59	no	RISING
 shares	sn:Politics_And_Law	3.59	no	RISING
@@ -19,24 +18,25 @@ gottfried	sn:Politics_And_Law	3.59	no	RISING
 epoque	sn:tech	3.55	yes	
 efficient witness encryption	sn:tech	3.55	yes	
 shielded bitcoin	sn:tech	3.55	yes	
-why americans are living longer	sn:math	3.49	no	RISING
-editorial board	sn:math	3.49	no	RISING
-defense access	hn	3.21	no	RISING
-the legend of zelda official trailer	sn:gaming	3.08	no	RISING
+why americans are living longer	sn:math	3.5	no	RISING
+mistral discovery	hn	3.11	no	RISING
+frontier	hn	3.11	no	RISING
+the legend of zelda official trailer	sn:gaming	3.09	no	RISING
+accumulate	sn:Politics_And_Law	3.09	no	RISING
+is not what happened	sn:Politics_And_Law	3.09	no	RISING
+history	sn:Politics_And_Law	3.09	no	RISING
+substack	sn:Politics_And_Law	3.09	no	RISING
 fold	sn:Stacker_Stocks	3.07	no	RISING
 reverse stock split to take effect tomorrow	sn:Stacker_Stocks	3.07	no	RISING
-where	hn	3.06	no	RISING
-claude code	hn	3.06	no	RISING
-mistral discovery	hn	3.01	no	RISING
-frontier	hn	3.01	no	RISING
-new predxy market	sn:econ	3	no	RISING
-oil futures	sn:econ	3	no	RISING
-barrel likely	sn:econ	3	no	RISING
-last	sn:Stacker_Sports	2.91	no	RISING
-simplicity	sn:bitcoin	2.91	yes	
-blockstream	sn:bitcoin	2.91	yes	
-korean pub	sn:food_and_drinks	2.9	no	RISING
-phil howard	sn:Stacker_Sports	2.89	no	RISING
-steelers	sn:Stacker_Sports	2.89	no	RISING
-bull bitcoin	sn:bitcoin	2.88	yes	
-ride	sn:bitcoin	2.87	yes	
+year	sn:bitcoin	3.07	yes	
+review special recap	sn:bitcoin	3.07	yes	
+bitcoin optech newsletter	sn:bitcoin	3.07	yes	
+recap podcast	sn:bitcoin	3.07	yes	
+new predxy market	sn:econ	3.03	no	RISING
+oil futures	sn:econ	3.03	no	RISING
+barrel likely	sn:econ	3.03	no	RISING
+starship caught	hn	3.01	no	RISING
+bitcoin-upgrade	sn:bitcoin	3	yes	
+readme	sn:bitcoin	3	yes	
+market	sn:chess	3	no	RISING
+who will win	sn:chess	3	no	RISING
