@@ -1,42 +1,42 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2026-12-23T21:05:59.046Z; n=40
-what	hn,sn:math	6.98	yes	
-rust	hn	6.38	no	RISING
-show	hn	6.34	no	RISING
+# generated 2026-12-24T02:16:21.469Z; n=40
+show	hn	6.9	no	RISING
+rust	hn	6.84	no	RISING
+episode	sn:Stacker_Sports,sn:openagents	5.17	yes	
+what	hn,sn:math	4.97	yes	
+opus	hn	4.35	no	RISING
 some	sn:news	3.76	no	RISING
 ottawa	sn:news	3.76	no	RISING
-the genius	sn:the_stacker_muse	3.62	yes	
-humanity	sn:the_stacker_muse	3.62	yes	
-editorial board	sn:the_stacker_muse	3.62	yes	
-year	sn:bitcoin	3.42	yes	
-review special recap	sn:bitcoin	3.42	yes	
-bitcoin optech newsletter	sn:bitcoin	3.42	yes	
-recap podcast	sn:bitcoin	3.42	yes	
+capitalism book club	sn:BooksAndArticles	3.69	no	RISING
+chapter	sn:BooksAndArticles	3.69	no	RISING
+more slavery	sn:BooksAndArticles	3.69	no	RISING
+hinterlands	sn:BooksAndArticles	3.69	no	RISING
+america	sn:Politics_And_Law	3.53	no	RISING
+geopolitical strategy	sn:Politics_And_Law	3.53	no	RISING
+sanctions failing	sn:Politics_And_Law	3.53	no	RISING
+waystone	sn:bitcoin	3.37	yes	
 college football playoff points challenge	sn:Stacker_Sports	3.2	no	RISING
 first round	sn:Stacker_Sports	3.2	no	RISING
-accumulate	sn:Politics_And_Law	3.11	no	RISING
-is not what happened	sn:Politics_And_Law	3.11	no	RISING
-history	sn:Politics_And_Law	3.11	no	RISING
-substack	sn:Politics_And_Law	3.11	no	RISING
-china	sn:bitcoin	3.1	yes	
-bitcoin	sn:bitcoin	3.1	yes	
+an ode	sn:the_stacker_muse	3.2	no	RISING
+gary provost	sn:the_stacker_muse	3.2	no	RISING
+china	sn:bitcoin	3.17	yes	
+bitcoin	sn:bitcoin	3.17	yes	
 dove	sn:bitcoin_beginners	3.1	no	RISING
 goldfish	sn:bitcoin_beginners	3.1	no	RISING
-waystone	sn:bitcoin	3.02	yes	
-lyn alden	sn:bitcoin	3.01	yes	
-nic carter debate	sn:bitcoin	3.01	yes	
-future	sn:bitcoin	3.01	yes	
-satoshi	sn:bitcoin	3.01	yes	
-coins	sn:bitcoin	3.01	yes	
-merry christmas	sn:lol	2.99	no	RISING
-leafs	sn:lol	2.99	no	RISING
+lightning network growth metrics	sn:tech	3.09	yes	
+capacity	sn:tech	3.09	yes	
+nodes	sn:tech	3.09	yes	
+volume	sn:tech	3.09	yes	
 garrett	sn:Stacker_Sports	2.99	no	RISING
-starship	sn:news	2.93	yes	
-super heavy	sn:news	2.93	no	RISING
-lightning network growth metrics	sn:tech	2.89	yes	
-capacity	sn:tech	2.89	yes	
-nodes	sn:tech	2.89	yes	
-volume	sn:tech	2.89	yes	
+shellvetica	hn	2.97	no	RISING
+the rising sun	sn:Stacker_Sports	2.9	no	RISING
+season	sn:Stacker_Sports	2.9	no	RISING
 real time lightning map	sn:charts_and_maps	2.84	no	RISING
 did congress	sn:Stacker_Sports	2.84	no	RISING
 the protect college sports act	sn:Stacker_Sports	2.84	no	RISING
+scheduled maintenance alert	sn:Stacker_Stocks	2.78	no	RISING
+most politically corrupt	sn:charts_and_maps	2.74	no	RISING
+countries	sn:charts_and_maps	2.74	no	RISING
+panic	sn:bitcoin	2.73	yes	
+hashstone	sn:bitcoin	2.73	yes	
+daily discussion thread	sn:Music	2.71	no	RISING
