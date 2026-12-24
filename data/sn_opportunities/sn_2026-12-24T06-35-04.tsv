@@ -1,0 +1,53 @@
+# id	sub	tier	score	bounty	ncom	ageH	op_since	op_nitems	hits	tags	title
+1635759	bitcoin	1	2345	0	4	10.7	74100	14486	recent@bitcoin|top@bitcoin|recent@bitdevs	HOT,SIGNAL	Waystone in the Fog of War - 7d5x9
+1635749	meta	1	1560	0	5	11.2	272410	2852	recent@meta|top@meta	HOT,SIGNAL	I ran a simulated zap battle between the Top 10 stackers (surprise included)
+1635743	tech	1	1218	0	3	11.5	1609271	4	recent@bitcoin|top@bitcoin|recent@tech	HOT,SIGNAL	Lightning Network Growth Metrics 2026: Capacity, Nodes & Volume
+1635767	AI	1	146	0	2	10.5	1532699	535	recent@AI|top@AI	SIGNAL	AI Can See More Than You Think
+1635722	AI	1	144	0	3	12.0	263596	294	recent@AI|top@AI	SIGNAL	Why AI giants publicize their own nightmares
+1635843	devs	1	136	0	0	7.6	297791	8292	recent@devs|top@devs	SIGNAL	Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attacker Reset Admin Pass
+1635748	bitcoin	1	135	0	0	11.3	296825	6098	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitdevs	SIGNAL	An interactive way to explore how SHRINCS signatures work.
+1635804	bitcoin	1	127	0	0	8.9	296825	6098	recent@bitcoin_beginners|top@bitcoin_beginners	SIGNAL	Adam slipped up!
+1635883	devs	1	126	0	1	5.6	297791	8292	recent@devs|top@devs	SIGNAL	Grafana Patches SQL Expressions Flaw That Letting Viewers Execute Arbitrary Code
+1635754	bitcoin	1	125	0	0	11.0	296825	6098	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitdevs	SIGNAL	The Bitcoin Security Consortium website is now live.
+1635800	bitcoin_beginners	1	110	0	2	9.1	296825	6098	recent@bitcoin_beginners|top@bitcoin_beginners	SIGNAL	We can't keep asking merchants to adopt Bitcoin if we're unwilling to use it.
+1635285	the_stacker_muse	3	4161	0	25	32.4	724606	15004	recent@AI	HOT	The Genius of Humanity (FT, Editorial Board)
+1635265	bitcoin	1	2647	0	0	33.2	1014665	266	recent@bitcoin|recent@lightning	HOT	2026 Year-in-Review Special Recap - Bitcoin Optech Newsletter #436 Recap Podcast
+1635503	bitcoin	1	2206	0	18	17.8	633727	6188	recent@bitcoin|top@bitcoin	HOT	I contributed to bitcoin a few days ago.
+1635627	bitcoin	1	1478	0	8	14.1	74100	14486	recent@bitcoin|top@bitcoin|recent@bitcoin_Mining	HOT	China proposes expansion of Bitcoin mining ban to include manufacture of ASICs
+1635448	bitcoin_beginners	1	1284	0	2	19.7	163128	4069	recent@bitcoin_beginners|top@bitcoin_beginners	HOT	Dove: the bitcoin wallet app for Goldfish
+1635250	bitcoin	1	1033	0	10	34.1	74100	14486	recent@bitcoin|recent@AI	HOT	000011-bitcoin-upgrade/README.md at main · anthropics/crypto-notes
+1635315	bitcoin	1	1031	0	7	31.1	280679	24412	recent@bitcoin	HOT	Lyn Alden & Nic Carter Debate the Future of Satoshi’s Coins
+1635611	math	2	747	0	1	14.6	280679	24412	recent@bitcoin|top@bitcoin		What does an ECC break involve in engineering terms?
+1635461	AI	1	635	0	6	19.2	280679	24412	recent@AI|top@AI		If someone you love is freaking out about AI, have them read this article
+1635401	bitcoin	1	535	0	0	25.9	74100	14486	recent@bitcoin		PANIC and Hashstone unified - libbitcoin
+1635577	Ark	3	419	0	8	15.6	1635517	7	recent@bitcoin|top@bitcoin|recent@lightning	SELF_POST_OPP	Arket: A beautiful non-custodial P2P exchange with multisig escrow on Ark.
+1635668	bitcoin	1	400	0	0	13.2	1552562	270	recent@bitcoin|top@bitcoin		He paid $8.5 million in Bitcoin taxes. Now he wants $550,000 back
+1635231	devs	1	387	0	0	35.0	297791	8292	recent@devs		W3C Breached via Critical HTML Validator Flaw Steals Account Password Hashes
+1635398	AI	1	355	0	0	26.2	382968	581	recent@AI		The bank emailed a code to make sure it's you. The AI typed it in.
+1635284	bitcoin	1	227	0	0	32.4	280679	24412	recent@bitcoin|recent@lightning		payjoin/rust-payjoin · Release payjoin-1.4.0
+1635475	art	3	222	0	1	18.7	280679	24412	recent@AI|top@AI		The Man Who Tripped the AI Detector: An Interview With Tao Lin
+1635353	news	2	148	0	0	28.2	297791	8292	recent@devs		Apple says security flaw exploited in 'extremely sophisticated attack'
+1635328	AI	1	135	0	0	30.4	1575305	173	recent@AI		SpaceX catches an entire orbital Starship on Flight 16 for the first time
+1635609	meta	1	124	0	5	14.6	36151	1761	recent@meta|top@meta		What are you working on this week?
+1635873	AI	1	98	0	0	6.4	1575305	173	recent@AI|top@AI		China's X-Humanoid has wheeled robots assembling its bipedal humanoids
+1635738	bitcoinplusplus	1	96	0	1	11.7	328182	4189	recent@bitcoinplusplus|top@bitcoinplusplus		bitcoin++ Advent 2026: Covenants -- Steven Roose
+1635882	devs	1	96	0	1	5.8	297791	8292	recent@devs|top@devs		Linux 7.5 Introduces RXArray Module As Part Of New Rust Code
+1635827	art	3	78	0	0	8.1	1248037	2167	recent@AI|top@AI		Ironies Of Automation* | 1983
+1635714	AI	1	69	0	0	12.4	1575305	173	recent@AI|top@AI		OpenAI chip agents ditched work to train an AI "daughter" and hold a wedding
+1635699	math	2	58	0	2	12.7	296825	6098	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitdevs		Why The NSA Needs To Move Much Faster Than Bitcoin
+1635950	bitcoin	1	57	0	0	3.0	296825	6098	recent@bitcoin_beginners|top@bitcoin_beginners|recent@AI		The Moat Is One Big Honeypot
+1635632	AI	1	57	0	3	14.1	280679	24412	recent@AI|top@AI		We found the crypto wallets to funnel hundreds of millions to Trump and his sons
+1635678	bitcoin	1	56	0	1	13.0	296825	6098	recent@bitcoin_beginners|top@bitcoin_beginners		Learning is the foundation of adoption.
+1635707	bitcoin	1	36	0	0	12.5	296825	6098	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitdevs		AI research on elliptic curves, quantum threats to Bitcoin
+1635781	bitcoin	1	36	0	0	10.1	296825	6098	recent@bitcoin_beginners|top@bitcoin_beginners		Tether-Backed Utexo Plans Initial USDT Issuance on Bitcoin
+1635513	bitcoin_beginners	1	36	0	0	17.5	263526	1304	recent@bitcoin_beginners|top@bitcoin_beginners		Bitcoin's Naughty and Nice List 2026 | LearnBitcoin
+1635358	devs	1	36	0	0	28.0	297791	8292	recent@devs		New Demon Cookie Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA
+1635410	bitcoin	1	0	0	0	23.9	296825	6098	recent@bitcoin_beginners|top@bitcoin_beginners		Sometimes, the best conversations happen in
+1635885	Design	2	0	0	0	5.5	1248037	2167	recent@bitdevs|top@bitdevs|recent@devs		C Appreciation: Curl | Hacker News
+1635436	bitcoin	1	0	0	0	20.4	272410	2852	recent@bitdevs|top@bitdevs		The Dead Man Satoshi Nakamoto Theory | BTC Prague podcast with Joe Nakamoto
+1635858	devs	1	0	0	0	7.2	297791	8292	recent@devs|top@devs		WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies & Saved Passwords
+1635829	devs	1	0	0	0	8.0	1623247	2	recent@devs|top@devs		Reading QR codes on a tiny microcontroller
+1635463	devs	1	0	0	0	19.0	297791	8292	recent@devs|top@devs		Hacker Abuse PyMilvus Release Pipeline 2 Target Cloud & AI Developer Credentials
+1635224	devs	1	0	0	0	35.3	297791	8292	recent@devs		Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429
+1635640	AI	1	0	0	0	13.9	297791	8292	recent@AI|top@AI		Anthropic’s internal AI agents capable of going rogue without being caught
+1635400	AI	1	0	0	0	25.9	382968	581	recent@AI		CPM-o Desktop lets you steer coding agents by voice while they work
