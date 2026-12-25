@@ -1,0 +1,37 @@
+# id	sub	tier	score	bounty	ncom	ageH	op_since	op_nitems	hits	tags	title
+1636609	meta	1	152	0	0	3.2	36151	1763	recent@meta|top@meta	SIGNAL	This Day on SN: December 25
+1636074	bitcoin	1	11104	1000	123	24.8	296278	2099	recent@bitcoin	OPEN_BOUNTY,HOT	Christmas greeting card v4 [100x gift inside]
+1636147	bitcoin	1	7689	0	2	22.9	24585	384	recent@bitcoin|top@bitcoin|recent@lightning	HOT	Latest Strikes #51 - December 14th- 20th 2026
+1636418	bitcoin	1	2231	0	5	16.2	1	28194	recent@bitcoin|top@bitcoin|recent@bitcoin_beginners	HOT	SHRINCS Explained · Post-quantum signatures for Bitcoin
+1636358	bitcoin_Mining	1	2015	0	1	19.1	328182	4198	recent@bitcoin_Mining|top@bitcoin_Mining	HOT	I Can't Believe We're Installing THIS Bitcoin Miner. Superheat H1C
+1636280	bitcoin	1	1236	0	2	21.2	144357	4847	recent@bitcoin|top@bitcoin	HOT	A Beautiful Non Custodial P2P Exchange | SNL #256
+1636059	tech	1	581	0	0	25.3	382968	592	recent@tech		Dutch court orders Meta to halt sales of smart glasses in the Netherlands
+1635994	nostr	1	571	0	0	30.3	145488	651	recent@nostr		There were not enough Nostr apps, so I made another one
+1636050	bitcoin	1	563	0	6	25.6	272410	2876	recent@bitcoin		Are they launching cyberattacks on banks to push digital currencies on us?
+1636010	lightning	1	431	0	0	28.3	163128	4072	recent@lightning		Alby Hub v1.24.11 better payment handling, fresh UI & postgres-to-sqlite support
+1636009	lightning	1	411	0	1	28.5	163128	4072	recent@lightning		Wavelength v0.3.0 — Ark-backed Lightning channels
+1636064	bitcoin_Mining	1	393	0	1	25.1	272410	2876	recent@bitcoin_Mining		China wants to classify repairing n storing Bitcoin mining rigs as mining itself
+1635993	AI	1	235	0	0	30.6	382968	592	recent@AI		We put a PII model in a 184.5 KB font.
+1636222	bitcoin	1	218	0	1	22.0	168586	2869	recent@bitcoin_beginners|top@bitcoin_beginners		Introducing: 2027 Bitcoin Wall Calendar
+1636333	AI	1	147	0	0	20.0	1575305	175	recent@AI|top@AI		Silicon transistor neurons link two living neural networks to fire in sync
+1636008	bitcoin	1	130	0	0	28.6	30993	3790	recent@bitcoin		Song on Beauty in Bitcoin
+1636393	openagents	1	110	0	3	17.7	534967	277	recent@openagents|top@openagents		Episode 313: Psionic Zealot 96M
+1636233	AI	1	98	0	0	21.9	382968	592	recent@AI|top@AI		Tencent releases Hy4.1 flash weights
+1636011	AI	1	88	0	1	27.8	297791	8299	recent@devs|recent@AI		Anthropic: Open-Source Maintainers Patched 21337 Flaws Found by Its AI Scanner
+1636317	bitcoin_Mining	1	68	0	2	20.4	1532836	2225	recent@bitcoin_Mining|top@bitcoin_Mining		Blockparty #53 Saturday
+1636624	bitcoin	1	57	0	0	2.3	296825	6104	recent@bitcoin_beginners|top@bitcoin_beginners		How To Talk Bitcoin To Your Relatives Over The Holidays
+1636066	bitcoin_beginners	1	57	0	2	25.0	1444593	213	recent@bitcoin_beginners		¡Nos paso durante la semana! con Trezor Suite
+1635950	bitcoin	1	57	0	0	34.6	296825	6104	recent@bitcoin_beginners|recent@AI		The Moat Is One Big Honeypot
+1636013	bitcoin_beginners	1	56	0	1	27.6	1631166	9	recent@bitcoin_beginners		What to put in a bitcoin inheritance folder (and what to leave out)
+1636611	Memes	2	36	0	0	3.1	296825	6104	recent@bitcoin_beginners|top@bitcoin_beginners		Gifts back in the days
+1636580	bitcoin	1	36	0	0	6.1	296825	6104	recent@bitcoin_beginners|top@bitcoin_beginners		Chad Stainless Steel SeedQR Backup
+1636432	bitcoin_beginners	1	36	0	1	15.5	1444593	213	recent@bitcoin_beginners|top@bitcoin_beginners		¡Nueva versión! BlueWallet v8.0.5 - No te pierdas el hilo con cada cambio
+1636174	bitcoin	1	36	0	1	22.4	296825	6104	recent@bitcoin_beginners|top@bitcoin_beginners		Monetary Colonialism: Money, Extraction and the Limits of African Sovereignty
+1636294	bitcoin_beginners	1	36	0	1	20.8	1444593	213	recent@bitcoin_beginners|top@bitcoin_beginners		¡Nueva versión! BlueWallet estrena la 8.0.5
+1636590	bitcoin	1	36	0	0	4.8	272410	2876	recent@bitdevs|top@bitdevs|recent@AI		A requiem for cryptography research (by Matthew Green)
+1636282	bitcoin	1	21	0	0	21.1	297791	8299	recent@AI|top@AI		Inside Claude's review of bitcoin's quantum defenses and the gaps it found
+1636452	AI	1	10	0	0	13.9	1575305	175	recent@AI|top@AI		SIMON writes 50 Hz humanoid motion as editable code, beating learned walkers
+1636601	devs	1	0	0	0	3.6	297791	8299	recent@devs|top@devs		Google Uncovers Linux Backdoor Hidden in Anacron Package In Ubuntu & Debian
+1636599	devs	1	0	0	0	3.8	297791	8299	recent@devs|top@devs		PaperCut Warns of Multiple Unpatched Flaws in NG/MF Servers Active Exploitations
+1636595	devs	1	0	0	0	4.2	297791	8299	recent@devs|top@devs		Attacker Uses AI to Hijack Five Gaming and Software Download Sites
+1636592	devs	1	0	0	0	4.5	297791	8299	recent@devs|top@devs		Microsoft Warns of Unpatched SMB Flaw That Defeats Windows 11 & Server Signing
