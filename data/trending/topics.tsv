@@ -1,42 +1,42 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2026-12-24T21:03:27.973Z; n=40
-show	hn	5.58	no	RISING
-dutch	hn,sn:tech	5.46	yes	
-meta	hn,sn:tech	5.46	yes	
-netherlands	hn,sn:tech	5.46	yes	
-episode	sn:Stacker_Sports,sn:openagents	4.81	yes	
-bitcoin	sn:bitcoin_Mining,sn:bitcoin	4.71	yes	
+# generated 2026-12-25T02:11:15.376Z; n=40
+bitcoin	sn:bitcoin,sn:bitcoin_Mining	7.66	yes	
+meta	hn,sn:tech	6.6	yes	
+dutch	hn,sn:tech	5.6	yes	
+netherlands	hn,sn:tech	5.6	yes	
 christmas	sn:bitcoin	4.04	yes	
+show	hn	3.94	no	RISING
 latest strikes	sn:bitcoin	3.88	yes	
 december	sn:bitcoin	3.88	yes	
-capitalism book club	sn:BooksAndArticles	3.69	no	RISING
-chapter	sn:BooksAndArticles	3.69	no	RISING
-more slavery	sn:BooksAndArticles	3.69	no	RISING
-hinterlands	sn:BooksAndArticles	3.69	no	RISING
-america	sn:Politics_And_Law	3.6	no	RISING
-geopolitical strategy	sn:Politics_And_Law	3.6	no	RISING
-sanctions failing	sn:Politics_And_Law	3.6	no	RISING
-shellvetica	hn	3.11	no	RISING
+believe we	sn:bitcoin_Mining	3.29	no	RISING
+installing	sn:bitcoin_Mining	3.29	no	RISING
+bitcoin miner	sn:bitcoin_Mining	3.29	no	RISING
+superheat	sn:bitcoin_Mining	3.29	no	RISING
+shellvetica	hn	3.13	no	RISING
 christmas day	sn:Stacker_Sports	3.06	no	RISING
 pick	sn:Stacker_Sports	3.06	no	RISING
-beautiful non custodial	sn:bitcoin	3.04	yes	
-exchange	sn:bitcoin	3.04	yes	
-jensen huang	hn	2.99	no	RISING
-nvidia	hn	2.99	no	RISING
-chess	sn:chess	2.98	no	RISING
-nice	sn:chess	2.98	no	RISING
-back	sn:chess	2.98	no	RISING
-first expedition	sn:Animal_World	2.94	no	RISING
-south pole	sn:Animal_World	2.94	no	RISING
-the rising sun	sn:Stacker_Sports	2.91	no	RISING
-season	sn:Stacker_Sports	2.91	no	RISING
+beautiful non custodial	sn:bitcoin	3.06	yes	
+exchange	sn:bitcoin	3.06	yes	
+jensen huang	hn	3.04	no	RISING
+nvidia	hn	3.04	no	RISING
+open	hn	3.01	no	RISING
+washington	hn	3.01	no	RISING
+merry christmas eve	sn:events	3	no	RISING
+stackers	sn:events	3	no	RISING
+shrincs	sn:bitcoin	2.95	yes	
+explained	sn:bitcoin	2.95	yes	
+post	sn:bitcoin	2.95	yes	
+tell	hn	2.93	no	RISING
+merry christmas	hn	2.93	no	RISING
 pat mahomes	sn:Stacker_Sports	2.91	no	RISING
 brady	sn:Stacker_Sports	2.91	no	RISING
-neutrino	hn	2.83	no	RISING
-frontier	hn	2.83	no	RISING
-reasoning	hn	2.83	no	RISING
-price	sn:econ	2.81	no	RISING
+getting started	hn	2.85	yes	
+open models	hn	2.85	no	RISING
+price	sn:econ	2.85	no	RISING
+what it	sn:podcasts	2.79	no	RISING
+like to be	sn:podcasts	2.79	no	RISING
+dan heath	sn:podcasts	2.79	no	RISING
+federal reserve bank president	sn:podcasts	2.79	no	RISING
 christmas day turkey leg player prop parlay	sn:Stacker_Sports	2.79	no	RISING
-tell	hn	2.76	no	RISING
-merry christmas	hn	2.76	no	RISING
-there	sn:nostr	2.75	yes	
+there	sn:nostr	2.76	yes	
+nostr	sn:nostr	2.76	yes	
