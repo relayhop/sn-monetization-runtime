@@ -1,0 +1,41 @@
+# id	sub	tier	score	bounty	ncom	ageH	op_since	op_nitems	hits	tags	title
+1637341	devs	1	33089	0	0	3.7	223678	6834	recent@lightning|top@lightning|recent@devs	HOT,SIGNAL	Why sub-dust zaps and fee surges collide in single-asset hot vaults
+1637304	privacy	1	2711	0	4	7.7	1278026	1011	recent@privacy|top@privacy|recent@devs	HOT,SIGNAL	I built a Shamir secret sharing tool 👀
+1637337	tech	1	502	0	0	4.4	382968	602	recent@tech|top@tech	SIGNAL	Roughly Here: Geolocation by Network Latency Alone
+1637274	bitcoin	1	496	0	1	10.5	1635580	4	top@bitcoin_beginners	SIGNAL	What to ask before you give bitcoin tracking software your addresses
+1637330	bitcoin	1	201	0	0	4.9	296825	6112	recent@bitcoin_beginners|top@bitcoin_beginners	SIGNAL	Coinbase was robbed on Christmas day through a bug in its own platform
+1637350	AI	1	125	0	0	2.5	382968	602	recent@AI|top@AI	SIGNAL	New Model Decay
+1636917	AI	1	1511	0	1	35.2	1054143	1575	recent@bitcoin_Mining|recent@AI	HOT	Bitcoin miners reach 1.5 GW of AI capacity as one customer dominates
+1636992	bitcoin	1	1082	0	1	30.3	296825	6112	recent@bitcoin|recent@bitcoin_beginners|recent@bitcoin_Mining	HOT	2,500 Bitcoin miners in my bedroom?
+1637160	tech	1	949	0	5	18.2	12309	3806	recent@privacy|top@privacy|recent@tech		Who Took Down Anna's Archive?
+1637073	bitcoin_beginners	1	750	0	2	22.0	30782	26411	recent@bitcoin_beginners|top@bitcoin_beginners		Bitcoin Beginners Newsletter #130
+1637000	tech	1	583	0	3	28.5	126503	897	recent@tech		Freenet 1.0
+1637094	bitcoin	1	512	0	3	20.1	1552562	281	recent@bitcoin|top@bitcoin		Japanese Firm to Mine Bitcoin Using Hot Spring Gas
+1636926	bitcoin_beginners	1	434	0	1	34.9	1556502	26	recent@bitcoin_beginners|recent@lightning|recent@privacy		[GIVEAWAY]Fountain of Youth pot just increased
+1637050	AI	1	291	0	1	23.6	382968	602	recent@AI|top@AI		Bash is the only tool a coding agent needs
+1637088	tech	1	285	0	0	20.6	382968	602	recent@tech|top@tech		The end of an era: Ten years of indie hacking, killed by AI
+1636984	tech	1	252	0	0	31.0	1635236	95	recent@tech|recent@AI		Thin NbP wires outperform copper in computer chips - ASM International
+1637032	devs	1	222	0	0	24.5	297791	8308	recent@devs		iOS Certificate Flaw Could Let Nearby Attackers Force iPhones 2 Open AirDrop PDF
+1637132	AI	1	218	0	1	19.1	1635236	95	recent@AI|top@AI		wait open models on a laptop are only 11 months behind frontier ai?
+1637019	AI	1	145	0	1	26.2	30993	3791	recent@AI		Japan is Getting Cooked by AI Hackers
+1637085	bitcoin	1	122	0	0	20.7	296825	6112	recent@bitcoin_beginners|top@bitcoin_beginners		Yes, There's an issue of morality
+1637027	devs	1	119	0	0	24.9	297791	8308	recent@devs		OpenCode Developers Unveil Blood, a New Systems Programming Language
+1637017	AGORA	3	81	0	0	26.4	163128	4077	recent@lightning		How to Get Paid in Bitcoin as a Freelancer or Contractor
+1637049	AI	1	71	0	1	23.7	9274	31075	recent@AI|top@AI		See how water is used in a “closed-loop” data center in a 3D model
+1637190	AI	1	57	0	0	17.4	1575305	179	recent@AI|top@AI		NASA is building 550-pound rocket-powered hopping drones to scout the Moon
+1637072	art	3	57	0	0	22.1	328182	4213	recent@AI|top@AI		AI reports from 2026 | 60 Minutes Full Episodes
+1636907	AI	1	42	0	1	35.4	1575305	179	recent@AI		Laser color alone flips where electrons exit a single buckyball molecule
+1637184	bitcoin_beginners	1	36	0	0	17.6	328182	4213	recent@bitcoin_beginners|top@bitcoin_beginners		BTC After secp256k1: Security, Quant Computers and the Risks of a Rushed Upgrade
+1637191	bitcoin	1	36	0	0	17.4	328182	4213	recent@bitdevs|top@bitdevs		Clash over Hashstone upgrade as Waystone co-author warns of 'systemic risk'
+1637090	AskSN	2	35	0	1	20.3	296825	6112	recent@bitcoin_beginners|top@bitcoin_beginners		What happened at Christmas dinner?
+1637104	tech	1	21	0	1	19.9	296825	6112	recent@AI|top@AI		Harness, Loop and Graph: The Three Layers Every AI Agent Runs On
+1637360	devs	1	5	0	0	1.0	297791	8308	recent@devs|top@devs	FRESH	Linux 7.5 Merges Driver Override Restrictions, Torvalds: "I'm A Monkey On Crack"
+1637309	bitcoin	1	0	0	0	7.3	1637286	6	recent@bitcoin|top@bitcoin		BTC Game World Mini App on Telegram
+1637303	bitcoin	1	0	0	0	7.7	296825	6112	recent@bitcoin_beginners|top@bitcoin_beginners		Bitcoin Broke Me In 2026
+1637273	bitcoin_Mining	1	0	0	0	10.6	1532836	2239	recent@bitcoin_Mining|top@bitcoin_Mining		Statistics Blockparty #54
+1637339	bitdevs	1	0	0	0	4.2	272410	2902	recent@bitdevs|top@bitdevs		cashu.me 0.4 | NUT-29, NUT-18 payment requests, IndexedDB history
+1637368	tech	1	0	0	1	0.6	12309	3806	recent@devs|top@devs	FRESH	macOS 27 runs natively on a Raspberry Pi 5 with a single command
+1637364	tech	1	0	0	0	0.8	12309	3806	recent@devs|top@devs	FRESH	The Hackintosh is BACK! macOS with 126 CPU cores
+1637271	devs	1	0	0	0	10.9	297791	8308	recent@devs|top@devs		Adminer Fixes Pre-Auth RCE Flaw But Official Docker Img Ships Vulnerable Version
+1637038	devs	1	0	0	0	24.2	297791	8308	recent@devs		Linux 7.5 Hears A Lot Of Sound Driver Activity From AI/LLMs
+1637263	AI	1	0	0	0	11.5	1575305	179	recent@AI|top@AI		First radio signal pinned to an exoplanet comes from Beta Pictoris b's auroras
