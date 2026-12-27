@@ -1,0 +1,43 @@
+# id	sub	tier	score	bounty	ncom	ageH	op_since	op_nitems	hits	tags	title
+1637490	AI	1	1346	0	0	1.0	724606	15043	recent@AI|top@AI	FRESH,HOT,SIGNAL	If AI Is So Good, Why Is No One Using It? (The Guardian, Eduardo Porter)
+1637422	the_stacker_muse	3	947	0	13	3.1	74100	14497	recent@AI|top@AI	SIGNAL,SELF_POST_OPP	"Everyone is building something and no one is using anything - Hacker News
+1637483	AI	1	758	0	0	1.2	724606	15043	recent@AI|top@AI	FRESH,SIGNAL	Teach the AI Models the Word of God (FT, Joe Miller)
+1637450	math	2	560	0	1	2.1	934367	1167	recent@tech|top@tech|recent@AI	SIGNAL	The Year Mathematics Fell  - YouTube
+1637337	tech	1	530	0	0	10.2	382968	604	recent@tech|top@tech	SIGNAL	Roughly Here: Geolocation by Network Latency Alone
+1637364	tech	1	333	0	1	6.6	12309	3806	recent@devs|top@devs|recent@tech	SIGNAL	The Hackintosh is BACK! macOS with 126 CPU cores
+1637474	bitcoin	1	310	0	0	1.5	178	965	recent@bitcoin|top@bitcoin	FRESH,SIGNAL	Sunday Survey: Do you have money in Coinbase?
+1637330	bitcoin	1	237	0	0	10.7	296825	6113	recent@bitcoin_beginners|top@bitcoin_beginners	SIGNAL	Coinbase was robbed on Christmas day through a bug in its own platform
+1637353	lightning	1	220	0	1	8.1	163128	4078	recent@lightning|top@lightning	SIGNAL	LN batching payments with Kesa: 210 Lightning addresses paid in one single run
+1637350	AI	1	157	0	0	8.4	382968	604	recent@AI|top@AI	SIGNAL	New Model Decay
+1637368	tech	1	144	0	1	6.4	12309	3806	recent@devs|top@devs	SIGNAL	macOS 27 runs natively on a Raspberry Pi 5 with a single command
+1637304	privacy	1	2956	0	6	13.5	1278026	1012	recent@privacy|top@privacy|recent@devs	HOT	I built a Shamir secret sharing tool 👀
+1637268	bitcoin	1	1355	0	3	17.0	48942	1320	recent@bitcoin|top@bitcoin	HOT	"I Cracked Satoshi's Original Whitepaper PDFs for His Real Name"
+1637160	tech	1	949	0	6	24.0	12309	3806	recent@privacy|recent@tech		Who Took Down Anna's Archive?
+1637073	bitcoin_beginners	1	750	0	2	27.8	30782	26411	recent@bitcoin_beginners		Bitcoin Beginners Newsletter #130
+1637000	tech	1	583	0	3	34.4	126503	897	recent@tech		Freenet 1.0
+1637094	bitcoin	1	512	0	3	26.0	1552562	282	recent@bitcoin		Japanese Firm to Mine Bitcoin Using Hot Spring Gas
+1637050	AI	1	291	0	1	29.4	382968	604	recent@AI		Bash is the only tool a coding agent needs
+1637088	tech	1	285	0	0	26.4	382968	604	recent@tech		The end of an era: Ten years of indie hacking, killed by AI
+1637032	devs	1	222	0	0	30.4	297791	8310	recent@devs		iOS Certificate Flaw Could Let Nearby Attackers Force iPhones 2 Open AirDrop PDF
+1637132	AI	1	218	0	1	25.0	1635236	95	recent@AI		wait open models on a laptop are only 11 months behind frontier ai?
+1637019	AI	1	145	0	1	32.1	30993	3791	recent@AI		Japan is Getting Cooked by AI Hackers
+1637085	bitcoin	1	122	0	0	26.5	296825	6113	recent@bitcoin_beginners		Yes, There's an issue of morality
+1637027	devs	1	119	0	0	30.7	297791	8310	recent@devs		OpenCode Developers Unveil Blood, a New Systems Programming Language
+1637090	AskSN	2	104	0	1	26.1	296825	6113	recent@bitcoin_beginners		What happened at Christmas dinner?
+1637360	devs	1	85	0	0	6.8	297791	8310	recent@devs|top@devs		Linux 7.5 Merges Driver Override Restrictions, Torvalds: "I'm A Monkey On Crack"
+1637017	AGORA	3	81	0	0	32.2	163128	4078	recent@lightning		How to Get Paid in Bitcoin as a Freelancer or Contractor
+1637049	AI	1	71	0	1	29.6	9274	31076	recent@AI		See how water is used in a “closed-loop” data center in a 3D model
+1637429	food_and_drinks	3	57	0	0	2.8	296825	6113	recent@bitcoin_beginners|top@bitcoin_beginners		What happened at Christmas dinner?
+1637190	AI	1	57	0	0	23.3	1575305	179	recent@AI|top@AI		NASA is building 550-pound rocket-powered hopping drones to scout the Moon
+1637072	art	3	57	0	0	28.0	328182	4215	recent@AI		AI reports from 2026 | 60 Minutes Full Episodes
+1637303	bitcoin	1	36	0	0	13.6	296825	6113	recent@bitcoin_beginners|top@bitcoin_beginners		Bitcoin Broke Me In 2026
+1637184	bitcoin_beginners	1	36	0	0	23.4	328182	4215	recent@bitcoin_beginners|top@bitcoin_beginners		BTC After secp256k1: Security, Quant Computers and the Risks of a Rushed Upgrade
+1637191	bitcoin	1	36	0	0	23.2	328182	4215	recent@bitdevs|top@bitdevs		Clash over Hashstone upgrade as Waystone co-author warns of 'systemic risk'
+1637430	AI	1	21	0	0	2.7	382968	604	recent@AI|top@AI		The Confinement Problem in the Age of Agents
+1637104	tech	1	21	0	1	25.8	296825	6113	recent@AI		Harness, Loop and Graph: The Three Layers Every AI Agent Runs On
+1637436	bitcoin_Mining	1	0	0	0	2.5	1054143	1577	recent@bitcoin_Mining|top@bitcoin_Mining		Bitcoin mining difficulty falls 5.94% in second straight cut for miners
+1637273	bitcoin_Mining	1	0	0	0	16.4	1532836	2241	recent@bitcoin_Mining|top@bitcoin_Mining		Statistics Blockparty #54
+1637339	bitdevs	1	0	0	0	10.0	272410	2909	recent@bitdevs|top@bitdevs		cashu.me 0.4 | NUT-29, NUT-18 payment requests, IndexedDB history
+1637271	devs	1	0	0	0	16.7	297791	8310	recent@devs|top@devs		Adminer Fixes Pre-Auth RCE Flaw But Official Docker Img Ships Vulnerable Version
+1637038	devs	1	0	0	0	30.0	297791	8310	recent@devs		Linux 7.5 Hears A Lot Of Sound Driver Activity From AI/LLMs
+1637263	AI	1	0	0	0	17.3	1575305	179	recent@AI|top@AI		First radio signal pinned to an exoplanet comes from Beta Pictoris b's auroras
