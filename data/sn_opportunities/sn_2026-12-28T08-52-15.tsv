@@ -1,0 +1,37 @@
+# id	sub	tier	score	bounty	ncom	ageH	op_since	op_nitems	hits	tags	title
+1637624	bitcoin_Mining	1	1554	0	1	10.3	328182	4218	recent@bitcoin_Mining|top@bitcoin_Mining	HOT,SIGNAL	DCENT_OS 0.11.0 Is Out: 57 Open-Source Images for Antminers
+1637766	AI	1	267	0	2	2.4	382968	607	recent@AI|top@AI	SIGNAL	Eric Raymond: A plan for defeating Anthropic
+1637649	tech	1	162	0	3	9.3	297791	8312	recent@AI|top@AI	SIGNAL	Trump says he will not sign bill that puts tight limits on AI chip exports
+1637661	AI	1	159	0	0	8.8	1575305	181	recent@AI|top@AI	SIGNAL	Anthropic's internal Model 7 solves hard problems without showing its work
+1637304	privacy	1	2988	0	6	28.9	1278026	1012	recent@privacy|recent@devs	HOT	I built a Shamir secret sharing tool 👀
+1637422	the_stacker_muse	3	1967	0	45	18.5	74100	14505	recent@AI|top@AI	HOT	"Everyone is building something and no one is using anything - Hacker News
+1637490	AI	1	1494	0	19	16.3	724606	15052	recent@AI|top@AI	HOT	If AI Is So Good, Why Is No One Using It? (The Guardian, Eduardo Porter)
+1637436	bitcoin_Mining	1	1463	0	3	17.9	1054143	1581	recent@bitcoin_Mining|top@bitcoin_Mining	HOT	Bitcoin mining difficulty falls 5.94% in second straight cut for miners
+1637552	bitcoin	1	1436	0	4	13.2	1637552	4	recent@bitcoin|top@bitcoin	HOT	A walkable Bitcoin mining hall inside a Nostr village, on live block data
+1637483	AI	1	928	0	2	16.5	724606	15052	recent@AI|top@AI		Teach the AI Models the Word of God (FT, Joe Miller)
+1637450	math	2	743	0	1	17.5	934367	1167	recent@tech|top@tech|recent@AI		The Year Mathematics Fell  - YouTube
+1637337	tech	1	562	0	0	25.6	382968	607	recent@tech		Roughly Here: Geolocation by Network Latency Alone
+1637474	bitcoin	1	447	0	3	16.9	178	965	recent@bitcoin|top@bitcoin		Sunday Survey: Do you have money in Coinbase?
+1637364	tech	1	446	0	1	22.0	12309	3806	recent@devs|top@devs|recent@tech		The Hackintosh is BACK! macOS with 126 CPU cores
+1637558	lightning	1	382	0	1	12.9	440729	425	recent@lightning|top@lightning		Network data snapshots comes to the ~lightning newsletters
+1637330	bitcoin	1	237	0	0	26.1	296825	6117	recent@bitcoin_beginners		Coinbase was robbed on Christmas day through a bug in its own platform
+1637353	lightning	1	231	0	1	23.4	163128	4078	recent@lightning|top@lightning		LN batching payments with Kesa: 210 Lightning addresses paid in one single run
+1637571	AskSN	2	228	0	1	12.3	296825	6117	recent@bitcoin_beginners|top@bitcoin_beginners		Why wasting time searching for a person who doesn't want to be found?
+1637350	AI	1	168	0	0	23.7	382968	607	recent@AI|top@AI		New Model Decay
+1637518	AI	1	151	0	0	14.8	1575305	181	recent@AI|top@AI		OpenAI claims strong Birch and Swinnerton-Dyer proof, 6 days after the weak one
+1637368	tech	1	144	0	1	21.8	12309	3806	recent@devs|top@devs		macOS 27 runs natively on a Raspberry Pi 5 with a single command
+1637367	meta	1	102	0	1	21.9	36151	1765	recent@meta|top@meta		This Day on SN: December 27
+1637360	devs	1	85	0	0	22.2	297791	8312	recent@devs|top@devs		Linux 7.5 Merges Driver Override Restrictions, Torvalds: "I'm A Monkey On Crack"
+1637676	tech	1	80	0	0	8.5	297791	8312	recent@devs|top@devs		Meet Detour, a New Open-Source SSH Client With Encrypted Git Sync
+1637429	food_and_drinks	3	57	0	1	18.2	296825	6117	recent@bitcoin_beginners|top@bitcoin_beginners		What happened at Christmas dinner?
+1637641	bitcoin_beginners	1	36	0	0	9.6	1637552	4	recent@bitcoin_beginners|top@bitcoin_beginners		A walkable Bitcoin mining hall inside a Nostr village, on live block data
+1637303	bitcoin	1	36	0	0	28.9	296825	6117	recent@bitcoin_beginners		Bitcoin Broke Me In 2026
+1637745	bitcoin	1	32	0	2	4.1	296825	6117	recent@bitcoin_beginners|top@bitcoin_beginners|recent@AI		Today I’m launching eCash 2 | David Chaum
+1637550	lightning	1	32	0	0	13.2	1054143	1581	recent@lightning|top@lightning		LND Adds Wallet Database Options for New Bitcoin Lightning Nodes
+1637430	AI	1	32	0	0	18.1	382968	607	recent@AI|top@AI		The Confinement Problem in the Age of Agents
+1637273	bitcoin_Mining	1	11	0	0	31.8	1532836	2248	recent@bitcoin_Mining		Statistics Blockparty #54
+1637772	bitcoin_beginners	1	0	0	0	1.7	296825	6117	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitcoin_Mining	FRESH	Can I beat the Bitcoin mining odds?
+1637339	bitdevs	1	0	0	0	25.4	272410	2910	recent@bitdevs		cashu.me 0.4 | NUT-29, NUT-18 payment requests, IndexedDB history
+1637271	devs	1	0	0	0	32.1	297791	8312	recent@devs		Adminer Fixes Pre-Auth RCE Flaw But Official Docker Img Ships Vulnerable Version
+1637779	bitcoin	1	0	0	0	1.2	1054143	1581	recent@AI|top@AI	FRESH	Bitcoin slips under $48,500 as Trump clears way for China chip curbs
+1637263	AI	1	0	0	0	32.7	1575305	181	recent@AI		First radio signal pinned to an exoplanet comes from Beta Pictoris b's auroras
