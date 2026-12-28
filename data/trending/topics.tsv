@@ -1,42 +1,42 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2026-12-28T01:57:01.607Z; n=40
-bitcoin	sn:bitcoin_Mining,sn:bitcoin,sn:AGORA	8.65	yes	
-coinbase	sn:bitcoin	5.03	yes	
-christmas	hn,sn:bitcoin	3.77	yes	
-capitalism book club	sn:BooksAndArticles	3.62	no	RISING
-chapter	sn:BooksAndArticles	3.62	no	RISING
-glorious capitalist civilization	sn:BooksAndArticles	3.62	no	RISING
-shamir	sn:privacy	3.48	no	RISING
-everyone	sn:the_stacker_muse	3.25	yes	
-hacker news	sn:the_stacker_muse	3.25	yes	
+# generated 2026-12-28T12:50:08.399Z; n=40
+bitcoin	sn:bitcoin_Mining,sn:bitcoin	8.67	yes	
+anthropic	hn,sn:AI	7.98	yes	
+cuba	hn,sn:news	5.23	no	RISING
+trump	sn:news,sn:tech	4.79	yes	
+capitalism book club	sn:BooksAndArticles	3.96	no	RISING
+chapter	sn:BooksAndArticles	3.96	no	RISING
+glorious capitalist civilization	sn:BooksAndArticles	3.96	no	RISING
+everyone	sn:the_stacker_muse	3.29	yes	
+hacker news	sn:the_stacker_muse	3.29	yes	
+claude desktop	hn	3.24	no	RISING
+pulling	hn	3.19	no	RISING
+is out	sn:bitcoin_Mining	3.19	no	RISING
+open-source images	sn:bitcoin_Mining	3.19	no	RISING
+antminers	sn:bitcoin_Mining	3.19	no	RISING
 is so good	sn:AI	3.17	yes	
 why is no one using it	sn:AI	3.17	yes	
 the guardian	sn:AI	3.17	yes	
 eduardo porter	sn:AI	3.17	yes	
-nostr	sn:bitcoin	3.14	yes	
-is out	sn:bitcoin_Mining	3.13	no	RISING
-open-source images	sn:bitcoin_Mining	3.13	no	RISING
-antminers	sn:bitcoin_Mining	3.13	no	RISING
-pulling	hn	3.03	no	RISING
-new predyx market	sn:Stacker_Sports	2.98	no	RISING
-first	sn:Stacker_Sports	2.98	yes	
-coach fired	sn:Stacker_Sports	2.98	no	RISING
+nostr	sn:bitcoin	3.16	yes	
+new predyx market	sn:Stacker_Sports	3.03	no	RISING
+first	sn:Stacker_Sports	3.03	yes	
+coach fired	sn:Stacker_Sports	3.03	no	RISING
+exhausted	hn	2.99	no	RISING
 teach	sn:AI	2.97	yes	
 models	sn:AI	2.97	yes	
 word	sn:AI	2.97	yes	
 joe miller	sn:AI	2.97	yes	
-sunday	sn:Stacker_Sports	2.85	no	RISING
-discussion thread	sn:Stacker_Sports	2.85	no	RISING
-book	sn:BooksAndArticles	2.81	no	RISING
-filling	hn	2.78	no	RISING
-non-overlapping	hn	2.78	no	RISING
-the year mathematics fell	sn:math	2.76	yes	
-roughly here	sn:tech	2.75	yes	
-geolocation	sn:tech	2.75	yes	
-network latency alone	sn:tech	2.75	yes	
-new collision attacks	hn	2.74	no	RISING
-problem	sn:math	2.7	no	RISING
-json	hn	2.67	no	RISING
-huang	hn	2.67	no	RISING
-asahi linux progress linux	hn	2.67	no	RISING
-sunday survey	sn:bitcoin	2.65	yes	
+sunday	sn:Stacker_Sports	2.89	no	RISING
+discussion thread	sn:Stacker_Sports	2.89	no	RISING
+the year mathematics fell	sn:math	2.87	yes	
+new collision attacks	hn	2.8	no	RISING
+json	hn	2.78	no	RISING
+huang	hn	2.78	no	RISING
+linux	hn	2.76	no	RISING
+discipline	sn:HealthAndFitness	2.74	no	RISING
+doing difficult things can set us free	sn:HealthAndFitness	2.74	no	RISING
+jemima kelly	sn:HealthAndFitness	2.74	no	RISING
+gecko slide	sn:DIY	2.72	no	RISING
+open-source firmware	sn:DIY	2.72	no	RISING
+paper shelf tags	sn:DIY	2.72	no	RISING
