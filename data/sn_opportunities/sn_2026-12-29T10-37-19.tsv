@@ -1,0 +1,43 @@
+# id	sub	tier	score	bounty	ncom	ageH	op_since	op_nitems	hits	tags	title
+1638374	bitcoin	1	3844	0	6	5.6	5621	432	recent@bitcoin|top@bitcoin	HOT,SIGNAL	Paying My Bills with Bitcoin, No Exchange Needed
+1638336	bitcoin	1	1509	0	1	8.5	297791	8320	recent@bitcoin|top@bitcoin|recent@bitcoin_Mining	HOT,SIGNAL	Bitcoin mining difficulty heads for its first annual decline since 2009 launch
+1638258	tech	1	1501	0	1	11.2	272410	2924	recent@tech|top@tech	HOT,SIGNAL	KYC data breaches in the last 60 days
+1638359	tech	1	456	0	1	7.4	382968	616	recent@tech|top@tech	SIGNAL	Ansible Galaxy compromised in a zero-day attack
+1638372	AI	1	439	0	1	6.1	238412	522	recent@AI|top@AI	SIGNAL	Meta's muse agent is a commercial surveillance network
+1638358	bitcoin	1	384	0	1	7.4	74100	14520	recent@bitcoin|top@bitcoin|recent@bitdevs	SIGNAL	bloodmoney: Bitcoin node written in Blood - mutatrum
+1638317	bitcoin	1	306	0	0	9.0	178	966	recent@bitcoin|top@bitcoin	SIGNAL	Bitcoin Tech Talk #533: Research Fraud, Curley Effect, Mature Christianity++
+1638280	bitcoin	1	278	0	0	10.0	1552562	286	recent@bitcoin|top@bitcoin	SIGNAL	The Iran war tested crypto. Here's how Dubai and bitcoin fared
+1638427	meta	1	231	0	0	1.0	879734	10894	recent@security|top@security|recent@meta	FRESH,SIGNAL	Revived ~security
+1638244	AI	1	132	0	0	11.5	328182	4228	recent@AI|top@AI	SIGNAL	Research note: OpenAI perplexity shows a trend break, but we don’t see...
+1638274	AI	1	101	0	0	10.4	1575305	183	recent@AI|top@AI	SIGNAL	Baby universe cosmic strings may have briefly allowed trips into the past
+1638086	the_stacker_muse	3	5952	0	21	15.7	724606	15085	recent@AI|top@AI	HOT	Why I'm Quitting Drug Dealing (X, Peter McCormack)
+1637745	bitcoin	1	2270	0	8	29.8	296825	6119	recent@bitcoin|recent@bitcoin_beginners|recent@AI	HOT	Today I’m launching eCash 2 | David Chaum
+1637836	the_stacker_muse	3	1235	0	2	23.3	724606	15085	recent@AI|top@AI	HOT	I Miss Freshman English Class, BEFORE Chat (WSJ, Ruhan Gupta)
+1638065	tech	1	1116	0	0	16.4	51481	4438	recent@privacy|top@privacy|recent@devs	HOT	Claude Desktop Spyware - umber finch
+1637697	bitcoin	1	1064	0	1	32.0	382968	616	recent@bitcoin	HOT	RegScript: A register-based Bitcoin Script proposal for post-quantum signatures
+1637772	bitcoin_beginners	1	1047	0	1	27.4	296825	6119	recent@bitcoin_beginners|recent@bitcoin_Mining	HOT	Can I beat the Bitcoin mining odds?
+1637996	AI	1	858	0	4	18.4	74100	14520	recent@AI|top@AI		Why I back open weights even if superintelligence is coming. - Van Valkenburgh
+1637889	bitcoin	1	704	0	1	20.8	1598780	5	recent@bitcoin|top@bitcoin		Mempool highway vibes. When a block is found, the light turns green.
+1637848	bitcoin	1	662	0	0	22.6	272410	2924	recent@bitcoin|top@bitcoin		Mt. Gox moves 34,000 bitcoin after more than six months of inactivity
+1637766	AI	1	506	0	2	28.1	382968	616	recent@AI		Eric Raymond: A plan for defeating Anthropic
+1637852	tech	1	388	0	2	22.4	458256	5245	recent@tech|top@tech		China's Lab-Grown Diamonds Crush Natural Stone Prices
+1637926	bitcoin	1	360	0	0	19.7	74100	14520	recent@bitcoin|top@bitcoin		Hematite: Esplora and Electrum server for Bitcoin, written in Blood - Psycarlo
+1637962	bitcoin	1	354	0	1	19.1	1614395	31	recent@bitcoin|top@bitcoin		Bit Run, a small running app that pays sats: week of 28 Dec
+1637718	nostr	1	278	0	1	31.4	274757	76	recent@nostr		Coaster: a simple, lightweight Nostr signing extension with NWC Lightning wallet
+1638015	gaming	3	273	0	0	17.5	12309	3807	recent@devs|top@devs|recent@tech		Unreleased Nintendo Switch 2 homebrew puts PC games on the console
+1637661	AI	1	201	0	0	34.6	1575305	183	recent@AI		Anthropic's internal Model 7 solves hard problems without showing its work
+1638017	devs	1	170	0	0	17.4	297791	8320	recent@devs|top@devs		Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit
+1637649	tech	1	162	0	3	35.0	297791	8320	recent@AI		Trump says he will not sign bill that puts tight limits on AI chip exports
+1638251	AI	1	87	0	0	11.3	328182	4228	recent@AI|top@AI		Anthropic under fire for hoovering up metadata on Claude users
+1637676	tech	1	80	0	0	34.3	297791	8320	recent@devs		Meet Detour, a New Open-Source SSH Client With Encrypted Git Sync
+1637933	bitdevs	1	66	0	2	19.5	272410	2924	recent@bitdevs|top@bitdevs		Day 4 of Cashu Wrapped 2026
+1638062	AI	1	53	0	0	16.5	1575305	183	recent@AI|top@AI		A robotic Third Thumb got filed next to real fingers in the brain within a week
+1637877	AI	1	47	0	0	21.4	382968	616	recent@AI|top@AI		Using Codex for echolocation on a Pixel 8
+1638268	bitcoin	1	36	0	0	10.7	296825	6119	recent@bitcoin_beginners|top@bitcoin_beginners		9 New Features and Updates in the Fedi App This Holiday Season
+1637641	bitcoin_beginners	1	36	0	0	35.4	1637552	4	recent@bitcoin_beginners		A walkable Bitcoin mining hall inside a Nostr village, on live block data
+1638310	devs	1	36	0	0	9.1	297791	8320	recent@devs|top@devs		React2Shell Hacker Steals LiteLLM Master Key Creates Virtual Key With $1M Budget
+1637968	devs	1	36	0	0	19.0	297791	8320	recent@devs|top@devs		Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Checks
+1637894	tech	1	31	0	0	20.7	1635236	101	recent@devs|top@devs		Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE via WebSockets
+1638327	devs	1	21	0	0	8.8	297791	8320	recent@devs|top@devs		Hackers Backdoor 9 AdalFlow Releases on PyPI With Uninstallation Survive Stealer
+1638287	devs	1	0	0	0	9.6	297791	8320	recent@devs|top@devs		Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit
+1637900	tech	1	0	0	1	20.5	1635236	101	recent@devs|top@devs		Unpatched Cacti Auth Bypass Lets Anyone Create Admin Accounts (Nginx)
