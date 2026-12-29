@@ -66537,3 +66537,32 @@
 2026-12-29T18:18:37.305Z	1638546	bitcoin	1	164	0	0	3.6	328182	4237	recent@bitcoin_Mining|top@bitcoin_Mining	SIGNAL	Kazakhstan channels locally mined Bitcoin into state crypto reserve
 2026-12-29T18:18:37.305Z	1638444	devs	1	113	0	0	7.3	297791	8324	recent@devs|top@devs	SIGNAL	Hackers Breached Ansible Galaxy & Planted Code Targeting GitHub OAuth Tokens
 2026-12-29T18:18:37.305Z	1638449	devs	1	107	0	0	7.1	297791	8324	recent@devs|top@devs	SIGNAL	Endowus latest to be hit by data breach in wave of cyberattacks
+2026-12-29T18:44:08.951Z	1638427	meta	1	4531	0	6	9.1	879734	10906	recent@security|top@security|recent@meta	HOT,SIGNAL	Revived ~security
+2026-12-29T18:44:08.951Z	1638606	Politics_And_Law	3	4023	0	1	2.7	724606	15092	recent@econ|top@econ	HOT,SIGNAL	Sam Gregg's "The Civilization of Commerce" (WSJ, Furchgott-Roth)
+2026-12-29T18:44:08.951Z	1638491	bitcoin	1	3391	0	6	5.9	166	37342	recent@bitcoin|top@bitcoin	HOT,SIGNAL	A reminder from Oct 2024
+2026-12-29T18:44:08.951Z	1638557	bitcoin	1	1385	0	0	3.7	328182	4237	recent@bitcoin|top@bitcoin	HOT,SIGNAL	Release Bitcoin Core 32.2
+2026-12-29T18:44:08.951Z	1638508	bitcoin	1	1161	0	6	5.7	30782	26419	recent@bitcoin|top@bitcoin	HOT,SIGNAL	I2P change in core?
+2026-12-29T18:44:08.951Z	1638561	AI	1	1000	0	0	3.5	879734	10906	recent@AI|top@AI	HOT,SIGNAL	Google confirms hackers stole Gemini 4 AI model code in breach
+2026-12-29T18:44:08.951Z	1638501	bitcoin	1	984	0	0	5.8	3823	170	recent@bitcoin|top@bitcoin	SIGNAL	Has Lightning lived up to expectations? I asked Ben Arc of LNbits
+2026-12-29T18:44:08.951Z	1638456	security	1	966	0	1	7.3	879734	10906	recent@security|top@security	SIGNAL	Endowus: Cybersecurity Incident at 3rd Party Vendor Nightfall
+2026-12-29T18:44:08.951Z	1638673	bitcoin	1	832	0	0	0.8	74100	14527	recent@bitcoin|top@bitcoin	FRESH,SIGNAL	BFire - peer-to-peer market for physical goods and Bitcoin
+2026-12-29T18:44:08.951Z	1638644	tech	1	786	0	0	1.8	126503	899	recent@tech|top@tech	FRESH,SIGNAL	70% of the rare earth elements in aluminum refinery waste may be recoverable
+2026-12-29T18:44:08.951Z	1638562	bitcoin_beginners	1	781	0	9	3.5	328182	4237	recent@bitcoin_beginners|top@bitcoin_beginners	SIGNAL	Why do they keep releasing different versions of Bitcoin Core?
+2026-12-29T18:44:08.951Z	1638464	security	1	748	0	1	6.6	879734	10906	recent@security|top@security	SIGNAL	South Korea: 398,000 foreigners' personal information leaked
+2026-12-29T18:44:08.951Z	1638492	AI	1	553	0	4	5.9	9274	31151	recent@AI|top@AI|recent@econ	SIGNAL	Economist Peter St Onge AI 2027 Predictions: Bookmark This
+2026-12-29T18:44:08.951Z	1638551	Politics_And_Law	3	461	0	1	3.9	328182	4237	recent@econ|top@econ	SIGNAL	Getting Government Contracts Is the New Government Efficiency
+2026-12-29T18:44:08.952Z	1638600	tech	1	440	0	0	2.8	382968	619	recent@tech|top@tech	SIGNAL	Can You Trust Your VPN? An Audit of 281 Android VPN Apps
+2026-12-29T18:44:08.952Z	1638489	security	1	354	0	0	6.0	163128	4080	recent@security|top@security|recent@Design	SIGNAL	YubiKey 5C & 5 NFC Review: Hardware Security Keys Tested
+2026-12-29T18:44:08.952Z	1638583	bitcoin_Mining	1	351	0	0	3.1	9274	31151	recent@bitcoin_Mining|top@bitcoin_Mining	SIGNAL	Hashrate Index Roundup: December 28, 2026
+2026-12-29T18:44:08.952Z	1638552	bitcoin	1	335	0	4	3.8	74100	14527	recent@bitcoin|top@bitcoin|recent@bitdevs	SIGNAL	bwk-bitcoin: bwk, a Rust wallet kit, and Reckless
+2026-12-29T18:44:08.952Z	1638623	gaming	3	234	0	0	2.4	272410	2933	recent@bitcoin|top@bitcoin|recent@bitdevs	SIGNAL	Calle built an offline encrypted mesh gaming engine for Bitchat
+2026-12-29T18:44:08.952Z	1638588	AI	1	229	0	0	3.1	297791	8324	recent@devs|top@devs|recent@AI	SIGNAL	Google says attacker stole code of two Gemini AI models in data breach
+2026-12-29T18:44:08.952Z	1638672	bitcoin	1	202	0	0	0.8	1638657	3	recent@bitcoin|top@bitcoin	FRESH,SIGNAL	Solzhenitsyn and Bitcoin
+2026-12-29T18:44:08.952Z	1638537	science	2	198	0	0	4.3	382968	619	recent@science|top@science	SIGNAL	Playing a vinyl record with an iPhone camera
+2026-12-29T18:44:08.952Z	1638498	AI	1	182	0	0	5.9	382968	619	recent@AI|top@AI	SIGNAL	DrawerLLM: Always-on local AI server for Android
+2026-12-29T18:44:08.952Z	1638546	bitcoin	1	164	0	0	4.1	328182	4237	recent@bitcoin_Mining|top@bitcoin_Mining	SIGNAL	Kazakhstan channels locally mined Bitcoin into state crypto reserve
+2026-12-29T18:44:08.952Z	1638419	news	2	129	0	0	10.1	1054143	1589	recent@news|top@news	SIGNAL	Japan executes two death-row inmates
+2026-12-29T18:44:08.952Z	1638444	devs	1	113	0	0	7.8	297791	8324	recent@devs|top@devs	SIGNAL	Hackers Breached Ansible Galaxy & Planted Code Targeting GitHub OAuth Tokens
+2026-12-29T18:44:08.952Z	1638485	charts_and_maps	2	110	0	1	6.2	458256	5246	recent@charts_and_maps|top@charts_and_maps	SIGNAL	La Liga Team of the Year 2026 By Sofascore
+2026-12-29T18:44:08.952Z	1638650	Politics_And_Law	3	110	0	2	1.5	272410	2933	recent@ideasfromtheedge|top@ideasfromtheedge	FRESH,SIGNAL	So 4 days after the DOJ refused to hand over the Epstein files, Trump bombs Cuba
+2026-12-29T18:44:08.952Z	1638449	devs	1	107	0	0	7.6	297791	8324	recent@devs|top@devs	SIGNAL	Endowus latest to be hit by data breach in wave of cyberattacks
