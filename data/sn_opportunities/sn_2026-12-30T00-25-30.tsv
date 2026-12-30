@@ -1,0 +1,101 @@
+# id	sub	tier	score	bounty	ncom	ageH	op_since	op_nitems	hits	tags	title
+1638606	Politics_And_Law	3	4023	0	8	8.4	724606	15100	recent@econ|top@econ	HOT,SIGNAL,SELF_POST_OPP	Sam Gregg's "The Civilization of Commerce" (WSJ, Furchgott-Roth)
+1638491	bitcoin	1	3402	0	9	11.6	166	37342	recent@bitcoin|top@bitcoin	HOT,SIGNAL	A reminder from Oct 2024
+1638796	AI	1	3308	0	2	2.7	724606	15100	recent@AI|top@AI|recent@econ	HOT,SIGNAL	Will We All Go Together When We Go? (Quillette, Steven Pinker)
+1638583	bitcoin_Mining	1	1398	0	0	8.8	9274	31156	recent@bitcoin_Mining|top@bitcoin_Mining	HOT,SIGNAL	Hashrate Index Roundup: December 28, 2026
+1638557	bitcoin	1	1396	0	0	9.4	328182	4244	recent@bitcoin|top@bitcoin	HOT,SIGNAL	Release Bitcoin Core 32.2
+1638489	security	1	1365	0	0	11.7	163128	4080	recent@security|top@security|recent@Design	HOT,SIGNAL	YubiKey 5C & 5 NFC Review: Hardware Security Keys Tested
+1638561	AI	1	1280	0	2	9.2	879734	10917	recent@AI|top@AI	HOT,SIGNAL	Google confirms hackers stole Gemini 4 AI model code in breach
+1638546	bitcoin	1	1175	0	0	9.8	328182	4244	recent@bitcoin|top@bitcoin|recent@bitcoin_Mining	HOT,SIGNAL	Kazakhstan channels locally mined Bitcoin into state crypto reserve
+1638508	bitcoin	1	1172	0	6	11.4	30782	26419	recent@bitcoin|top@bitcoin	HOT,SIGNAL	I2P change in core?
+1638703	gaming	3	1038	0	1	5.3	74100	14534	recent@bitcoin|top@bitcoin	HOT,SIGNAL	Satoshi Settlers · The living atlas (2001)
+1638686	bitcoin	1	1011	0	1	5.9	12309	3808	recent@bitcoin|top@bitcoin|recent@bitcoin_Mining	HOT,SIGNAL	China plans to ban Bitcoin mining hardware production, sales, and storage
+1638559	bitcoin_Mining	1	1011	0	0	9.3	1054143	1589	recent@bitcoin_Mining|top@bitcoin_Mining	HOT,SIGNAL	Putin signs law imposing up to five years in prison for illegal crypto mining
+1638501	bitcoin	1	995	0	1	11.5	3823	170	recent@bitcoin|top@bitcoin	SIGNAL	Has Lightning lived up to expectations? I asked Ben Arc of LNbits
+1638673	bitcoin	1	843	0	1	6.5	74100	14534	recent@bitcoin|top@bitcoin	SIGNAL	BFire - peer-to-peer market for physical goods and Bitcoin
+1638562	bitcoin_beginners	1	792	0	9	9.2	328182	4244	recent@bitcoin_beginners|top@bitcoin_beginners	SIGNAL	Why do they keep releasing different versions of Bitcoin Core?
+1638644	tech	1	786	0	0	7.5	126503	899	recent@tech|top@tech	SIGNAL	70% of the rare earth elements in aluminum refinery waste may be recoverable
+1638725	AskSN	2	708	0	13	4.8	74100	14534	recent@bitcoin|top@bitcoin|recent@AskSN	SIGNAL,SELF_POST_OPP	I need to buy a 2TB SSD, what's your favorite brand?
+1638783	charts_and_maps	2	604	0	2	3.3	140698	1091	recent@charts_and_maps|top@charts_and_maps	SIGNAL	Europe’s Homeownership Divide 🇪🇺
+1638738	Politics_And_Law	3	573	0	3	4.4	724606	15100	recent@econ|top@econ	SIGNAL	America Used To Be Exceptional: In 2027, It's Becoming Normal (FT, Rana)
+1638492	AI	1	553	0	4	11.6	9274	31156	recent@AI|top@AI|recent@econ	SIGNAL	Economist Peter St Onge AI 2027 Predictions: Bookmark This
+1638809	lightning	1	506	0	0	2.4	263526	1333	recent@lightning|top@lightning	SIGNAL	What's your main Lightning setup?
+1638551	Politics_And_Law	3	461	0	2	9.6	328182	4244	recent@econ|top@econ	SIGNAL	Getting Government Contracts Is the New Government Efficiency
+1638600	tech	1	440	0	0	8.5	382968	619	recent@tech|top@tech	SIGNAL	Can You Trust Your VPN? An Audit of 281 Android VPN Apps
+1638741	charts_and_maps	2	401	0	1	4.3	328182	4244	recent@charts_and_maps|top@charts_and_maps	SIGNAL	Cuba Has the World’s Fifth-Largest Cobalt Reserves
+1638864	tech	1	396	0	0	0.3	1638864	2	recent@tech|top@tech	FRESH,SIGNAL	Super Fast Android Wallet: Flick Wallet v0.7.3 (Android): 0.54 s cold start
+1638552	bitcoin	1	346	0	4	9.5	74100	14534	recent@bitcoin|top@bitcoin|recent@bitdevs	SIGNAL	bwk-bitcoin: bwk, a Rust wallet kit, and Reckless
+1638672	bitcoin	1	286	0	6	6.5	1638657	4	recent@bitcoin|top@bitcoin	SIGNAL	Solzhenitsyn and Bitcoin
+1638588	AI	1	261	0	0	8.8	297791	8325	recent@devs|top@devs|recent@AI	SIGNAL	Google says attacker stole code of two Gemini AI models in data breach
+1638623	gaming	3	234	0	0	8.1	272410	2939	recent@bitcoin|top@bitcoin|recent@bitdevs	SIGNAL	Calle built an offline encrypted mesh gaming engine for Bitchat
+1638787	bitcoin	1	224	0	2	3.1	1071424	5	recent@bitcoin|top@bitcoin	SIGNAL	Not your entropy, not your coins
+1638537	science	2	198	0	0	10.0	382968	619	recent@science|top@science	SIGNAL	Playing a vinyl record with an iPhone camera
+1638498	AI	1	182	0	0	11.6	382968	619	recent@AI|top@AI	SIGNAL	DrawerLLM: Always-on local AI server for Android
+1638655	AI	1	111	0	1	7.0	297791	8325	recent@AI|top@AI	SIGNAL	House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February
+1638721	AI	1	110	0	0	4.8	1627637	16	recent@AI|top@AI	SIGNAL	We made a 48-second animated explainer for Zappi (Agent Wallets)
+1638485	charts_and_maps	2	110	0	1	11.9	458256	5246	recent@charts_and_maps|top@charts_and_maps	SIGNAL	La Liga Team of the Year 2026 By Sofascore
+1638650	Politics_And_Law	3	110	0	2	7.2	272410	2939	recent@ideasfromtheedge|top@ideasfromtheedge	SIGNAL	So 4 days after the DOJ refused to hand over the Epstein files, Trump bombs Cuba
+1638374	bitcoin	1	6969	0	26	19.4	5621	440	recent@bitcoin|top@bitcoin	HOT	Paying My Bills with Bitcoin, No Exchange Needed
+1638086	the_stacker_muse	3	5970	0	21	29.5	724606	15100	recent@AI|recent@econ|recent@BooksAndArticles	HOT	Why I'm Quitting Drug Dealing (X, Peter McCormack)
+1638427	meta	1	4592	0	7	14.8	879734	10917	recent@security|top@security|recent@meta	HOT	Revived ~security
+1637868	chess	3	3925	0	12	35.6	724606	15100	recent@econ|recent@BooksAndArticles	HOT,SELF_POST_OPP	AI, Chess, and Obsolete Knowledge Workers
+1638067	BooksAndArticles	2	3919	0	3	30.1	724606	15100	recent@econ|recent@BooksAndArticles	HOT	Capitalism Book Club #13: Interlude—"Capitalism" Is What You Call What You Hate
+1638025	Politics_And_Law	3	3362	0	11	31.1	724606	15100	recent@econ	HOT,SELF_POST_OPP	America Has a Productivity Miracle—No, It's Not What You Think (The Economist)
+1638258	tech	1	2085	0	2	25.0	272410	2939	recent@tech|recent@charts_and_maps	HOT	KYC data breaches in the last 60 days
+1638336	bitcoin	1	1879	0	2	22.3	297791	8325	recent@bitcoin|top@bitcoin|recent@bitcoin_Mining	HOT	Bitcoin mining difficulty heads for its first annual decline since 2009 launch
+1638464	security	1	1759	0	2	12.3	879734	10917	recent@security|top@security	HOT	South Korea: 398,000 foreigners' personal information leaked
+1638375	BooksAndArticles	2	1660	0	7	19.1	104755	13747	recent@Construction_and_Engineering|top@Construction_and_Engineering|recent@BooksAndArticles	HOT,SELF_POST_OPP	New Singapore Library
+1638065	tech	1	1137	0	0	30.2	51481	4440	recent@privacy|recent@devs|recent@tech	HOT	Claude Desktop Spyware - umber finch
+1638456	security	1	977	0	1	13.0	879734	10917	recent@security|top@security		Endowus: Cybersecurity Incident at 3rd Party Vendor Nightfall
+1638132	charts_and_maps	2	938	0	1	28.6	401865	8946	recent@science|recent@charts_and_maps		Chart: 70 Years of the Space Race
+1637996	AI	1	858	0	4	32.2	74100	14534	recent@AI		Why I back open weights even if superintelligence is coming. - Van Valkenburgh
+1637889	bitcoin	1	704	0	1	34.6	1598780	5	recent@bitcoin		Mempool highway vibes. When a block is found, the light turns green.
+1638328	charts_and_maps	2	688	0	1	22.6	402772	22837	recent@charts_and_maps|top@charts_and_maps		Countries Attacked by the U.S. Since 1941
+1637984	news	2	620	0	0	32.4	1496949	31	recent@news		US Google Trends "Can't Afford Food" surging
+1637928	charts_and_maps	2	512	0	4	33.4	328182	4244	recent@econ|recent@charts_and_maps		The GDP growth of every country in 2027
+1638372	AI	1	501	0	6	19.9	238412	525	recent@AI|top@AI		Meta's muse agent is a commercial surveillance network
+1638359	tech	1	456	0	1	21.2	382968	619	recent@tech|top@tech		Ansible Galaxy compromised in a zero-day attack
+1638051	BooksAndArticles	2	409	0	0	30.5	328182	4244	recent@econ|recent@BooksAndArticles		Echoes of Adam Smith in A Christmas Carol
+1638358	bitcoin	1	390	0	1	21.2	74100	14534	recent@bitcoin|top@bitcoin|recent@bitdevs		bloodmoney: Bitcoin node written in Blood - mutatrum
+1638045	charts_and_maps	2	389	0	2	30.7	328182	4244	recent@Stacker_Stocks|recent@charts_and_maps		The World’s 30 Biggest Defense Companies
+1638001	Stacker_Stocks	2	379	0	0	32.0	402772	22837	recent@Stacker_Stocks		Strategy Buys 0 Bitcoin but Repurchases $243 Million of STRC
+1637926	bitcoin	1	360	0	0	33.5	74100	14534	recent@bitcoin		Hematite: Esplora and Electrum server for Bitcoin, written in Blood - Psycarlo
+1638005	Stacker_Stocks	2	359	0	1	31.8	402772	22837	recent@Stacker_Stocks		Strive Acquires 94 BTC, Total Holdings 44,444 BTC Now
+1637962	bitcoin	1	354	0	2	32.9	1614395	32	recent@bitcoin		Bit Run, a small running app that pays sats: week of 28 Dec
+1637983	Memes	2	349	0	4	32.4	36151	1768	recent@Memes		Meme Monday - Top Meme Goes in the Newsletter
+1638317	bitcoin	1	306	0	0	22.8	178	966	recent@bitcoin|top@bitcoin		Bitcoin Tech Talk #533: Research Fraud, Curley Effect, Mature Christianity++
+1638325	Photography	3	302	0	1	22.6	984933	3275	recent@history|top@history		Three children sitting on a snow sled, circa 1940's.
+1638334	Stacker_Stocks	2	288	0	0	22.3	1054143	1589	recent@Stacker_Stocks|top@Stacker_Stocks		Wall Street’s value stocks beat growth by widest margin in decades
+1638280	bitcoin	1	278	0	1	23.8	1552562	288	recent@bitcoin|top@bitcoin		The Iran war tested crypto. Here's how Dubai and bitcoin fared
+1638015	gaming	3	273	0	0	31.3	12309	3808	recent@devs|recent@tech|recent@AI		Unreleased Nintendo Switch 2 homebrew puts PC games on the console
+1638017	devs	1	170	0	0	31.2	297791	8325	recent@devs		Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit
+1638039	econ	2	158	0	2	30.7	12582	1706	recent@econ		Is the Federal Reserve stockpiling drones?
+1638244	AI	1	132	0	0	25.3	328182	4244	recent@AI		Research note: OpenAI perplexity shows a trend break, but we don’t see...
+1638419	news	2	129	0	0	15.8	1054143	1589	recent@news|top@news		Japan executes two death-row inmates
+1638339	AskSN	2	126	0	1	22.1	1532836	2270	recent@AskSN|top@AskSN		Is this the most famous BTC faucet?🫶🫶✍️✍️🙏🙏
+1638169	Design	2	119	0	0	27.6	383547	4389	recent@Design		iPhone Emulator
+1638362	tech	1	117	0	1	21.1	272410	2939	recent@news|top@news		Chinese inventor turns Green Goblin’s hoverboard into reality
+1638444	devs	1	113	0	0	13.5	297791	8325	recent@devs|top@devs		Hackers Breached Ansible Galaxy & Planted Code Targeting GitHub OAuth Tokens
+1638251	AI	1	108	0	0	25.1	328182	4244	recent@AI		Anthropic under fire for hoovering up metadata on Claude users
+1638449	devs	1	107	0	0	13.3	297791	8325	recent@devs|top@devs		Endowus latest to be hit by data breach in wave of cyberattacks
+1638077	math	2	106	0	1	29.8	328182	4244	recent@math		She Legally Cheated Lottery 4 Times for $20 Million Using a Paper
+1638274	AI	1	101	0	0	24.2	1575305	185	recent@AI|recent@ideasfromtheedge		Baby universe cosmic strings may have briefly allowed trips into the past
+1638863	AI	1	99	0	1	0.4	1575305	185	recent@AI|top@AI|recent@ideasfromtheedge	FRESH	Anonymous 18M-line AI proof claims a big chunk of the Langlands program
+1638739	tech	1	79	0	0	4.3	297791	8325	recent@devs|top@devs|recent@AI		FBI investigates theft of Google’s state of the art AI model
+1637939	math	2	73	0	0	33.3	328182	4244	recent@math		🇰🇷 SK unveils post-quantum cryptography plans for financial and crypto sectors
+1638467	gaming	3	72	0	1	12.3	9274	31156	recent@history|top@history		Xikipedia History: Resident Evil -Code Veronica
+1637933	bitdevs	1	66	0	2	33.3	272410	2939	recent@bitdevs		Day 4 of Cashu Wrapped 2026
+1638563	AI	1	62	0	0	9.2	1635236	106	recent@AI|top@AI		AIs gift to workers in 2027 could be more security holes to patch
+1637968	devs	1	57	0	0	32.8	297791	8325	recent@devs		Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Checks
+1638629	Design	2	57	0	1	8.0	383547	4389	recent@Design|top@Design		AI design process
+1638062	AI	1	53	0	0	30.3	1575305	185	recent@AI|recent@ideasfromtheedge		A robotic Third Thumb got filed next to real fingers in the brain within a week
+1637877	AI	1	47	0	0	35.2	382968	619	recent@AI		Using Codex for echolocation on a Pixel 8
+1638285	tech	1	46	0	0	23.6	297791	8325	recent@news|top@news		Singapore charges Megaspeed over $162 million in alleged criminal proceeds
+1637955	news	2	46	0	0	33.0	272410	2939	recent@news		6 wounded in shooting at California Sikh temple
+1638731	security	1	41	0	0	4.5	328182	4244	recent@security|top@security		Preventing Harvest-Now-Decrypt-Later Attacks with a Post-Quantum Payjoin Upgrade
+1638441	bitcoin	1	36	0	0	13.6	238412	525	recent@bitcoin_beginners|top@bitcoin_beginners		Time to exit the matrix
+1638268	bitcoin	1	36	0	0	24.5	296825	6119	recent@bitcoin_beginners		9 New Features and Updates in the Fedi App This Holiday Season
+1638310	devs	1	36	0	0	22.9	297791	8325	recent@devs|top@devs		React2Shell Hacker Steals LiteLLM Master Key Creates Virtual Key With $1M Budget
+1637899	tech	1	36	0	0	34.3	458256	5246	recent@science		Why are pigs used in research?
+1638854	news	2	36	0	0	0.6	272410	2939	recent@news|top@news	FRESH	Díaz-Canel: U.S. attack was a "cowardly, illegal" act based on lies
+1638384	bitcoin	1	36	0	0	17.3	238412	525	recent@BooksAndArticles|top@BooksAndArticles		Is Bitcoin Dead?
