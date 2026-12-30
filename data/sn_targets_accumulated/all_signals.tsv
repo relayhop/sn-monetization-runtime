@@ -66681,3 +66681,17 @@
 2026-12-30T14:04:49.892Z	1639035	movies	3	119	0	0	3.2	296825	6120	recent@movies|top@movies	SIGNAL	Documentary Film Grants - Alter-Ciné (2025)
 2026-12-30T14:04:49.892Z	1638934	privacy	1	117	0	0	11.7	1054143	1593	recent@privacy|top@privacy	SIGNAL	Anthropic ends Claude data collection test from desktops after privacy backlash
 2026-12-30T14:04:49.892Z	1638964	ideasfromtheedge	2	100	0	1	8.7	1575305	186	recent@ideasfromtheedge|top@ideasfromtheedge	SIGNAL	Mushrooms in a Manchester band are playing keyboards through robot arms
+2026-12-30T15:58:38.663Z	1639014	AI	1	3204	0	5	5.8	724606	15109	recent@AI|top@AI|recent@econ	HOT,SIGNAL	AI-Quantum Fears Killed Bitcoin This Year (FT, Nikou Asgari)
+2026-12-30T15:58:38.663Z	1639022	Politics_And_Law	3	3042	0	1	5.6	724606	15109	recent@econ|top@econ	HOT,SIGNAL	Yes, the Industrial Revolution Raised Living Standards (SlowBoring, Yglesias)
+2026-12-30T15:58:38.663Z	1639080	bitcoin	1	1322	0	5	3.0	3823	171	recent@bitcoin|top@bitcoin	HOT,SIGNAL	Ben Arc on the LNbits hack, AI hackers vs legacy systems, and fungibility
+2026-12-30T15:58:38.663Z	1638982	AI	1	1254	0	9	8.3	382968	630	recent@AI|top@AI	HOT,SIGNAL	Most of your Claude bill is probably the model rereading the conversation
+2026-12-30T15:58:38.663Z	1639154	security	1	1003	0	0	0.7	74100	14539	recent@bitcoin|top@bitcoin|recent@security	FRESH,HOT,SIGNAL	"We now comfortably beat Pollard’s rho for P-521" - asanso
+2026-12-30T15:58:38.663Z	1639042	security	1	936	0	2	4.9	879734	10935	recent@security|top@security	SIGNAL	Taiwan: Govt launches lookup service after data breach
+2026-12-30T15:58:38.663Z	1639128	devs	1	554	0	0	1.2	74100	14539	recent@devs|top@devs	FRESH,SIGNAL	mastbound: local-only website blocker for Brave and Chromium - NicolasDorier
+2026-12-30T15:58:38.663Z	1639133	security	1	514	0	0	1.1	74100	14539	recent@security|top@security	FRESH,SIGNAL	glibc local root bug, CVE-2026-136270 · Wakefield
+2026-12-30T15:58:38.663Z	1639085	chess	3	488	0	0	2.6	724606	15109	recent@econ|top@econ	SIGNAL	1777: New Den All-Time High, and Stagnating Chess Reflections
+2026-12-30T15:58:38.663Z	1639017	Politics_And_Law	3	392	0	0	5.7	13531	1778	recent@econ|top@econ	SIGNAL	Getting Government Contracts Is the New Government Efficiency
+2026-12-30T15:58:38.663Z	1639038	meta	1	335	0	3	5.0	36151	1769	recent@meta|top@meta	SIGNAL	This Day on SN: December 30
+2026-12-30T15:58:38.663Z	1639059	Stacker_Stocks	2	191	0	4	3.8	9274	31199	recent@Stacker_Stocks|top@Stacker_Stocks	SIGNAL	Daily Stock Discussion ~Stacker_Stocks
+2026-12-30T15:58:38.663Z	1639144	Construction_and_Engineering	2	119	0	0	0.8	9274	31199	recent@econ|top@econ|recent@Construction_and_Engineering	FRESH,SIGNAL	Louisiana Megaprojects Fuel Construction Job Surge
+2026-12-30T15:58:38.663Z	1638964	ideasfromtheedge	2	100	0	1	10.6	1575305	186	recent@ideasfromtheedge|top@ideasfromtheedge	SIGNAL	Mushrooms in a Manchester band are playing keyboards through robot arms
