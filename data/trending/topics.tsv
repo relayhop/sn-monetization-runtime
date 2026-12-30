@@ -1,42 +1,42 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2026-12-30T11:35:35.772Z; n=40
-bitcoin	sn:bitcoin	11.5	yes	
-show	hn	6.01	no	RISING
-europe	hn,sn:charts_and_maps	5.67	no	RISING
-movies	sn:movies	3.83	no	RISING
-watched	sn:movies	3.83	no	RISING
-sam gregg	sn:Politics_And_Law	3.61	no	RISING
-the civilization	sn:Politics_And_Law	3.61	no	RISING
-commerce	sn:Politics_And_Law	3.61	no	RISING
-furchgott-roth	sn:Politics_And_Law	3.61	no	RISING
-will we all go together when we go	sn:AI	3.53	yes	
-quillette	sn:AI	3.53	yes	
-steven pinker	sn:AI	3.53	yes	
-google	sn:AI	3.38	yes	
-gemini	sn:AI	3.38	yes	
-putin	sn:bitcoin_Mining	3.31	no	RISING
-south korea	sn:security	3.28	no	RISING
-unauthorized	hn	3.23	no	RISING
-last	sn:Stacker_Sports	3.19	no	RISING
-release bitcoin core	sn:bitcoin	3.18	yes	
-review	sn:security	3.15	no	RISING
-hardware security keys tested	sn:security	3.15	no	RISING
-hashrate index roundup	sn:bitcoin_Mining	3.15	no	RISING
-december	sn:bitcoin_Mining	3.15	yes	
-kazakhstan	sn:bitcoin	3.11	yes	
-satoshi settlers	sn:gaming	3.11	yes	
-year-old	hn	3.07	no	RISING
-roethlisberger	sn:Stacker_Sports	3.05	no	RISING
-gronkowski	sn:Stacker_Sports	3.05	no	RISING
-adrian peterson	sn:Stacker_Sports	3.05	no	RISING
-richard sherman among	sn:Stacker_Sports	3.05	no	RISING
-finalists	sn:Stacker_Sports	3.05	no	RISING
-china	sn:bitcoin	3.01	yes	
-has lightning	sn:bitcoin	3	yes	
-ben arc	sn:bitcoin	3	yes	
-peer-to	sn:bitcoin	2.93	yes	
-bitcoin core	sn:bitcoin_beginners	2.9	no	RISING
-tough	sn:Stacker_Sports	2.9	no	RISING
-cards	sn:Stacker_Sports	2.9	no	RISING
-electricity	hn	2.88	no	RISING
-live	hn	2.88	no	RISING
+# generated 2026-12-30T21:50:04.339Z; n=40
+robin wigglesworth	sn:Politics_And_Law,sn:econ	6.03	no	RISING
+what	sn:meta,sn:lightning	5.3	yes	
+claude	sn:AI,sn:privacy	5.17	yes	
+anthropic	hn,sn:privacy	4.61	no	RISING
+windows	hn	4.57	no	RISING
+movies	sn:movies	3.98	no	RISING
+watched	sn:movies	3.98	no	RISING
+capitalism book club	sn:BooksAndArticles	3.8	no	RISING
+chapter	sn:BooksAndArticles	3.8	no	RISING
+rebellions	sn:BooksAndArticles	3.8	no	RISING
+quantum fears killed bitcoin this year	sn:AI	3.51	yes	
+nikou asgari	sn:AI	3.51	yes	
+industrial revolution raised living standards	sn:Politics_And_Law	3.48	no	RISING
+yglesias	sn:Politics_And_Law	3.48	no	RISING
+ben arc	sn:bitcoin	3.12	yes	
+most	sn:AI	3.1	yes	
+debt crisis	sn:Politics_And_Law	3.06	no	RISING
+already here	sn:Politics_And_Law	3.06	no	RISING
+atlantic	sn:Politics_And_Law	3.06	no	RISING
+pollard	sn:security	3.04	yes	
+waystone updates	sn:bitcoin	3.04	yes	
+taiwan	sn:security	3.04	no	RISING
+govt	sn:security	3.04	no	RISING
+full disk access	hn	3.02	no	RISING
+debt crisis isn	sn:econ	2.97	no	RISING
+coming	sn:econ	2.97	no	RISING
+here	sn:econ	2.97	yes	
+tough	sn:Stacker_Sports	2.94	no	RISING
+cards	sn:Stacker_Sports	2.94	no	RISING
+bank	sn:security	2.87	no	RISING
+india	sn:security	2.87	no	RISING
+chinese intelligence used lawyer	sn:Politics_And_Law	2.87	no	RISING
+target	sn:Politics_And_Law	2.87	no	RISING
+diplomats with sex	sn:Politics_And_Law	2.87	no	RISING
+ladybird	hn	2.85	no	RISING
+pick	sn:Stacker_Sports	2.84	no	RISING
+week	sn:Stacker_Sports	2.84	no	RISING
+hot take	sn:Stacker_Sports	2.84	no	RISING
+local-only	sn:devs	2.74	no	RISING
+brave	sn:devs	2.74	no	RISING
