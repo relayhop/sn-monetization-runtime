@@ -1,42 +1,42 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2026-12-30T21:50:04.339Z; n=40
-robin wigglesworth	sn:Politics_And_Law,sn:econ	6.03	no	RISING
-what	sn:meta,sn:lightning	5.3	yes	
-claude	sn:AI,sn:privacy	5.17	yes	
-anthropic	hn,sn:privacy	4.61	no	RISING
-windows	hn	4.57	no	RISING
-movies	sn:movies	3.98	no	RISING
-watched	sn:movies	3.98	no	RISING
+# generated 2026-12-31T02:12:07.750Z; n=40
+nist	hn,sn:bitcoin	5.84	yes	
+follow-up joint statement	hn,sn:bitcoin	5.47	yes	
+claude	sn:AI,sn:privacy	5.27	yes	
 capitalism book club	sn:BooksAndArticles	3.8	no	RISING
 chapter	sn:BooksAndArticles	3.8	no	RISING
 rebellions	sn:BooksAndArticles	3.8	no	RISING
+what	hn,sn:meta	3.78	yes	
+debt crisis	sn:Politics_And_Law	3.63	no	RISING
+already here	sn:Politics_And_Law	3.63	no	RISING
+atlantic	sn:Politics_And_Law	3.63	no	RISING
+robin wigglesworth	sn:Politics_And_Law	3.63	no	RISING
+make everyone	sn:Politics_And_Law	3.56	no	RISING
+capitalist	sn:Politics_And_Law	3.56	no	RISING
+just give them your stocks	sn:Politics_And_Law	3.56	no	RISING
+ray dalio	sn:Politics_And_Law	3.56	no	RISING
+fortune	sn:Politics_And_Law	3.56	no	RISING
 quantum fears killed bitcoin this year	sn:AI	3.51	yes	
 nikou asgari	sn:AI	3.51	yes	
-industrial revolution raised living standards	sn:Politics_And_Law	3.48	no	RISING
-yglesias	sn:Politics_And_Law	3.48	no	RISING
-ben arc	sn:bitcoin	3.12	yes	
-most	sn:AI	3.1	yes	
-debt crisis	sn:Politics_And_Law	3.06	no	RISING
-already here	sn:Politics_And_Law	3.06	no	RISING
-atlantic	sn:Politics_And_Law	3.06	no	RISING
-pollard	sn:security	3.04	yes	
-waystone updates	sn:bitcoin	3.04	yes	
-taiwan	sn:security	3.04	no	RISING
-govt	sn:security	3.04	no	RISING
-full disk access	hn	3.02	no	RISING
-debt crisis isn	sn:econ	2.97	no	RISING
-coming	sn:econ	2.97	no	RISING
-here	sn:econ	2.97	yes	
+industrial revolution raised living standards	sn:Politics_And_Law	3.51	no	RISING
+yglesias	sn:Politics_And_Law	3.51	no	RISING
+waystone updates	sn:bitcoin	3.47	yes	
+bitcoin	sn:bitcoin_Mining	3.42	yes	
+ben arc	sn:bitcoin	3.33	yes	
+post-quantum cryptography	sn:bitcoin	3.28	yes	
+most	sn:AI	3.2	yes	
+taiwan	sn:security	3.17	no	RISING
+govt	sn:security	3.17	no	RISING
+pollard	sn:security	3.11	yes	
+despite todays pullback fold holdings	sn:Stacker_Stocks	3.05	no	RISING
+surged	sn:Stacker_Stocks	3.05	no	RISING
+new den all-time high	sn:chess	3	no	RISING
+stagnating chess reflections	sn:chess	3	no	RISING
+chinese intelligence used lawyer	sn:Politics_And_Law	2.99	no	RISING
+target	sn:Politics_And_Law	2.99	no	RISING
+diplomats with sex	sn:Politics_And_Law	2.99	no	RISING
+ladybird	hn	2.97	no	RISING
+windows	hn	2.97	no	RISING
 tough	sn:Stacker_Sports	2.94	no	RISING
 cards	sn:Stacker_Sports	2.94	no	RISING
-bank	sn:security	2.87	no	RISING
-india	sn:security	2.87	no	RISING
-chinese intelligence used lawyer	sn:Politics_And_Law	2.87	no	RISING
-target	sn:Politics_And_Law	2.87	no	RISING
-diplomats with sex	sn:Politics_And_Law	2.87	no	RISING
-ladybird	hn	2.85	no	RISING
-pick	sn:Stacker_Sports	2.84	no	RISING
-week	sn:Stacker_Sports	2.84	no	RISING
-hot take	sn:Stacker_Sports	2.84	no	RISING
-local-only	sn:devs	2.74	no	RISING
-brave	sn:devs	2.74	no	RISING
+bank	sn:security	2.93	no	RISING
