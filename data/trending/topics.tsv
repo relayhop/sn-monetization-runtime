@@ -1,42 +1,42 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2026-12-31T11:57:23.027Z; n=40
-chromium	hn,sn:devs	4.6	no	RISING
-capitalism book club	sn:BooksAndArticles	3.8	no	RISING
-chapter	sn:BooksAndArticles	3.8	no	RISING
-rebellions	sn:BooksAndArticles	3.8	no	RISING
-debt crisis	sn:Politics_And_Law	3.63	no	RISING
-already here	sn:Politics_And_Law	3.63	no	RISING
-atlantic	sn:Politics_And_Law	3.63	no	RISING
-robin wigglesworth	sn:Politics_And_Law	3.63	no	RISING
-nist	sn:bitcoin	3.58	yes	
+# generated 2026-12-31T21:43:24.688Z; n=40
+tesla	sn:charts_and_maps,sn:AI	8.06	yes	
+happy new year	hn,sn:meta	5.44	yes	
+grok	hn,sn:AI	5.05	yes	
+anthropic	hn,sn:AI	4	yes	
+show	hn	3.93	no	RISING
+nist	sn:bitcoin	3.72	yes	
+latest strikes	sn:bitcoin	3.72	yes	
+december	sn:bitcoin	3.72	yes	
+capitalism book club	sn:BooksAndArticles	3.61	no	RISING
+chapter	sn:BooksAndArticles	3.61	no	RISING
+reconstructing capital	sn:BooksAndArticles	3.61	no	RISING
 make everyone	sn:Politics_And_Law	3.56	no	RISING
 capitalist	sn:Politics_And_Law	3.56	no	RISING
 just give them your stocks	sn:Politics_And_Law	3.56	no	RISING
 ray dalio	sn:Politics_And_Law	3.56	no	RISING
 fortune	sn:Politics_And_Law	3.56	no	RISING
-waystone updates	sn:bitcoin	3.5	yes	
+nobody asked	sn:AI	3.48	yes	
+future	sn:AI	3.48	yes	
+silver bulletin	sn:AI	3.48	yes	
+nate silver	sn:AI	3.48	yes	
+beckert musings	sn:BooksAndArticles	3.48	no	RISING
+this anticapitalist history book is wrong	sn:BooksAndArticles	3.48	no	RISING
+reason	sn:BooksAndArticles	3.48	no	RISING
+good news stories	sn:AI	3.47	yes	
+human progress	sn:AI	3.47	yes	
+malcolm cochran	sn:AI	3.47	yes	
 follow-up joint statement	sn:bitcoin	3.36	yes	
 post-quantum cryptography	sn:bitcoin	3.36	yes	
-ben arc	sn:bitcoin	3.33	yes	
-pollard	sn:security	3.11	yes	
-chinese intelligence used lawyer	sn:Politics_And_Law	3.08	no	RISING
-target	sn:Politics_And_Law	3.08	no	RISING
-diplomats with sex	sn:Politics_And_Law	3.08	no	RISING
-ladybird	hn	3.07	no	RISING
-windows	hn	3.07	no	RISING
-full disk access	hn	3.06	no	RISING
+would	sn:bitcoin	3.26	yes	
+desktop	hn	3.07	no	RISING
 despite todays pullback fold holdings	sn:Stacker_Stocks	3.05	no	RISING
 surged	sn:Stacker_Stocks	3.05	no	RISING
-new den all-time high	sn:chess	3	no	RISING
-stagnating chess reflections	sn:chess	3	no	RISING
-bank	sn:security	2.93	no	RISING
-india	sn:security	2.93	no	RISING
-white noise	sn:AskSN	2.92	no	RISING
-not all free money	sn:Stacker_Stocks	2.89	no	RISING
-trump accounts is created equal	sn:Stacker_Stocks	2.89	no	RISING
-brayden myers	sn:Stacker_Stocks	2.89	no	RISING
-astra	sn:AI	2.88	yes	
-pick	sn:Stacker_Sports	2.85	no	RISING
-week	sn:Stacker_Sports	2.85	no	RISING
-hot take	sn:Stacker_Sports	2.85	no	RISING
-would	sn:bitcoin	2.81	yes	
+chad	sn:bitcoin	3.04	yes	
+laser-cut	sn:bitcoin	3.04	yes	
+bark-mesh	sn:bitcoin	2.96	yes	
+off-grid	sn:bitcoin	2.96	yes	
+meshtastic	sn:bitcoin	2.96	yes	
+psbt	sn:bitcoin	2.94	yes	
+playground	sn:bitcoin	2.94	yes	
+partially signed bitcoin transactions	sn:bitcoin	2.94	yes	
