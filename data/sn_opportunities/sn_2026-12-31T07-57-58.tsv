@@ -1,0 +1,50 @@
+# id	sub	tier	score	bounty	ncom	ageH	op_since	op_nitems	hits	tags	title
+1639434	bitcoin	1	3655	0	10	7.2	593189	944	recent@bitcoin|top@bitcoin	HOT,SIGNAL	NIST: all ECC (including large curve) disallowed starting 2029
+1639362	bitcoin	1	3123	0	5	10.3	74100	14555	recent@bitcoin|top@bitcoin	HOT,SIGNAL	Waystone Updates -
+1639471	bitcoin	1	2248	0	2	6.1	12487	364	recent@bitcoin|top@bitcoin	HOT,SIGNAL	USG Follow-Up Joint Statement on Post-Quantum Cryptography
+1639420	AI	1	754	0	1	7.8	1575305	188	recent@AI|top@AI	SIGNAL	GPT-6.3 Astra wrote 365 bytes that make a robot hand spin a pen
+1639495	bitcoin	1	632	0	6	4.2	74100	14555	recent@bitcoin|top@bitcoin|recent@bitdevs	SIGNAL	Would you trust an entirely AI-written soft fork?
+1639331	bitcoin	1	518	0	0	11.6	272410	2954	recent@bitcoin|top@bitcoin	SIGNAL	TFTC 824 | benthecarman "We're living in the middle of the singularity"
+1639344	bitcoin	1	207	0	2	11.0	296825	6123	recent@bitcoin|top@bitcoin|recent@bitcoin_beginners	SIGNAL	Burry Says AI Bubble Is Busted, Capex Peaks Within a Year
+1639510	AI	1	125	0	1	3.1	297791	8331	recent@AI|top@AI	SIGNAL	SpaceX, Tesla employees cut off from Anthropic AI models over Grok training
+1638796	AI	1	3447	0	3	34.3	724606	15126	recent@AI	HOT	Will We All Go Together When We Go? (Quillette, Steven Pinker)
+1639014	AI	1	3225	0	10	21.8	724606	15126	recent@AI|top@AI	HOT	AI-Quantum Fears Killed Bitcoin This Year (FT, Nikou Asgari)
+1638975	bitcoin_Mining	1	2611	0	1	24.8	1054143	1594	recent@bitcoin_Mining	HOT	Bitcoin mining fees swallow $96,500 in 30 seconds
+1639080	bitcoin	1	2121	0	5	19.0	3823	171	recent@bitcoin|top@bitcoin	HOT	Ben Arc on the LNbits hack, AI hackers vs legacy systems, and fungibility
+1638982	AI	1	1582	0	11	24.2	382968	635	recent@AI	HOT	Most of your Claude bill is probably the model rereading the conversation
+1639042	security	1	1493	0	2	20.9	879734	10957	recent@security|top@security	HOT	Taiwan: Govt launches lookup service after data breach
+1639154	security	1	1275	0	8	16.7	74100	14555	recent@bitcoin|top@bitcoin|recent@security	HOT	"We now comfortably beat Pollard’s rho for P-521" - asanso
+1639232	security	1	846	0	18	14.6	458256	5249	recent@security|top@security		Bank of India hit by cyberattack, hackers steal 67 accounts of ₹5.22 crore
+1639128	devs	1	554	0	0	17.2	74100	14555	recent@devs|top@devs		mastbound: local-only website blocker for Brave and Chromium - NicolasDorier
+1639133	security	1	514	0	1	17.1	74100	14555	recent@security|top@security		glibc local root bug, CVE-2026-136270 · Wakefield
+1638809	lightning	1	506	0	4	33.9	263526	1348	recent@lightning		What's your main Lightning setup?
+1639163	tech	1	502	0	1	16.4	272410	2954	recent@tech|top@tech		Health authorities warn about the use of Meta's smart glasses
+1639180	meta	1	422	0	4	16.0	36151	1770	recent@meta|top@meta		What are you working on this week?
+1638938	tech	1	408	0	0	29.3	382968	635	recent@tech		Japan engineer behind QR code drew inspiration from Go board games with father
+1638864	tech	1	396	0	1	31.8	1638864	3	recent@tech		Super Fast Android Wallet: Flick Wallet v0.7.3 (Android): 0.54 s cold start
+1639038	meta	1	346	0	4	21.0	36151	1770	recent@meta|top@meta		This Day on SN: December 30
+1638787	bitcoin	1	245	0	2	34.6	1071424	5	recent@bitcoin		Not your entropy, not your coins
+1638863	AI	1	231	0	1	31.9	1575305	188	recent@AI		Anonymous 18M-line AI proof claims a big chunk of the Langlands program
+1638878	security	1	202	0	0	31.2	328182	4257	recent@security		Elevation of Privilege Vulnerability in Azure Arc SQL Server (CVE-2026-62895)
+1638966	AI	1	132	0	1	26.1	1054143	1594	recent@AI		Billionaire Meta AI Chief Called Humans 'Retards' At Private Retreat, Report Say
+1638934	privacy	1	117	0	0	29.6	1054143	1594	recent@privacy		Anthropic ends Claude data collection test from desktops after privacy backlash
+1639140	bitdevs	1	91	0	0	16.8	328182	4257	recent@bitdevs|top@bitdevs		Lines of code in Bitcoin Core/The Fed/JP Morgan
+1639351	devs	1	79	0	0	10.7	1545780	269	recent@devs|top@devs		I Built My Own Miner. Now a Wallet Too?
+1638739	tech	1	79	0	0	35.9	297791	8331	recent@devs|recent@AI		FBI investigates theft of Google’s state of the art AI model
+1639348	gaming	3	72	0	1	10.8	296825	6123	recent@bitcoin_beginners|top@bitcoin_beginners		A offline end-to-end encrypted mesh network mini app & gaming engine
+1639337	bitcoin	1	36	0	0	11.2	296825	6123	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitdevs		Liana 17.0rc1 is ready for testing.
+1639156	bitcoin_beginners	1	36	0	0	16.7	328182	4257	recent@bitcoin_beginners|top@bitcoin_beginners		Moving to a Non-Custodial Account, Step by Step
+1638888	bitcoin	1	36	0	0	30.9	1596321	13	recent@bitcoin_beginners		LiJ update: providers check, merge channels, safer moves between providers
+1638867	bitcoin_beginners	1	36	0	0	31.6	328182	4257	recent@bitcoin_beginners		Why your bitcoin address changes every time
+1639258	AI	1	32	0	0	13.8	1575305	188	recent@AI|top@AI		AgiBot's NORA humanoid dances, plays piano, and makes 30+ facial expressions
+1638755	AI	1	32	0	0	35.7	328182	4257	recent@AI		AI-free Haiku OS seeing lots of AI-related activity
+1638823	bitcoin_Mining	1	21	0	0	33.4	272410	2954	recent@bitcoin_Mining		Hashu · hashrate in your hands
+1638960	AI	1	11	0	0	27.6	382968	635	recent@AI		Riemann-8K: Training AI on the Riemann Hypothesis formalization
+1639193	devs	1	10	0	0	15.7	297791	8331	recent@devs|top@devs		Apache Software Foundation Breached via Public Syncope Demo
+1639153	bitdevs	1	0	0	0	16.7	272410	2954	recent@bitdevs|top@bitdevs		Day 6 of Cashu Wrapped 2026
+1639505	devs	1	0	0	0	3.4	297791	8331	recent@devs|top@devs		Woolworths: Australian supermarket giant announce $1bn losses after cyber-attack
+1639496	devs	1	0	0	0	4.2	297791	8331	recent@devs|top@devs		A 14-year-old bug was hiding in Linux's networking code the whole time
+1639428	devs	1	0	0	0	7.4	297791	8331	recent@devs|top@devs		CISA Flags 4 Exploited Flaws in GLPI, CAREL & Nu.Validator Behind W3C Breach
+1639139	devs	1	0	0	0	17.0	297791	8331	recent@devs|top@devs		26-year-old Linux glibc flaw gives hackers root on most distros
+1639553	AI	1	0	0	0	0.0	382968	635	recent@AI|top@AI	FRESH	I Used 21 Billion AI Tokens in 2026. Am I Any More Productive?
+1639478	tech	1	0	0	1	5.1	1552562	290	recent@AI|top@AI		The Start of the Affair: Jensen Huang, Alice Huang and China’s Chip Pipeline
