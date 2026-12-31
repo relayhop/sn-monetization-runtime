@@ -1,0 +1,52 @@
+# id	sub	tier	score	bounty	ncom	ageH	op_since	op_nitems	hits	tags	title
+1639594	AI	1	3046	0	16	4.5	724606	15149	recent@AI|top@AI	HOT,SIGNAL	Nobody Asked for This AI Future (Silver Bulletin, Nate Silver)
+1639605	AI	1	2956	0	3	4.1	724606	15149	recent@AI|top@AI	HOT,SIGNAL	1,049 Good News Stories from 2026 (Human Progress, Malcolm Cochran)
+1639670	bitcoin	1	910	0	3	1.4	74100	14560	recent@bitcoin|top@bitcoin	FRESH,SIGNAL	bark-mesh: off-grid Ark payments using Meshtastic - PiHiker
+1639716	meta	1	397	0	0	0.4	296825	6125	recent@bitcoin|top@bitcoin|recent@bitcoin_beginners	FRESH,SIGNAL	Happy New Year, Stackers! 🎉⚡
+1639614	bitcoin	1	385	0	0	3.8	272410	2962	recent@bitcoin|top@bitcoin|recent@bitdevs	SIGNAL	PSBT Playground | Partially Signed Bitcoin Transactions — BIP-174 & BIP-370
+1639510	AI	1	366	0	1	11.3	297791	8334	recent@AI|top@AI	SIGNAL	SpaceX, Tesla employees cut off from Anthropic AI models over Grok training
+1639647	tech	1	342	0	1	2.5	382968	638	recent@tech|top@tech	SIGNAL	Messaging Without Internet: Encrypted Messages Over Bluetooth
+1639573	AI	1	186	0	0	5.9	382968	638	recent@AI|top@AI	SIGNAL	Claude Desktop sent private chat titles to Sift Science
+1639553	AI	1	174	0	2	8.2	382968	638	recent@AI|top@AI	SIGNAL	I Used 21 Billion AI Tokens in 2026. Am I Any More Productive?
+1639635	gaming	3	125	0	0	3.0	12309	3810	recent@devs|top@devs|recent@AI	SIGNAL	Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB VRAM
+1639434	bitcoin	1	3760	0	11	15.3	593189	944	recent@bitcoin|top@bitcoin	HOT	NIST: all ECC (including large curve) disallowed starting 2029
+1639014	AI	1	3225	0	10	29.9	724606	15149	recent@AI	HOT	AI-Quantum Fears Killed Bitcoin This Year (FT, Nikou Asgari)
+1639362	bitcoin	1	3128	0	6	18.5	74100	14560	recent@bitcoin|top@bitcoin	HOT	Waystone Updates -
+1638975	bitcoin_Mining	1	2637	0	1	33.0	1054143	1594	recent@bitcoin_Mining	HOT	Bitcoin mining fees swallow $96,500 in 30 seconds
+1639471	bitcoin	1	2274	0	2	14.3	12487	364	recent@bitcoin|top@bitcoin	HOT	USG Follow-Up Joint Statement on Post-Quantum Cryptography
+1639080	bitcoin	1	2121	0	5	27.1	3823	172	recent@bitcoin	HOT	Ben Arc on the LNbits hack, AI hackers vs legacy systems, and fungibility
+1638982	AI	1	1582	0	12	32.4	382968	638	recent@AI	HOT	Most of your Claude bill is probably the model rereading the conversation
+1639042	security	1	1493	0	2	29.1	879734	10961	recent@security	HOT	Taiwan: Govt launches lookup service after data breach
+1639154	security	1	1275	0	8	24.8	74100	14560	recent@bitcoin|recent@security	HOT	"We now comfortably beat Pollard’s rho for P-521" - asanso
+1639232	security	1	846	0	18	22.7	458256	5250	recent@security|top@security		Bank of India hit by cyberattack, hackers steal 67 accounts of ₹5.22 crore
+1639420	AI	1	754	0	1	16.0	1575305	188	recent@AI|top@AI		GPT-6.3 Astra wrote 365 bytes that make a robot hand spin a pen
+1639495	bitcoin	1	693	0	11	12.4	74100	14560	recent@bitcoin|top@bitcoin|recent@bitdevs		Would you trust an entirely AI-written soft fork?
+1639128	devs	1	554	0	0	25.4	74100	14560	recent@devs		mastbound: local-only website blocker for Brave and Chromium - NicolasDorier
+1639331	bitcoin	1	518	0	0	19.7	272410	2962	recent@bitcoin|top@bitcoin		TFTC 824 | benthecarman "We're living in the middle of the singularity"
+1639133	security	1	514	0	1	25.2	74100	14560	recent@security		glibc local root bug, CVE-2026-136270 · Wakefield
+1639163	tech	1	502	0	1	24.6	272410	2962	recent@tech		Health authorities warn about the use of Meta's smart glasses
+1639180	meta	1	422	0	4	24.1	36151	1771	recent@meta		What are you working on this week?
+1639038	meta	1	346	0	4	29.1	36151	1771	recent@meta		This Day on SN: December 30
+1639344	bitcoin	1	207	0	2	19.2	296825	6125	recent@bitcoin|top@bitcoin|recent@bitcoin_beginners		Burry Says AI Bubble Is Busted, Capex Peaks Within a Year
+1638966	AI	1	132	0	1	34.2	1054143	1594	recent@AI		Billionaire Meta AI Chief Called Humans 'Retards' At Private Retreat, Report Say
+1639140	bitdevs	1	91	0	0	25.0	328182	4260	recent@bitdevs		Lines of code in Bitcoin Core/The Fed/JP Morgan
+1639351	devs	1	79	0	0	18.9	1545780	270	recent@devs|top@devs		I Built My Own Miner. Now a Wallet Too?
+1639348	gaming	3	72	0	1	18.9	296825	6125	recent@bitcoin_beginners|top@bitcoin_beginners		A offline end-to-end encrypted mesh network mini app & gaming engine
+1639601	bitcoin	1	57	0	1	4.2	296825	6125	recent@bitcoin_beginners|top@bitcoin_beginners		150 Banks Across 34 Countries HACKED. Bitcoin Remains UNAFFECTED
+1639624	devs	1	57	0	0	3.5	297791	8334	recent@devs|top@devs		CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter and PaperCut
+1639478	tech	1	47	0	1	13.3	1552562	290	recent@AI|top@AI		The Start of the Affair: Jensen Huang, Alice Huang and China’s Chip Pipeline
+1639337	bitcoin	1	36	0	0	19.3	296825	6125	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitdevs		Liana 17.0rc1 is ready for testing.
+1639156	bitcoin_beginners	1	36	0	0	24.8	328182	4260	recent@bitcoin_beginners		Moving to a Non-Custodial Account, Step by Step
+1639258	AI	1	32	0	0	22.0	1575305	188	recent@AI|top@AI		AgiBot's NORA humanoid dances, plays piano, and makes 30+ facial expressions
+1639633	devs	1	21	0	0	3.0	297791	8334	recent@devs|top@devs		AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure
+1638960	AI	1	11	0	0	35.8	382968	638	recent@AI		Riemann-8K: Training AI on the Riemann Hypothesis formalization
+1639193	devs	1	10	0	0	23.8	297791	8334	recent@devs|top@devs		Apache Software Foundation Breached via Public Syncope Demo
+1639728	bitcoin	1	0	0	0	0.1	74100	14560	recent@bitcoin|top@bitcoin|recent@bitcoin_Mining	FRESH	hashu.me: Hashu wallet PWA based on Cashu.me - asherp
+1639571	bitdevs	1	0	0	0	6.3	272410	2962	recent@bitdevs|top@bitdevs		OpenReceive v0.6.21 | Refund-Only Checkout & Expired Invoice Fix
+1639153	bitdevs	1	0	0	0	24.8	272410	2962	recent@bitdevs		Day 6 of Cashu Wrapped 2026
+1639725	security	1	0	0	0	0.2	163128	4083	recent@security|top@security|recent@AI	FRESH	StopARTEX: What is the AI-assisted attack framework?
+1639639	AI	1	0	0	0	2.7	297791	8334	recent@devs|top@devs|recent@AI		After weeks of speculation, NSA identifies vulnerable cryptographic algorithms
+1639505	devs	1	0	0	0	11.5	297791	8334	recent@devs|top@devs		Woolworths: Australian supermarket giant announce $1bn losses after cyber-attack
+1639496	devs	1	0	0	0	12.4	297791	8334	recent@devs|top@devs		A 14-year-old bug was hiding in Linux's networking code the whole time
+1639428	devs	1	0	0	0	15.6	297791	8334	recent@devs|top@devs		CISA Flags 4 Exploited Flaws in GLPI, CAREL & Nu.Validator Behind W3C Breach
+1639139	devs	1	0	0	0	25.1	297791	8334	recent@devs		26-year-old Linux glibc flaw gives hackers root on most distros
