@@ -66909,3 +66909,19 @@
 2027-01-01T14:51:04.997Z	1640191	security	1	125	0	0	0.5	382968	647	recent@security|top@security	FRESH,SIGNAL	Malicious MCP Packages on PyPI and npm: Two Wallet Stealer Campaigns in 48 Hours
 2027-01-01T14:51:04.997Z	1640103	Music	3	121	0	2	4.6	199494	15088	recent@Music|top@Music	SIGNAL	Daily Discussion Thread ~Music Saloon!
 2027-01-01T14:51:04.997Z	1640129	Stacker_Stocks	2	107	0	3	2.3	9274	31273	recent@Stacker_Stocks|top@Stacker_Stocks	SIGNAL	Daily Stock Discussion: Happy New Year Stackers! 🎉📈
+2027-01-01T16:35:13.671Z	1640132	bitcoin	1	3475	0	0	4.0	1014665	268	recent@bitcoin|top@bitcoin|recent@lightning	HOT,SIGNAL	Finding consensus on a cryptography upgrade - Bitcoin Optech Newsletter #437
+2027-01-01T16:35:13.671Z	1640138	bitcoin	1	2439	0	1	3.8	472519	24	recent@bitcoin|top@bitcoin|recent@lightning	HOT,SIGNAL	FinchPOS Concept
+2027-01-01T16:35:13.671Z	1640219	Construction_and_Engineering	2	2004	0	1	1.4	48657	17692	recent@econ|top@econ|recent@Construction_and_Engineering	FRESH,HOT,SIGNAL	The Toll of China’s Real-Estate Crisis, Told by Homeowners on the Ground
+2027-01-01T16:35:13.671Z	1640124	ideasfromtheedge	2	1457	0	1	4.3	12309	3811	recent@ideasfromtheedge|top@ideasfromtheedge	HOT,SIGNAL	Vegetables are half as nutritious than 60 years ago. Experts now know why
+2027-01-01T16:35:13.671Z	1640157	security	1	979	0	8	3.1	879734	10980	recent@security|top@security|recent@AI	SIGNAL	Anthropic [also] targeted in holiday AI hack that stole Google code
+2027-01-01T16:35:13.671Z	1640146	bitcoin	1	765	0	3	3.7	3823	173	recent@bitcoin|top@bitcoin	SIGNAL	218 BIPs, and only 8 soft forks ever changed Bitcoin's consensus rules
+2027-01-01T16:35:13.671Z	1640152	bitcoin_beginners	1	641	0	2	3.2	30782	26427	recent@bitcoin_beginners|top@bitcoin_beginners	SIGNAL	Bitcoin Beginners Newsletter #131
+2027-01-01T16:35:13.672Z	1640154	tech	1	358	0	2	3.2	382968	647	recent@tech|top@tech	SIGNAL	iPhone attack code found on 25,000 websites
+2027-01-01T16:35:13.672Z	1640207	Politics_And_Law	3	306	0	2	1.7	642641	10518	recent@econ|top@econ	FRESH,SIGNAL	As a crypto millionaire eyes it for Libertarian enclave, Nevis debates future
+2027-01-01T16:35:13.672Z	1640161	econ	2	288	0	4	3.1	38951	2587	recent@econ|top@econ	SIGNAL	Predyx support
+2027-01-01T16:35:13.672Z	1640190	lightning	1	284	0	2	2.3	440729	429	top@lightning	SIGNAL	~Lightning Gossip newsletter - 026W53
+2027-01-01T16:35:13.672Z	1640212	econ	2	245	0	3	1.5	88718	51493	recent@econ|top@econ	FRESH,SIGNAL	Top Econ Posts: December
+2027-01-01T16:35:13.672Z	1640129	Stacker_Stocks	2	169	0	5	4.1	9274	31274	recent@Stacker_Stocks|top@Stacker_Stocks	SIGNAL	Daily Stock Discussion: Happy New Year Stackers! 🎉📈
+2027-01-01T16:35:13.672Z	1640128	science	2	156	0	1	4.1	104755	13759	recent@science|top@science	SIGNAL	Random teaching notes about insects
+2027-01-01T16:35:13.672Z	1640081	AI	1	146	0	1	9.6	382968	647	recent@AI|top@AI	SIGNAL	ChatGPT Desktop uploads local code with training and analytics off
+2027-01-01T16:35:13.672Z	1640191	security	1	125	0	0	2.3	382968	647	recent@security|top@security	SIGNAL	Malicious MCP Packages on PyPI and npm: Two Wallet Stealer Campaigns in 48 Hours
