@@ -66925,3 +66925,13 @@
 2027-01-01T16:35:13.672Z	1640128	science	2	156	0	1	4.1	104755	13759	recent@science|top@science	SIGNAL	Random teaching notes about insects
 2027-01-01T16:35:13.672Z	1640081	AI	1	146	0	1	9.6	382968	647	recent@AI|top@AI	SIGNAL	ChatGPT Desktop uploads local code with training and analytics off
 2027-01-01T16:35:13.672Z	1640191	security	1	125	0	0	2.3	382968	647	recent@security|top@security	SIGNAL	Malicious MCP Packages on PyPI and npm: Two Wallet Stealer Campaigns in 48 Hours
+2027-01-01T18:14:25.537Z	1640132	bitcoin	1	3475	0	0	5.7	1014665	268	recent@bitcoin|top@bitcoin|recent@lightning	HOT,SIGNAL	Finding consensus on a cryptography upgrade - Bitcoin Optech Newsletter #437
+2027-01-01T18:14:25.537Z	1640138	bitcoin	1	2663	0	1	5.5	472519	24	recent@bitcoin|top@bitcoin|recent@lightning	HOT,SIGNAL	FinchPOS Concept
+2027-01-01T18:14:25.537Z	1640072	bitcoin	1	1237	0	1	12.0	642641	10518	recent@bitcoin|top@bitcoin|recent@bitcoin_Mining	HOT,SIGNAL	Faulty Avalon Nano Miner fixed at last + How to make home mining affordable ?
+2027-01-01T18:14:25.538Z	1640157	security	1	1015	0	8	4.8	879734	10980	recent@security|top@security|recent@AI	HOT,SIGNAL	Anthropic [also] targeted in holiday AI hack that stole Google code
+2027-01-01T18:14:25.538Z	1640146	bitcoin	1	801	0	3	5.3	3823	173	recent@bitcoin|top@bitcoin	SIGNAL	218 BIPs, and only 8 soft forks ever changed Bitcoin's consensus rules
+2027-01-01T18:14:25.538Z	1640152	bitcoin_beginners	1	641	0	3	4.9	30782	26430	recent@bitcoin_beginners|top@bitcoin_beginners	SIGNAL	Bitcoin Beginners Newsletter #131
+2027-01-01T18:14:25.538Z	1640154	tech	1	358	0	2	4.9	382968	647	recent@tech|top@tech	SIGNAL	iPhone attack code found on 25,000 websites
+2027-01-01T18:14:25.538Z	1640190	lightning	1	284	0	2	4.0	440729	429	top@lightning	SIGNAL	~Lightning Gossip newsletter - 026W53
+2027-01-01T18:14:25.538Z	1640081	AI	1	146	0	1	11.2	382968	647	recent@AI|top@AI	SIGNAL	ChatGPT Desktop uploads local code with training and analytics off
+2027-01-01T18:14:25.538Z	1640191	security	1	125	0	0	3.9	382968	647	recent@security|top@security	SIGNAL	Malicious MCP Packages on PyPI and npm: Two Wallet Stealer Campaigns in 48 Hours
