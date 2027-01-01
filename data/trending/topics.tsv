@@ -1,42 +1,42 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2027-01-01T02:28:42.300Z; n=40
-tesla	sn:charts_and_maps,sn:AI	8.18	yes	
-grok	hn,sn:AI	7.41	yes	
-river	hn	4.65	yes	
-base	hn	4.65	yes	
-anthropic	hn,sn:AI	4.56	yes	
-wriston	hn,sn:the_stacker_muse	4.3	no	RISING
-havelock	hn,sn:the_stacker_muse	4.3	no	RISING
-return	hn,sn:the_stacker_muse	4.3	no	RISING
-orality	hn,sn:the_stacker_muse	4.3	no	RISING
-latest strikes	sn:bitcoin	3.74	yes	
-december	sn:bitcoin	3.74	yes	
-capitalism book club	sn:BooksAndArticles	3.61	no	RISING
-chapter	sn:BooksAndArticles	3.61	no	RISING
-reconstructing capital	sn:BooksAndArticles	3.61	no	RISING
-nobody asked	sn:AI	3.49	yes	
-future	sn:AI	3.49	yes	
-silver bulletin	sn:AI	3.49	yes	
-nate silver	sn:AI	3.49	yes	
-beckert musings	sn:BooksAndArticles	3.48	no	RISING
-this anticapitalist history book is wrong	sn:BooksAndArticles	3.48	no	RISING
-reason	sn:BooksAndArticles	3.48	no	RISING
-good news stories	sn:AI	3.48	yes	
-human progress	sn:AI	3.48	yes	
-malcolm cochran	sn:AI	3.48	yes	
-would	sn:bitcoin	3.37	yes	
-my life	sn:chess	3.26	no	RISING
-chess board	sn:chess	3.26	no	RISING
-chad	sn:bitcoin	3.19	yes	
-laser-cut	sn:bitcoin	3.19	yes	
-desktop	hn	3.12	no	RISING
-neal stephenson	sn:the_stacker_muse	3.12	no	RISING
-psbt	sn:bitcoin	2.98	yes	
-playground	sn:bitcoin	2.98	yes	
-partially signed bitcoin transactions	sn:bitcoin	2.98	yes	
+# generated 2027-01-01T12:13:25.731Z; n=40
+tesla	sn:charts_and_maps,sn:AI	5.57	yes	
+river	hn,sn:tech	5.05	yes	
+base	hn,sn:tech	5.05	yes	
+open-weight	hn,sn:tech	5.05	yes	
+optimus gen	hn,sn:AI	4.97	yes	
+latest strikes	sn:bitcoin	3.75	yes	
+december	sn:bitcoin	3.75	yes	
+capitalism book club	sn:BooksAndArticles	3.63	no	RISING
+chapter	sn:BooksAndArticles	3.63	no	RISING
+reconstructing capital	sn:BooksAndArticles	3.63	no	RISING
+beckert musings	sn:BooksAndArticles	3.5	no	RISING
+this anticapitalist history book is wrong	sn:BooksAndArticles	3.5	no	RISING
+reason	sn:BooksAndArticles	3.5	no	RISING
+my life	sn:chess	3.34	no	RISING
+chess board	sn:chess	3.34	no	RISING
+wriston	sn:the_stacker_muse	3.23	no	RISING
+havelock	sn:the_stacker_muse	3.23	no	RISING
+return	sn:the_stacker_muse	3.23	no	RISING
+orality	sn:the_stacker_muse	3.23	no	RISING
+neal stephenson	sn:the_stacker_muse	3.23	no	RISING
+chad	sn:bitcoin	3.23	yes	
+laser-cut	sn:bitcoin	3.23	yes	
+psbt	sn:bitcoin	3.03	yes	
+playground	sn:bitcoin	3.03	yes	
+partially signed bitcoin transactions	sn:bitcoin	3.03	yes	
+grok	hn	3.02	yes	
 bark-mesh	sn:bitcoin	2.98	yes	
 off-grid	sn:bitcoin	2.98	yes	
 meshtastic	sn:bitcoin	2.98	yes	
-banks across	sn:bitcoin	2.88	yes	
-countries	sn:bitcoin	2.88	yes	
-hacked	sn:bitcoin	2.88	yes	
+claude sift beacon evidence	hn	2.96	no	RISING
+ravens	sn:Stacker_Sports	2.87	no	RISING
+bengals discussion thread	sn:Stacker_Sports	2.87	no	RISING
+hashu	sn:bitcoin	2.86	yes	
+cashu	sn:bitcoin	2.86	yes	
+tell	hn	2.84	no	RISING
+opus	hn	2.84	no	RISING
+how many months	sn:charts_and_maps	2.82	no	RISING
+pay it takes	sn:charts_and_maps	2.82	no	RISING
+the last shelf	hn	2.81	no	RISING
+project	hn	2.81	no	RISING
