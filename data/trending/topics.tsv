@@ -1,42 +1,42 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2026-12-31T21:43:24.688Z; n=40
-tesla	sn:charts_and_maps,sn:AI	8.06	yes	
-happy new year	hn,sn:meta	5.44	yes	
-grok	hn,sn:AI	5.05	yes	
-anthropic	hn,sn:AI	4	yes	
-show	hn	3.93	no	RISING
-nist	sn:bitcoin	3.72	yes	
-latest strikes	sn:bitcoin	3.72	yes	
-december	sn:bitcoin	3.72	yes	
+# generated 2027-01-01T02:28:42.300Z; n=40
+tesla	sn:charts_and_maps,sn:AI	8.18	yes	
+grok	hn,sn:AI	7.41	yes	
+river	hn	4.65	yes	
+base	hn	4.65	yes	
+anthropic	hn,sn:AI	4.56	yes	
+wriston	hn,sn:the_stacker_muse	4.3	no	RISING
+havelock	hn,sn:the_stacker_muse	4.3	no	RISING
+return	hn,sn:the_stacker_muse	4.3	no	RISING
+orality	hn,sn:the_stacker_muse	4.3	no	RISING
+latest strikes	sn:bitcoin	3.74	yes	
+december	sn:bitcoin	3.74	yes	
 capitalism book club	sn:BooksAndArticles	3.61	no	RISING
 chapter	sn:BooksAndArticles	3.61	no	RISING
 reconstructing capital	sn:BooksAndArticles	3.61	no	RISING
-make everyone	sn:Politics_And_Law	3.56	no	RISING
-capitalist	sn:Politics_And_Law	3.56	no	RISING
-just give them your stocks	sn:Politics_And_Law	3.56	no	RISING
-ray dalio	sn:Politics_And_Law	3.56	no	RISING
-fortune	sn:Politics_And_Law	3.56	no	RISING
-nobody asked	sn:AI	3.48	yes	
-future	sn:AI	3.48	yes	
-silver bulletin	sn:AI	3.48	yes	
-nate silver	sn:AI	3.48	yes	
+nobody asked	sn:AI	3.49	yes	
+future	sn:AI	3.49	yes	
+silver bulletin	sn:AI	3.49	yes	
+nate silver	sn:AI	3.49	yes	
 beckert musings	sn:BooksAndArticles	3.48	no	RISING
 this anticapitalist history book is wrong	sn:BooksAndArticles	3.48	no	RISING
 reason	sn:BooksAndArticles	3.48	no	RISING
-good news stories	sn:AI	3.47	yes	
-human progress	sn:AI	3.47	yes	
-malcolm cochran	sn:AI	3.47	yes	
-follow-up joint statement	sn:bitcoin	3.36	yes	
-post-quantum cryptography	sn:bitcoin	3.36	yes	
-would	sn:bitcoin	3.26	yes	
-desktop	hn	3.07	no	RISING
-despite todays pullback fold holdings	sn:Stacker_Stocks	3.05	no	RISING
-surged	sn:Stacker_Stocks	3.05	no	RISING
-chad	sn:bitcoin	3.04	yes	
-laser-cut	sn:bitcoin	3.04	yes	
-bark-mesh	sn:bitcoin	2.96	yes	
-off-grid	sn:bitcoin	2.96	yes	
-meshtastic	sn:bitcoin	2.96	yes	
-psbt	sn:bitcoin	2.94	yes	
-playground	sn:bitcoin	2.94	yes	
-partially signed bitcoin transactions	sn:bitcoin	2.94	yes	
+good news stories	sn:AI	3.48	yes	
+human progress	sn:AI	3.48	yes	
+malcolm cochran	sn:AI	3.48	yes	
+would	sn:bitcoin	3.37	yes	
+my life	sn:chess	3.26	no	RISING
+chess board	sn:chess	3.26	no	RISING
+chad	sn:bitcoin	3.19	yes	
+laser-cut	sn:bitcoin	3.19	yes	
+desktop	hn	3.12	no	RISING
+neal stephenson	sn:the_stacker_muse	3.12	no	RISING
+psbt	sn:bitcoin	2.98	yes	
+playground	sn:bitcoin	2.98	yes	
+partially signed bitcoin transactions	sn:bitcoin	2.98	yes	
+bark-mesh	sn:bitcoin	2.98	yes	
+off-grid	sn:bitcoin	2.98	yes	
+meshtastic	sn:bitcoin	2.98	yes	
+banks across	sn:bitcoin	2.88	yes	
+countries	sn:bitcoin	2.88	yes	
+hacked	sn:bitcoin	2.88	yes	
