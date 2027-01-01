@@ -66935,3 +66935,28 @@
 2027-01-01T18:14:25.538Z	1640190	lightning	1	284	0	2	4.0	440729	429	top@lightning	SIGNAL	~Lightning Gossip newsletter - 026W53
 2027-01-01T18:14:25.538Z	1640081	AI	1	146	0	1	11.2	382968	647	recent@AI|top@AI	SIGNAL	ChatGPT Desktop uploads local code with training and analytics off
 2027-01-01T18:14:25.538Z	1640191	security	1	125	0	0	3.9	382968	647	recent@security|top@security	SIGNAL	Malicious MCP Packages on PyPI and npm: Two Wallet Stealer Campaigns in 48 Hours
+2027-01-01T22:39:30.869Z	1640465	devs	1	10041	0	0	0.5	1278026	1019	recent@devs|top@devs	FRESH,HOT,SIGNAL	Two projects I'm having a bash at, as a non dev
+2027-01-01T22:39:30.869Z	1640366	bitcoin_Mining	1	4713	0	0	4.2	521038	52	recent@bitcoin_Mining|top@bitcoin_Mining	HOT,SIGNAL	The most lucky/rare difficult block in all of bitcoin history so far.
+2027-01-01T22:39:30.869Z	1640371	privacy	1	4530	0	3	3.9	724606	15195	recent@privacy|top@privacy|recent@econ	HOT,SIGNAL	Austrian Economics Meet the Cypherpunks: Max Hillebrand's Praxeology of Privacy
+2027-01-01T22:39:30.869Z	1640132	bitcoin	1	3475	0	0	10.1	1014665	268	recent@bitcoin|top@bitcoin|recent@lightning	HOT,SIGNAL	Finding consensus on a cryptography upgrade - Bitcoin Optech Newsletter #437
+2027-01-01T22:39:30.869Z	1640138	bitcoin	1	2960	0	1	9.9	472519	24	recent@bitcoin|top@bitcoin|recent@lightning	HOT,SIGNAL	FinchPOS Concept
+2027-01-01T22:39:30.869Z	1640388	Politics_And_Law	3	2380	0	2	3.5	724606	15195	recent@econ|top@econ	HOT,SIGNAL	2026 Was Better Than It Sounded (WSJ Editorial)
+2027-01-01T22:39:30.869Z	1640124	ideasfromtheedge	2	2284	0	6	10.4	12309	3811	recent@ideasfromtheedge|top@ideasfromtheedge	HOT,SIGNAL,SELF_POST_OPP	Vegetables are half as nutritious than 60 years ago. Experts now know why
+2027-01-01T22:39:30.869Z	1640219	Construction_and_Engineering	2	2040	0	7	7.4	48657	17698	recent@econ|top@econ|recent@Construction_and_Engineering	HOT,SIGNAL,SELF_POST_OPP	The Toll of China’s Real-Estate Crisis, Told by Homeowners on the Ground
+2027-01-01T22:39:30.869Z	1640157	security	1	1015	0	8	9.2	879734	10984	recent@security|top@security|recent@AI	HOT,SIGNAL	Anthropic [also] targeted in holiday AI hack that stole Google code
+2027-01-01T22:39:30.869Z	1640146	bitcoin	1	801	0	3	9.7	3823	173	recent@bitcoin|top@bitcoin	SIGNAL	218 BIPs, and only 8 soft forks ever changed Bitcoin's consensus rules
+2027-01-01T22:39:30.869Z	1640248	bitcoin	1	786	0	1	7.0	1621929	19	recent@bitcoin|top@bitcoin	SIGNAL	Wallet Of Satoshi Launches AI Payments With Human Approval
+2027-01-01T22:39:30.869Z	1640450	news	2	656	0	3	1.2	401865	8957	recent@news|top@news	FRESH,SIGNAL	Another Wave of Bombs and Missiles Are Slamming Into Iran
+2027-01-01T22:39:30.869Z	1640152	bitcoin_beginners	1	641	0	3	9.3	30782	26430	recent@bitcoin_beginners|top@bitcoin_beginners	SIGNAL	Bitcoin Beginners Newsletter #131
+2027-01-01T22:39:30.869Z	1640154	tech	1	358	0	2	9.3	382968	647	recent@tech|top@tech	SIGNAL	iPhone attack code found on 25,000 websites
+2027-01-01T22:39:30.869Z	1640359	Stacker_Stocks	2	353	0	5	4.4	9274	31284	recent@Stacker_Stocks|top@Stacker_Stocks	SIGNAL,SELF_POST_OPP	Lyn Alden on the Bakkt ($BKKT) Board: A Public Record Down 93% Since Addition
+2027-01-01T22:39:30.869Z	1640199	charts_and_maps	2	325	0	3	8.0	458256	5252	recent@charts_and_maps|top@charts_and_maps	SIGNAL	Over 1 in 4 Japanese men (Age 25–34) and 1 in 5 in India have never had sex
+2027-01-01T22:39:30.869Z	1640306	econ	2	308	0	14	5.8	88718	51508	recent@econ|top@econ	SIGNAL,SELF_POST_OPP	Top Econ Posts of 2026
+2027-01-01T22:39:30.869Z	1640207	Politics_And_Law	3	306	0	2	7.8	642641	10527	recent@econ|top@econ	SIGNAL	As a crypto millionaire eyes it for Libertarian enclave, Nevis debates future
+2027-01-01T22:39:30.869Z	1640161	econ	2	288	0	4	9.1	38951	2593	recent@econ|top@econ	SIGNAL	Predyx support
+2027-01-01T22:39:30.869Z	1640190	lightning	1	284	0	2	8.4	440729	429	top@lightning	SIGNAL	~Lightning Gossip newsletter - 026W53
+2027-01-01T22:39:30.869Z	1640212	econ	2	245	0	4	7.6	88718	51508	recent@econ|top@econ	SIGNAL	Top Econ Posts: December
+2027-01-01T22:39:30.869Z	1640283	econ	2	196	0	2	6.3	88718	51508	recent@econ|top@econ	SIGNAL	Top Econ Posts: Q4
+2027-01-01T22:39:30.869Z	1640129	Stacker_Stocks	2	169	0	6	10.1	9274	31284	recent@Stacker_Stocks|top@Stacker_Stocks	SIGNAL	Daily Stock Discussion: Happy New Year Stackers! 🎉📈
+2027-01-01T22:39:30.869Z	1640128	science	2	156	0	1	10.2	104755	13759	recent@science|top@science	SIGNAL	Random teaching notes about insects
+2027-01-01T22:39:30.869Z	1640191	security	1	125	0	0	8.3	382968	647	recent@security|top@security	SIGNAL	Malicious MCP Packages on PyPI and npm: Two Wallet Stealer Campaigns in 48 Hours
