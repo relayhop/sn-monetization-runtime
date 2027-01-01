@@ -66960,3 +66960,16 @@
 2027-01-01T22:39:30.869Z	1640129	Stacker_Stocks	2	169	0	6	10.1	9274	31284	recent@Stacker_Stocks|top@Stacker_Stocks	SIGNAL	Daily Stock Discussion: Happy New Year Stackers! 🎉📈
 2027-01-01T22:39:30.869Z	1640128	science	2	156	0	1	10.2	104755	13759	recent@science|top@science	SIGNAL	Random teaching notes about insects
 2027-01-01T22:39:30.869Z	1640191	security	1	125	0	0	8.3	382968	647	recent@security|top@security	SIGNAL	Malicious MCP Packages on PyPI and npm: Two Wallet Stealer Campaigns in 48 Hours
+2027-01-01T23:46:03.950Z	1640465	devs	1	10091	0	0	1.6	1278026	1019	recent@devs|top@devs	FRESH,HOT,SIGNAL	Two projects I'm having a bash at, as a non dev
+2027-01-01T23:46:03.950Z	1640493	security	1	8833	0	44	0.9	83714	609	recent@bitcoin|top@bitcoin|recent@lightning	FRESH,HOT,SIGNAL	PSA: Alby Hub nodes are being hacked and stolen from
+2027-01-01T23:46:03.950Z	1640366	bitcoin_Mining	1	4713	0	0	5.3	521038	52	recent@bitcoin_Mining|top@bitcoin_Mining	HOT,SIGNAL	The most lucky/rare difficult block in all of bitcoin history so far.
+2027-01-01T23:46:03.950Z	1640371	privacy	1	4530	0	3	5.0	724606	15207	recent@privacy|top@privacy	HOT,SIGNAL	Austrian Economics Meet the Cypherpunks: Max Hillebrand's Praxeology of Privacy
+2027-01-01T23:46:03.950Z	1640132	bitcoin	1	3475	0	0	11.2	1014665	268	recent@bitcoin|top@bitcoin|recent@lightning	HOT,SIGNAL	Finding consensus on a cryptography upgrade - Bitcoin Optech Newsletter #437
+2027-01-01T23:46:03.950Z	1640138	bitcoin	1	2960	0	1	11.0	472519	24	recent@bitcoin|top@bitcoin|recent@lightning	HOT,SIGNAL	FinchPOS Concept
+2027-01-01T23:46:03.950Z	1640157	security	1	1015	0	8	10.3	879734	10984	recent@security|top@security|recent@AI	HOT,SIGNAL	Anthropic [also] targeted in holiday AI hack that stole Google code
+2027-01-01T23:46:03.950Z	1640248	bitcoin	1	836	0	2	8.1	1621929	20	recent@bitcoin|top@bitcoin	SIGNAL	Wallet Of Satoshi Launches AI Payments With Human Approval
+2027-01-01T23:46:03.950Z	1640146	bitcoin	1	801	0	3	10.9	3823	173	recent@bitcoin|top@bitcoin	SIGNAL	218 BIPs, and only 8 soft forks ever changed Bitcoin's consensus rules
+2027-01-01T23:46:03.951Z	1640152	bitcoin_beginners	1	641	0	3	10.4	30782	26430	recent@bitcoin_beginners|top@bitcoin_beginners	SIGNAL	Bitcoin Beginners Newsletter #131
+2027-01-01T23:46:03.951Z	1640154	tech	1	358	0	2	10.4	382968	647	recent@tech|top@tech	SIGNAL	iPhone attack code found on 25,000 websites
+2027-01-01T23:46:03.951Z	1640190	lightning	1	284	0	2	9.5	440729	429	top@lightning	SIGNAL	~Lightning Gossip newsletter - 026W53
+2027-01-01T23:46:03.951Z	1640191	security	1	125	0	0	9.5	382968	647	recent@security|top@security	SIGNAL	Malicious MCP Packages on PyPI and npm: Two Wallet Stealer Campaigns in 48 Hours
