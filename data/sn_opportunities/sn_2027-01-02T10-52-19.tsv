@@ -1,0 +1,45 @@
+# id	sub	tier	score	bounty	ncom	ageH	op_since	op_nitems	hits	tags	title
+1640493	security	1	10761	0	116	12.0	83714	612	recent@bitcoin|top@bitcoin|recent@lightning	HOT,SIGNAL	PSA: Alby Hub nodes are being hacked and stolen from
+1640829	bitcoin	1	396	0	0	1.3	3823	174	recent@bitcoin|top@bitcoin	FRESH,SIGNAL	Bitcoin Takeover passes 2 million+ downloads & views
+1640681	bitcoin	1	265	0	3	8.8	1586396	34	recent@bitcoin|top@bitcoin	SIGNAL	What if SATOSHI was an acronym?
+1640838	AI	1	125	0	0	0.5	126503	901	recent@devs|top@devs|recent@AI	FRESH,SIGNAL	Trapman: endless honeypot maze for AI attack agents
+1640465	devs	1	10265	0	3	12.7	1278026	1022	recent@devs|top@devs	HOT	Two projects I'm having a bash at, as a non dev
+1640371	privacy	1	6437	0	5	16.1	724606	15222	recent@privacy|top@privacy	HOT	Austrian Economics Meet the Cypherpunks: Max Hillebrand's Praxeology of Privacy
+1640366	bitcoin_Mining	1	4771	0	0	16.4	521038	52	recent@bitcoin_Mining|top@bitcoin_Mining	HOT	The most lucky/rare difficult block in all of bitcoin history so far.
+1640132	bitcoin	1	3475	0	0	22.3	1014665	268	recent@bitcoin|top@bitcoin|recent@lightning	HOT	Finding consensus on a cryptography upgrade - Bitcoin Optech Newsletter #437
+1640138	bitcoin	1	2960	0	1	22.1	472519	24	recent@bitcoin|top@bitcoin|recent@lightning	HOT	FinchPOS Concept
+1640072	bitcoin	1	1507	0	3	28.6	642641	10560	recent@bitcoin|recent@bitcoin_Mining	HOT	Faulty Avalon Nano Miner fixed at last + How to make home mining affordable ?
+1640157	security	1	1141	0	8	21.4	879734	10985	recent@security|top@security|recent@AI	HOT	Anthropic [also] targeted in holiday AI hack that stole Google code
+1640248	bitcoin	1	872	0	2	19.2	1621929	20	recent@bitcoin|top@bitcoin		Wallet Of Satoshi Launches AI Payments With Human Approval
+1640146	bitcoin	1	801	0	3	22.0	3823	174	recent@bitcoin|top@bitcoin		218 BIPs, and only 8 soft forks ever changed Bitcoin's consensus rules
+1640152	bitcoin_beginners	1	641	0	3	21.5	30782	26435	recent@bitcoin_beginners|top@bitcoin_beginners		Bitcoin Beginners Newsletter #131
+1639987	math	2	604	0	3	34.4	74100	14587	recent@AI		Robust blowup in unforced 3D Navier–Stokes - openai/math
+1640154	tech	1	358	0	2	21.5	382968	652	recent@tech|top@tech		iPhone attack code found on 25,000 websites
+1640463	bitcoin	1	286	0	1	12.8	144357	4871	recent@bitcoin|top@bitcoin		NIST Says All ECC (Including Large Curve) Disallowed | SNL #257
+1640190	lightning	1	284	0	2	20.6	440729	430	top@lightning		~Lightning Gossip newsletter - 026W53
+1640038	AI	1	187	0	2	31.7	382968	652	recent@AI		Anthropic confirms sharing chat titles and location data with Sift
+1640081	AI	1	167	0	2	27.8	382968	652	recent@AI		ChatGPT Desktop uploads local code with training and analytics off
+1640191	security	1	125	0	0	20.6	382968	652	recent@security|top@security		Malicious MCP Packages on PyPI and npm: Two Wallet Stealer Campaigns in 48 Hours
+1640469	bitcoin	1	113	0	0	12.5	1565925	18	recent@bitcoin|top@bitcoin		Bitcoin Core 31.4 released
+1640079	bitcoin	1	97	0	1	28.0	296825	6133	recent@bitcoin_beginners|recent@AI		Connect ChatGPT, Claude, Grok or whatever AI you use to your Wallet of Satoshi
+1640391	bitcoin_Mining	1	77	0	2	15.6	1532836	2311	recent@bitcoin_Mining|top@bitcoin_Mining		Happy New Year from all of us at Rigly.🥳🥳🙏🙏🫶🫶💪💪💪
+1640691	openagents	1	56	0	2	8.5	534967	280	recent@openagents|top@openagents		Episode 314: Agents for the People
+1640820	tech	1	50	0	0	1.9	24587	150	recent@bitdevs|top@bitdevs|recent@AI	FRESH	L402: 61 Lightning payment tools for AI agents (Jan 2027)
+1639971	AI	1	42	0	0	34.8	1575305	192	recent@AI		Tesla's Optimus Gen 3 robots played soccer on their own
+1640793	bitcoin	1	28	0	1	3.9	296825	6133	recent@bitcoin_beginners|top@bitcoin_beginners		We are investigating a security incident in our infrastructure. | Alby
+1640244	devs	1	27	0	0	19.3	297791	8343	recent@devs|top@devs		Foxit Confirms Admin Console Breach, Urges Microsoft Users to Revoke App Secrets
+1640109	tech	1	21	0	0	24.3	297791	8343	recent@devs		Google Rolls Out PQ TLS Protection for Supported Android 12 and Newer Devices
+1640466	AI	1	21	0	2	12.7	297791	8343	recent@AI|top@AI		Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5yrs
+1640355	AI	1	21	0	0	16.7	1575305	192	recent@AI|top@AI		Galbot's ET1 humanoid watched a breakdancer and copied the routine
+1640076	AI	1	21	0	0	28.3	1532699	543	recent@AI		Claude Was Secretly Scanning Users' Computers
+1640798	bitcoin	1	0	0	0	3.7	296825	6133	recent@bitcoin_beginners|top@bitcoin_beginners		Bitcoin Core v32.2 was released!
+1640826	bitcoin_beginners	1	0	0	0	1.5	296825	6133	recent@bitcoin_beginners|top@bitcoin_beginners	FRESH	Binance Wallet suspends crypto relay services after security incident
+1640354	bitcoin	1	0	0	0	16.8	1054143	1603	recent@bitcoin_beginners|top@bitcoin_beginners|recent@bitcoin_Mining		NIP Group Bets on Bitcoin for Profit as Price Sits Below Its Mining Cost
+1640007	bitcoin_Mining	1	0	0	0	33.6	1054143	1603	recent@bitcoin_Mining		SOLAI to sell Ethiopia crypto mining data center for $800,000
+1640459	math	2	0	0	0	13.1	1248037	2178	recent@bitdevs|top@bitdevs|recent@devs		Lisp Interpreter in SQL (2025) | Hacker News
+1640806	security	1	0	0	0	2.9	163128	4088	recent@security|top@security		gittr.space incident — 30–31 December 2026
+1640753	AI	1	0	0	1	6.9	297791	8343	recent@devs|top@devs|recent@AI		AI-Powered Autonomous Pentesting: Why Proof of Exploit Beats Vulnerability Count
+1640123	devs	1	0	0	0	22.8	297791	8343	recent@devs|top@devs		Zapier Breach Exposes Customer Records & May Have Compromised API Keys & Tokens
+1640001	devs	1	0	0	0	33.8	297791	8343	recent@devs		Zoho Confirms Hackers Stole Customer Data After Compromising 2 Employee Accounts
+1640645	math	2	0	0	0	9.2	1248037	2178	recent@AI|top@AI		A Lean introduction to dependent types | Hacker News
+1640584	AI	1	0	0	0	10.7	1575305	192	recent@AI|top@AI		A humanoid did ollies and kickflips by feeling the skateboard
