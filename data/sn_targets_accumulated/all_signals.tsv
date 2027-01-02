@@ -66987,3 +66987,8 @@
 2027-01-02T03:19:12.443Z	1640283	econ	2	196	0	2	11.0	88718	51556	recent@econ|top@econ	SIGNAL	Top Econ Posts: Q4
 2027-01-02T03:19:12.443Z	1640542	news	2	113	0	0	3.8	272410	2977	recent@news|top@news	SIGNAL	BREAKING: U.S. Launches New Attacks on Iran, According to Reports
 2027-01-02T03:19:12.443Z	1640491	news	2	110	0	2	4.4	1401899	413	recent@news|top@news	SIGNAL	The restart of the war between America and Iran
+2027-01-02T03:43:25.747Z	1640493	security	1	10432	0	89	4.8	83714	609	recent@bitcoin|top@bitcoin|recent@lightning	HOT,SIGNAL	PSA: Alby Hub nodes are being hacked and stolen from
+2027-01-02T03:43:25.747Z	1640465	devs	1	10185	0	1	5.6	1278026	1019	recent@devs|top@devs	HOT,SIGNAL	Two projects I'm having a bash at, as a non dev
+2027-01-02T03:43:25.747Z	1640366	bitcoin_Mining	1	4771	0	0	9.2	521038	52	recent@bitcoin_Mining|top@bitcoin_Mining	HOT,SIGNAL	The most lucky/rare difficult block in all of bitcoin history so far.
+2027-01-02T03:43:25.747Z	1640371	privacy	1	4619	0	4	9.0	724606	15212	recent@privacy|top@privacy	HOT,SIGNAL	Austrian Economics Meet the Cypherpunks: Max Hillebrand's Praxeology of Privacy
+2027-01-02T03:43:25.747Z	1640469	bitcoin	1	113	0	0	5.4	1565925	17	recent@bitcoin|top@bitcoin	SIGNAL	Bitcoin Core 31.4 released
