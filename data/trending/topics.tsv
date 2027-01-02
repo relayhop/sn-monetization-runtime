@@ -1,42 +1,42 @@
 # topic	sources	score	seen_in_sn	rising_flag
-# generated 2027-01-02T02:34:22.638Z; n=40
-what	hn	9.81	yes	
-show	hn	4.72	no	RISING
+# generated 2027-01-02T11:06:52.594Z; n=40
+what	hn	7.84	yes	
+polymarket	hn,sn:econ	5.32	no	RISING
+iran	hn,sn:econ	5.32	no	RISING
+show	hn	4.99	no	RISING
 den year	sn:the_stacker_muse	4.14	no	RISING
 review	sn:the_stacker_muse	4.14	no	RISING
 moar writing	sn:the_stacker_muse	4.14	no	RISING
 moah reading	sn:the_stacker_muse	4.14	no	RISING
 moah sats	sn:the_stacker_muse	4.14	no	RISING
-alby hub	sn:security	4.02	yes	
-austrian economics meet	sn:privacy	3.66	no	RISING
-cypherpunks	sn:privacy	3.66	no	RISING
-max hillebrand	sn:privacy	3.66	no	RISING
-praxeology	sn:privacy	3.66	no	RISING
-privacy	sn:privacy	3.66	no	RISING
+alby hub	sn:security	4.03	yes	
+austrian economics meet	sn:privacy	3.81	no	RISING
+cypherpunks	sn:privacy	3.81	no	RISING
+max hillebrand	sn:privacy	3.81	no	RISING
+praxeology	sn:privacy	3.81	no	RISING
+privacy	sn:privacy	3.81	no	RISING
 finding	sn:bitcoin	3.54	yes	
 bitcoin optech newsletter	sn:bitcoin	3.54	yes	
 concept	sn:bitcoin	3.47	yes	
-was better than it sounded	sn:Politics_And_Law	3.38	no	RISING
-editorial	sn:Politics_And_Law	3.38	no	RISING
 vegetables	sn:ideasfromtheedge	3.38	no	RISING
 experts	sn:ideasfromtheedge	3.38	no	RISING
-the toll	sn:Construction_and_Engineering	3.32	no	RISING
-china	sn:Construction_and_Engineering	3.32	yes	
-real-estate crisis	sn:Construction_and_Engineering	3.32	no	RISING
-told	sn:Construction_and_Engineering	3.32	no	RISING
-homeowners	sn:Construction_and_Engineering	3.32	no	RISING
-ground	sn:Construction_and_Engineering	3.32	no	RISING
-faulty avalon nano miner	sn:bitcoin	3.18	yes	
+was better than it sounded	sn:Politics_And_Law	3.38	no	RISING
+editorial	sn:Politics_And_Law	3.38	no	RISING
+the toll	sn:Construction_and_Engineering	3.34	no	RISING
+china	sn:Construction_and_Engineering	3.34	yes	
+real-estate crisis	sn:Construction_and_Engineering	3.34	no	RISING
+told	sn:Construction_and_Engineering	3.34	no	RISING
+homeowners	sn:Construction_and_Engineering	3.34	no	RISING
+ground	sn:Construction_and_Engineering	3.34	no	RISING
+anthropic	sn:security	3.06	yes	
+google	sn:security	3.06	yes	
 another wave	sn:news	3.06	no	RISING
 bombs	sn:news	3.06	no	RISING
 missiles are slamming into iran	sn:news	3.06	no	RISING
-river	hn	3.04	yes	
-base	hn	3.04	yes	
-open-weight	hn	3.04	yes	
-anthropic	sn:security	3.02	yes	
-google	sn:security	3.02	yes	
+river	hn	3.05	yes	
+base	hn	3.05	yes	
+open-weight	hn	3.05	yes	
 all about	sn:art	3.02	no	RISING
 lexo	sn:art	3.02	no	RISING
 inspired creative thinker	sn:art	3.02	no	RISING
-athos	sn:art	2.93	no	RISING
-saint nicholas	sn:art	2.93	no	RISING
+drum roll please	sn:Politics_And_Law	3	no	RISING
