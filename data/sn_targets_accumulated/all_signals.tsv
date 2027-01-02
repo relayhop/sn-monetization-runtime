@@ -67020,3 +67020,14 @@
 2027-01-02T13:29:15.913Z	1640865	AI	1	125	0	1	1.4	1054143	1606	recent@AI|top@AI	FRESH,SIGNAL	AI Systems May Become Difficult To Shut Down, Microsoft Chief Warns
 2027-01-02T13:29:15.913Z	1640811	DIY	3	120	0	0	5.0	382968	653	recent@DIY|top@DIY	SIGNAL	A Muon Detecting Christmas Ornament that rings a bell every time it sees one
 2027-01-02T13:29:15.913Z	1640801	Animal_World	3	110	0	4	6.2	104755	13766	recent@Animal_World|top@Animal_World	SIGNAL	Aquarium Fantasia at Huis Ten Bosch
+2027-01-02T17:16:51.407Z	1640993	math	2	3649	0	1	0.4	48657	17732	recent@bitcoin|top@bitcoin	FRESH,HOT,SIGNAL	MV=PY model of Bitcoin value (Redux)
+2027-01-02T17:16:51.408Z	1640856	meta	1	899	0	4	5.8	9274	31299	recent@meta|top@meta	SIGNAL	LND wallet option broken, test passes but payments fail unknown request
+2027-01-02T17:16:51.408Z	1640829	bitcoin	1	496	0	1	7.7	3823	174	recent@bitcoin|top@bitcoin	SIGNAL	Bitcoin Takeover passes 2 million+ downloads & views
+2027-01-02T17:16:51.408Z	1640844	nostr	1	311	0	0	6.5	382968	655	recent@nostr|top@nostr	SIGNAL	Concord: End-to-end encrypted communities on Nostr
+2027-01-02T17:16:51.408Z	1640838	AI	1	237	0	1	6.9	126503	901	recent@devs|top@devs|recent@AI	SIGNAL	Trapman: endless honeypot maze for AI attack agents
+2027-01-02T17:16:51.408Z	1640806	security	1	199	0	0	9.3	163128	4088	recent@nostr|top@nostr|recent@security	SIGNAL	gittr.space incident — 30–31 December 2026
+2027-01-02T17:16:51.408Z	1640793	bitcoin	1	172	0	2	10.3	296825	6133	recent@bitcoin_beginners|top@bitcoin_beginners|recent@lightning	SIGNAL	We are investigating a security incident in our infrastructure. | Alby
+2027-01-02T17:16:51.408Z	1640943	security	1	161	0	0	1.8	382968	655	recent@security|top@security	FRESH,SIGNAL	Credential stealer found in 16 Dagster PyPI packages
+2027-01-02T17:16:51.408Z	1640921	AI	1	146	0	1	3.0	328182	4274	recent@AI|top@AI	SIGNAL	PewDiePie releases ‘uncensored’ AI model he trained at home
+2027-01-02T17:16:51.408Z	1640865	AI	1	125	0	1	5.2	1054143	1607	recent@AI|top@AI	SIGNAL	AI Systems May Become Difficult To Shut Down, Microsoft Chief Warns
+2027-01-02T17:16:51.408Z	1640996	security	1	107	0	0	0.4	328182	4274	recent@security|top@security	FRESH,SIGNAL	"Trust Us, Bro" Security Disclosures
